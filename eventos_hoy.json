@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-11-28T22:35:33Z",
+  "generado_utc": "2026-11-29T03:37:52Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-11-28",
   "base_media": "http://miotv.cc:8080",
@@ -67,7 +67,7 @@
       "equipo_local": "Alan Crenz",
       "equipo_visitante": "Jonathan Mena / Marco García vs. Víctor López Galaz Boxeo de Primera",
       "subtitulo": "Boxeo de Primera",
-      "referencia": "Combates Estelares",
+      "referencia": "Velada Principal",
       "hora_utc": "2026-11-28T04:00:00Z",
       "hora_local_producto": "23:00",
       "duracion_min": 360,
@@ -659,7 +659,7 @@
       "equipo_local": "Al Hazem SC",
       "equipo_visitante": "al Nassr FC",
       "subtitulo": "Saudi Pro League",
-      "referencia": "Liga Saudí",
+      "referencia": "En Directo",
       "hora_utc": "2026-11-28T11:15:00Z",
       "hora_local_producto": "06:15",
       "duracion_min": 125,
@@ -1060,6 +1060,69 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_espn_2_ar_adbfca88",
+      "canales_mencionados_fuente": [
+        "Disney+ Premium",
+        "ESPN 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Escocia vs. Argentina",
+      "torneo": "Nations Championship",
+      "categoria": "Rugby",
+      "tipo_evento": "duelo",
+      "equipo_local": "Escocia",
+      "equipo_visitante": "Argentina",
+      "subtitulo": "Nations Championship",
+      "referencia": "Test Match",
+      "hora_utc": "2026-11-28T13:10:00Z",
+      "hora_local_producto": "08:10",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fleagues%2F145.png&w=400&output=webp&trim=10",
+      "logo_local": "https://flagcdn.com/256x192/gb-sct.png",
+      "logo_visitante": "https://flagcdn.com/256x192/ar.png",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fleagues%2F145.png&w=400&output=webp&trim=10",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "10:10 Nations Championship Escocia Argentina Disney+ Premium ESPN 2",
+      "titulo_original_crudo": "10:10 Nations Championship Escocia Argentina Disney+ Premium ESPN 2",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 2 AR",
+          "oponente_id": "lineal_espn_2_ar_8388a25d",
+          "oponente_titulo": "Betis vs Rayo Vallecano",
+          "oponente_hora": "07:50"
+        },
+        {
+          "canal": "ESPN 2 AR",
+          "oponente_id": "lineal_espn_2_ar_67296c78",
+          "oponente_titulo": "Manchester Utd. vs Brentford",
+          "oponente_hora": "09:55"
+        }
+      ],
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_eurosport_2_a5333194",
       "canales_mencionados_fuente": [
         "EUROSPORT 2"
@@ -1141,12 +1204,6 @@
         {
           "nombre": "08:00 - Sprint Race | Valencia GP - MOTOGP",
           "id_xtream": "500329"
-        },
-        {
-          "nombre": "ESPN 3",
-          "id_xtream": "273609",
-          "canal_lineal": "ESPN 3 AR",
-          "pais": "AR"
         }
       ],
       "canales_candidatos": [
@@ -1206,17 +1263,16 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_teledeporte_0db603a4",
-      "canales_mencionados_fuente": [],
+      "id": "xtream_6a06e7a0",
       "agenda_id": "",
-      "titulo": "Open de España Femenino",
-      "torneo": "Open de España Femenino",
+      "titulo": "Ladies European Tour",
+      "torneo": "Ladies European Tour",
       "categoria": "Golf",
       "tipo_evento": "circuito",
       "equipo_local": "",
       "equipo_visitante": "",
-      "subtitulo": "3ª Jornada",
-      "referencia": "Golf Open De España Femenino 3ª Jornada",
+      "subtitulo": "Tercera Ronda",
+      "referencia": "Tercera Ronda • 07:00 - Andalucia Costa del Sol Open de Espana Third Round - Golf ▶️ Eventos del DIA ▶️ • Andalucia Costa del Sol Open de Espana Third Round vs.",
       "hora_utc": "2026-11-28T13:50:00Z",
       "hora_local_producto": "08:50",
       "duracion_min": 300,
@@ -1225,49 +1281,23 @@
       "logo_visitante": "",
       "banner": "",
       "tier": 2,
-      "origen": "inyector_lineal",
+      "origen": "xtream_evento",
       "origenes": [
-        "inyector_lineal",
-        "rtve_teledeporte_oficial"
+        "xtream_evento"
       ],
       "estado": "confirmado",
       "estado_evento": "confirmado",
       "confianza": "alta",
-      "puntuacion_confianza": 0.95,
+      "puntuacion_confianza": 0.9,
       "fuentes": [
         {
-          "nombre": "TELEDEPORTE FHD",
-          "id_xtream": "317023",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        },
-        {
-          "nombre": "TELEDEPORTE FHD (B)",
-          "id_xtream": "317022",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
+          "nombre": "07:00 - Andalucia Costa del Sol Open de Espana Third Round - Golf",
+          "id_xtream": "500323"
         }
       ],
-      "canales_candidatos": [
-        "TELEDEPORTE"
-      ],
-      "texto_original_crudo": "GOLF OPEN DE ESPAÑA FEMENINO 3ª JORNADA DESDE MIJAS (MÁLAGA)",
-      "titulo_original_crudo": "GOLF OPEN DE ESPAÑA FEMENINO 3ª JORNADA DESDE MIJAS (MÁLAGA)",
-      "conflictos_lineales": [
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_00c3eacf",
-          "oponente_titulo": "Quesos El Hidalgo Manzanares vs. Barça",
-          "oponente_hora": "06:55"
-        },
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_a642f456",
-          "oponente_titulo": "España vs. Argentina",
-          "oponente_hora": "10:10"
-        }
-      ],
-      "ronda": "3ª Jornada",
+      "texto_original_crudo": "07:00 - Andalucia Costa del Sol Open de Espana Third Round - Golf ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "07:00 - Andalucia Costa del Sol Open de Espana Third Round - Golf ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Tercera Ronda",
       "auditado_agy": true,
       "curado_integro": true
     },
@@ -1309,6 +1339,12 @@
         {
           "nombre": "08:00 - Serie A - Frosinone vs. Parma",
           "id_xtream": "500328"
+        },
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
         }
       ],
       "canales_candidatos": [
@@ -1338,16 +1374,87 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_dsports_2_26eadd18",
+      "canales_mencionados_fuente": [
+        "DSports 2 (612/1612)",
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+"
+      ],
+      "agenda_id": "",
+      "titulo": "Italia vs. España",
+      "torneo": "Davis Cup Finals",
+      "categoria": "Tenis",
+      "tipo_evento": "duelo",
+      "equipo_local": "Italia",
+      "equipo_visitante": "España",
+      "subtitulo": "Davis Cup Finals",
+      "referencia": "Final - Partido",
+      "hora_utc": "2026-11-28T14:00:00Z",
+      "hora_local_producto": "09:00",
+      "duracion_min": 240,
+      "logo_torneo": "",
+      "logo_local": "https://flagcdn.com/256x192/it.png",
+      "logo_visitante": "https://flagcdn.com/256x192/es.png",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS 2 HD",
+          "id_xtream": "187377",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSports 2 | AR ❆",
+          "id_xtream": "316084",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSports 2",
+          "id_xtream": "316085",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS 2"
+      ],
+      "texto_original_crudo": "11:00 Davis Cup Finals Final Partido 1 Italia España DSports 2 (612/1612) DGO Amazon Prime Video (Ver en vivo) Paramount+",
+      "titulo_original_crudo": "11:00 Davis Cup Finals Final Partido 1 Italia España DSports 2 (612/1612) DGO Amazon Prime Video (Ver en vivo) Paramount+",
+      "conflictos_lineales": [
+        {
+          "canal": "DSPORTS 2",
+          "oponente_id": "lineal_dsports_2_7fd6906f",
+          "oponente_titulo": "Italia vs España",
+          "oponente_hora": "11:00"
+        }
+      ],
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "xtream_4324ca96",
       "agenda_id": "",
-      "titulo": "Kabayel vs. Hysa",
-      "torneo": "Kabayel vs. Hysa",
+      "titulo": "Agit Kabayel vs. Nelson Hysa",
+      "torneo": "Agit Kabayel vs. Nelson Hysa",
       "categoria": "Combate",
       "tipo_evento": "duelo",
-      "equipo_local": "Kabayel",
-      "equipo_visitante": "Hysa",
-      "subtitulo": "Kabayel vs. Hysa • UFC",
-      "referencia": "Prelims",
+      "equipo_local": "Agit Kabayel",
+      "equipo_visitante": "Nelson Hysa",
+      "subtitulo": "Agit Kabayel vs. Nelson Hysa • UFC",
+      "referencia": "Preliminares",
       "hora_utc": "2026-11-28T14:00:00Z",
       "hora_local_producto": "09:00",
       "duracion_min": 130,
@@ -1870,6 +1977,71 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_teledeporte_a642f456",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "España vs. Argentina",
+      "torneo": "Torneo Internacional de España Femenino",
+      "categoria": "Balonmano",
+      "tipo_evento": "duelo",
+      "equipo_local": "España",
+      "equipo_visitante": "Argentina",
+      "subtitulo": "Torneo Internacional de España Femenino",
+      "referencia": "Puertollano",
+      "hora_utc": "2026-11-28T15:10:00Z",
+      "hora_local_producto": "10:10",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://flagcdn.com/256x192/es.png",
+      "logo_visitante": "https://flagcdn.com/256x192/ar.png",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE"
+      ],
+      "texto_original_crudo": "BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO ESPAÑA – ARGENTINA DESDE PUERTOLLANO (CIUDAD REAL)",
+      "titulo_original_crudo": "BALONMANO TORNEO INTERNACIONAL DE ESPAÑA FEMENINO ESPAÑA – ARGENTINA DESDE PUERTOLLANO (CIUDAD REAL)",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_0db603a4",
+          "oponente_titulo": "Golf Open De España Femenino 3ª Jornada",
+          "oponente_hora": "08:50"
+        },
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_37857172",
+          "oponente_titulo": "Portugal vs. Túnez",
+          "oponente_hora": "12:25"
+        }
+      ],
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
       "id": "lineal_dsports_ar_b233822b",
       "canales_mencionados_fuente": [
         "DGO",
@@ -1986,6 +2158,45 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_cde2e2c0",
+      "agenda_id": "",
+      "titulo": "Nyra / America's Day at The Races",
+      "torneo": "Nyra / America's Day at The Races",
+      "categoria": "Hípica",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Jornada en Vivo",
+      "referencia": "Jornada en Vivo • America's Day at The Races",
+      "hora_utc": "2026-11-28T15:30:00Z",
+      "hora_local_producto": "10:30",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "10:30 - Ecuestre - America's Day at the Races",
+          "id_xtream": "500347"
+        }
+      ],
+      "texto_original_crudo": "10:30 - Ecuestre - America's Day at the Races ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "10:30 - Ecuestre - America's Day at the Races ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Jornada en Vivo",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -2484,20 +2695,20 @@
     {
       "id": "xtream_e31c60ca",
       "agenda_id": "",
-      "titulo": "East Stroudsburg vs. Kutztown",
-      "torneo": "NCAA Football",
+      "titulo": "#2 Kutztown vs. #3 East Stroudsburg",
+      "torneo": "NCAA Division II Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "East Stroudsburg",
-      "equipo_visitante": "Kutztown",
-      "subtitulo": "NCAA Football",
-      "referencia": "NCAA Fútbol Americano",
+      "equipo_local": "#2 Kutztown",
+      "equipo_visitante": "#3 East Stroudsburg",
+      "subtitulo": "NCAA Division II Football",
+      "referencia": "Playoffs",
       "hora_utc": "2026-11-28T16:00:00Z",
       "hora_local_producto": "11:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F8068.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F8072.png&w=400&output=webp&trim=10",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F8068.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
       "origen": "xtream_evento",
@@ -2523,13 +2734,13 @@
       "id": "xtream_22100e16",
       "agenda_id": "",
       "titulo": "Amherst vs. Cortland",
-      "torneo": "NCAA Football",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
       "equipo_local": "Amherst",
       "equipo_visitante": "Cortland",
-      "subtitulo": "NCAA Football",
-      "referencia": "NCAA Fútbol Americano",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "En Vivo",
       "hora_utc": "2026-11-28T16:00:00Z",
       "hora_local_producto": "11:00",
       "duracion_min": 240,
@@ -2561,13 +2772,13 @@
       "id": "xtream_888dc8be",
       "agenda_id": "",
       "titulo": "Christopher Newport vs. Washington & Jefferson",
-      "torneo": "NCAA Football",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
       "equipo_local": "Christopher Newport",
       "equipo_visitante": "Washington & Jefferson",
-      "subtitulo": "NCAA Football",
-      "referencia": "NCAA Fútbol Americano",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "En Vivo",
       "hora_utc": "2026-11-28T16:00:00Z",
       "hora_local_producto": "11:00",
       "duracion_min": 240,
@@ -2599,13 +2810,13 @@
       "id": "xtream_f2203f11",
       "agenda_id": "",
       "titulo": "Dickinson College vs. Utica",
-      "torneo": "NCAA Football",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
       "equipo_local": "Dickinson College",
       "equipo_visitante": "Utica",
-      "subtitulo": "NCAA Football",
-      "referencia": "NCAA Fútbol Americano",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "En Vivo",
       "hora_utc": "2026-11-28T16:00:00Z",
       "hora_local_producto": "11:00",
       "duracion_min": 240,
@@ -2757,7 +2968,7 @@
       "equipo_local": "Loriga",
       "equipo_visitante": "Cariaco",
       "subtitulo": "Musas Fight Night • UFC",
-      "referencia": "Cartelera Principal",
+      "referencia": "Velada de Combate",
       "hora_utc": "2026-11-28T16:00:00Z",
       "hora_local_producto": "11:00",
       "duracion_min": 360,
@@ -2863,6 +3074,63 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_2_ar_2dd8028d",
+      "canales_mencionados_fuente": [
+        "Disney+ Premium",
+        "ESPN 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Francia vs. Sudáfrica",
+      "torneo": "Nations Championship",
+      "categoria": "Rugby",
+      "tipo_evento": "duelo",
+      "equipo_local": "Francia",
+      "equipo_visitante": "Sudáfrica",
+      "subtitulo": "Nations Championship",
+      "referencia": "Test Match",
+      "hora_utc": "2026-11-28T16:40:00Z",
+      "hora_local_producto": "11:40",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fleagues%2F145.png&w=400&output=webp&trim=10",
+      "logo_local": "https://flagcdn.com/256x192/fr.png",
+      "logo_visitante": "https://flagcdn.com/256x192/za.png",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fleagues%2F145.png&w=400&output=webp&trim=10",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "13:40 Nations Championship Francia Sudáfrica Disney+ Premium ESPN 2",
+      "titulo_original_crudo": "13:40 Nations Championship Francia Sudáfrica Disney+ Premium ESPN 2",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 2 AR",
+          "oponente_id": "lineal_espn_2_ar_67296c78",
+          "oponente_titulo": "Manchester Utd. vs Brentford",
+          "oponente_hora": "09:55"
+        }
+      ],
+      "ronda": "",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -3224,14 +3492,14 @@
     {
       "id": "xtream_fed689aa",
       "agenda_id": "",
-      "titulo": "Wesleyan (CT) vs. Springfield College (MA)",
-      "torneo": "NCAA Division III Football",
+      "titulo": "Springfield College vs. Wesleyan (CT)",
+      "torneo": "NCAA Division III Football Championship",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Wesleyan (CT)",
-      "equipo_visitante": "Springfield College (MA)",
-      "subtitulo": "NCAA Division III Football",
-      "referencia": "Playoffs",
+      "equipo_local": "Springfield College",
+      "equipo_visitante": "Wesleyan (CT)",
+      "subtitulo": "NCAA Division III Football Championship",
+      "referencia": "Segunda Ronda",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
@@ -3262,14 +3530,14 @@
     {
       "id": "xtream_ca7623ff",
       "agenda_id": "",
-      "titulo": "#4 Findlay vs. #1 Ferris State",
-      "torneo": "NCAA Division II Football",
+      "titulo": "#1 Ferris State vs. #4 Findlay",
+      "torneo": "NCAA Division II Football Playoffs",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "#4 Findlay",
-      "equipo_visitante": "#1 Ferris State",
-      "subtitulo": "NCAA Division II Football",
-      "referencia": "Playoffs",
+      "equipo_local": "#1 Ferris State",
+      "equipo_visitante": "#4 Findlay",
+      "subtitulo": "NCAA Division II Football Playoffs",
+      "referencia": "Segunda Ronda",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
@@ -3300,20 +3568,20 @@
     {
       "id": "xtream_9fb4d4bc",
       "agenda_id": "",
-      "titulo": "California (PA) vs. #1 Slippery Rock",
-      "torneo": "NCAA Division II Football",
+      "titulo": "#1 Slippery Rock vs. California (PA)",
+      "torneo": "NCAA Division II Football Playoffs",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "California (PA)",
-      "equipo_visitante": "#1 Slippery Rock",
-      "subtitulo": "NCAA Division II Football",
-      "referencia": "Playoffs",
+      "equipo_local": "#1 Slippery Rock",
+      "equipo_visitante": "California (PA)",
+      "subtitulo": "NCAA Division II Football Playoffs",
+      "referencia": "Segunda Ronda",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fl4qxzs1564335666.png&w=400&output=webp",
-      "logo_visitante": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fl4qxzs1564335666.png&w=400&output=webp",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
       "origen": "xtream_evento",
@@ -3338,20 +3606,20 @@
     {
       "id": "xtream_c0895d5a",
       "agenda_id": "",
-      "titulo": "Carson-Newman vs. #2 Valdosta State",
-      "torneo": "NCAA Division II Football",
+      "titulo": "#2 Valdosta State vs. Carson-Newman",
+      "torneo": "NCAA Division II Football Playoffs",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Carson-Newman",
-      "equipo_visitante": "#2 Valdosta State",
-      "subtitulo": "NCAA Division II Football",
-      "referencia": "Playoffs",
+      "equipo_local": "#2 Valdosta State",
+      "equipo_visitante": "Carson-Newman",
+      "subtitulo": "NCAA Division II Football Playoffs",
+      "referencia": "Segunda Ronda",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fxbj8tq1641651801.png&w=400&output=webp&trim=10",
-      "logo_visitante": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fxbj8tq1641651801.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
       "origen": "xtream_evento",
@@ -3376,19 +3644,19 @@
     {
       "id": "xtream_7020d941",
       "agenda_id": "",
-      "titulo": "Wisconsin-Whitewater vs. Claremont Mudd Scripps",
-      "torneo": "NCAA Division III Football Championship",
+      "titulo": "Claremont-Mudd-Scripps vs. Wisconsin-Whitewater",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Wisconsin-Whitewater",
-      "equipo_visitante": "Claremont Mudd Scripps",
-      "subtitulo": "NCAA Division III Football Championship",
-      "referencia": "Playoffs D-iii - Segunda Ronda",
+      "equipo_local": "Claremont-Mudd-Scripps",
+      "equipo_visitante": "Wisconsin-Whitewater",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "Playoffs",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F125.png&w=400&output=webp&trim=10",
+      "logo_local": "",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F125.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
@@ -3414,19 +3682,19 @@
     {
       "id": "xtream_06c1be4e",
       "agenda_id": "",
-      "titulo": "North Central (IL) vs. DePauw",
-      "torneo": "NCAA Division III Football Championship",
+      "titulo": "DePauw vs. North Central (IL)",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "North Central (IL)",
-      "equipo_visitante": "DePauw",
-      "subtitulo": "NCAA Division III Football Championship",
-      "referencia": "Playoffs D-iii - Segunda Ronda",
+      "equipo_local": "DePauw",
+      "equipo_visitante": "North Central (IL)",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "Playoffs",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F55xc7t1758817256.png&w=400&output=webp&trim=10",
+      "logo_local": "",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F55xc7t1758817256.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
@@ -3452,14 +3720,14 @@
     {
       "id": "xtream_b874fcf4",
       "agenda_id": "",
-      "titulo": "St. John's (MN) vs. Hanover",
-      "torneo": "NCAA Division III Football Championship",
+      "titulo": "Hanover vs. St. John's (MN)",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "St. John's (MN)",
-      "equipo_visitante": "Hanover",
-      "subtitulo": "NCAA Division III Football Championship",
-      "referencia": "Playoffs D-iii - Segunda Ronda",
+      "equipo_local": "Hanover",
+      "equipo_visitante": "St. John's (MN)",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "Playoffs",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
@@ -3490,19 +3758,19 @@
     {
       "id": "xtream_d60ab0c7",
       "agenda_id": "",
-      "titulo": "Wisconsin-Platteville vs. Hope College",
-      "torneo": "NCAA Division III Football Championship",
+      "titulo": "Hope College vs. Wisconsin-Platteville",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Wisconsin-Platteville",
-      "equipo_visitante": "Hope College",
-      "subtitulo": "NCAA Division III Football Championship",
-      "referencia": "Playoffs D-iii - Segunda Ronda",
+      "equipo_local": "Hope College",
+      "equipo_visitante": "Wisconsin-Platteville",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "Playoffs",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F125.png&w=400&output=webp&trim=10",
+      "logo_local": "",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F125.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
@@ -3528,20 +3796,20 @@
     {
       "id": "xtream_54bac6c7",
       "agenda_id": "",
-      "titulo": "Concordia Wisconsin vs. Linfield",
-      "torneo": "NCAA Division III Football Championship",
+      "titulo": "Linfield vs. Concordia Wisconsin",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Concordia Wisconsin",
-      "equipo_visitante": "Linfield",
-      "subtitulo": "NCAA Division III Football Championship",
-      "referencia": "Playoffs D-iii - Segunda Ronda",
+      "equipo_local": "Linfield",
+      "equipo_visitante": "Concordia Wisconsin",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "Playoffs",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F16085.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F583.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F583.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F16085.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
       "origen": "xtream_evento",
@@ -3566,11 +3834,11 @@
     {
       "id": "xtream_879e789a",
       "agenda_id": "",
-      "titulo": "Monmouth-Illinois vs. Wheaton",
+      "titulo": "Monmouth (IL) vs. Wheaton",
       "torneo": "NCAA Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Monmouth-Illinois",
+      "equipo_local": "Monmouth (IL)",
       "equipo_visitante": "Wheaton",
       "subtitulo": "NCAA Football",
       "referencia": "Playoffs NCAA",
@@ -3642,12 +3910,12 @@
     {
       "id": "xtream_0e7ac0e2",
       "agenda_id": "",
-      "titulo": "Trinity University (TX) vs. Mary Hardin-Baylor (TX)",
+      "titulo": "Trinity (TX) vs. Mary Hardin-Baylor",
       "torneo": "NCAA Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Trinity University (TX)",
-      "equipo_visitante": "Mary Hardin-Baylor (TX)",
+      "equipo_local": "Trinity (TX)",
+      "equipo_visitante": "Mary Hardin-Baylor",
       "subtitulo": "NCAA Football",
       "referencia": "Playoffs NCAA",
       "hora_utc": "2026-11-28T17:00:00Z",
@@ -3716,16 +3984,16 @@
       "auditado_agy": true
     },
     {
-      "id": "xtream_712f9c7c",
+      "id": "xtream_4246fdb8",
       "agenda_id": "",
-      "titulo": "KOK Fight Night",
-      "torneo": "KOK Fight Night",
+      "titulo": "Memphis Wrestling",
+      "torneo": "Memphis Wrestling",
       "categoria": "Combate",
       "tipo_evento": "circuito",
       "equipo_local": "",
       "equipo_visitante": "",
-      "subtitulo": "Velada en Vivo",
-      "referencia": "Velada en Vivo • KOK Fight Night",
+      "subtitulo": "En Vivo",
+      "referencia": "En Vivo • Memphis Wrestling Thanksgiving Little Boogeyman",
       "hora_utc": "2026-11-28T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 360,
@@ -3744,10 +4012,6 @@
       "puntuacion_confianza": 0.75,
       "fuentes": [
         {
-          "nombre": "11/28 12:00pm KOK Fight Night",
-          "id_xtream": "137283"
-        },
-        {
           "nombre": "11/28 12:00pm Memphis Wrestling Thanksgiving Little Boogeyman",
           "id_xtream": "208175"
         },
@@ -3760,9 +4024,9 @@
           "id_xtream": "466748"
         }
       ],
-      "texto_original_crudo": "11/28 12:00pm KOK Fight Night 🥊 | UFC PREMIUM",
-      "titulo_original_crudo": "11/28 12:00pm KOK Fight Night 🥊 | UFC PREMIUM",
-      "ronda": "Velada en Vivo",
+      "texto_original_crudo": "11/28 12:00pm Memphis Wrestling Thanksgiving Little Boogeyman 🥊 | UFC PREMIUM",
+      "titulo_original_crudo": "11/28 12:00pm Memphis Wrestling Thanksgiving Little Boogeyman 🥊 | UFC PREMIUM",
+      "ronda": "En Vivo",
       "auditado_agy": true,
       "curado_integro": true
     },
@@ -4494,12 +4758,12 @@
     {
       "id": "xtream_fcd088da",
       "agenda_id": "",
-      "titulo": "#3 Northwest Missouri State vs. #2 Harding",
+      "titulo": "Northwest Missouri State vs. Harding",
       "torneo": "NCAA Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "#3 Northwest Missouri State",
-      "equipo_visitante": "#2 Harding",
+      "equipo_local": "Northwest Missouri State",
+      "equipo_visitante": "Harding",
       "subtitulo": "NCAA Football",
       "referencia": "Playoffs NCAA",
       "hora_utc": "2026-11-28T18:00:00Z",
@@ -4570,12 +4834,12 @@
     {
       "id": "xtream_1a7c8431",
       "agenda_id": "",
-      "titulo": "Sam Houston vs. FIU",
+      "titulo": "FIU vs. Sam Houston",
       "torneo": "NCAA Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Sam Houston",
-      "equipo_visitante": "FIU",
+      "equipo_local": "FIU",
+      "equipo_visitante": "Sam Houston",
       "subtitulo": "NCAA Football",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-11-28T18:00:00Z",
@@ -4583,7 +4847,7 @@
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F813.png&w=400&output=webp&trim=10",
-      "logo_visitante": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F813.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
       "origen": "xtream_evento",
@@ -4869,20 +5133,20 @@
     {
       "id": "xtream_a4eb56df",
       "agenda_id": "",
-      "titulo": "#4 Central Washington vs. #1 CSU-Pueblo",
+      "titulo": "CSU-Pueblo vs. Central Washington",
       "torneo": "NCAA Division II Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "#4 Central Washington",
-      "equipo_visitante": "#1 CSU-Pueblo",
+      "equipo_local": "CSU-Pueblo",
+      "equipo_visitante": "Central Washington",
       "subtitulo": "NCAA Division II Football",
-      "referencia": "Playoffs",
+      "referencia": "Playoffs - Segunda Ronda",
       "hora_utc": "2026-11-28T19:00:00Z",
       "hora_local_producto": "14:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F3005.png&w=400&output=webp",
-      "logo_visitante": "",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F3005.png&w=400&output=webp",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
       "origen": "xtream_evento",
@@ -5265,19 +5529,19 @@
     {
       "id": "xtream_72db091d",
       "agenda_id": "",
-      "titulo": "Massachusetts vs. Bowling Green",
+      "titulo": "Bowling Green vs. Massachusetts",
       "torneo": "NCAA Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Massachusetts",
-      "equipo_visitante": "Bowling Green",
+      "equipo_local": "Bowling Green",
+      "equipo_visitante": "Massachusetts",
       "subtitulo": "NCAA Football",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-11-28T19:30:00Z",
       "hora_local_producto": "14:30",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F2280.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F154.png&w=400&output=webp&trim=10",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F154.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
@@ -6253,6 +6517,72 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_dsports_2_413e0b75",
+      "canales_mencionados_fuente": [
+        "DSports 2 (612/1612)",
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DAZN (Ver en directo)",
+        "TyC Sports",
+        "TyC Sports Play"
+      ],
+      "agenda_id": "",
+      "titulo": "Argentina vs. Canadá",
+      "torneo": "Fiba Copa Mundial",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Argentina",
+      "equipo_visitante": "Canadá",
+      "subtitulo": "Fiba Copa Mundial",
+      "referencia": "Clasificatorios",
+      "hora_utc": "2026-11-28T21:10:00Z",
+      "hora_local_producto": "16:10",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://flagcdn.com/256x192/ar.png",
+      "logo_visitante": "https://flagcdn.com/256x192/ca.png",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS 2 HD",
+          "id_xtream": "187377",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSports 2 | AR ❆",
+          "id_xtream": "316084",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSports 2",
+          "id_xtream": "316085",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS 2"
+      ],
+      "texto_original_crudo": "18:10 FIBA Copa Mundial Argentina Canadá DSports 2 (612/1612) DGO Amazon Prime Video (Ver en vivo) Paramount+ DAZN (Ver en directo) TyC Sports TyC Sports Play",
+      "titulo_original_crudo": "18:10 FIBA Copa Mundial Argentina Canadá DSports 2 (612/1612) DGO Amazon Prime Video (Ver en vivo) Paramount+ DAZN (Ver en directo) TyC Sports TyC Sports Play",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_win_sports_48a4e661",
       "canales_mencionados_fuente": [
         "Win Fútbol +",
@@ -6608,6 +6938,10 @@
         {
           "nombre": "17:00 - NCAA Football - Boise State vs Colorado State",
           "id_xtream": "500455"
+        },
+        {
+          "nombre": "17:30 - NCAA Football - San Diego St vs. Washington St",
+          "id_xtream": "500462"
         }
       ],
       "texto_original_crudo": "17:00 - NCAA Football - Boise State vs Colorado State ▶️ EVENTOS DEL DIA  ▶️",
@@ -6620,11 +6954,11 @@
     {
       "id": "xtream_bf1c490f",
       "agenda_id": "",
-      "titulo": "Sun FC vs. Sporting JAX",
+      "titulo": "Tampa Bay Sun FC vs. Sporting JAX",
       "torneo": "USL Super League",
       "categoria": "Fútbol",
       "tipo_evento": "duelo",
-      "equipo_local": "Sun FC",
+      "equipo_local": "Tampa Bay Sun FC",
       "equipo_visitante": "Sporting JAX",
       "subtitulo": "USL Super League",
       "referencia": "Temporada Regular",
@@ -6664,8 +6998,8 @@
       "tipo_evento": "circuito",
       "equipo_local": "",
       "equipo_visitante": "",
-      "subtitulo": "Evento en Vivo",
-      "referencia": "Evento en Vivo • WWE Survivor Series War Games",
+      "subtitulo": "Evento Principal",
+      "referencia": "Evento Principal • WWE Survivor Series War Games",
       "hora_utc": "2026-11-28T22:00:00Z",
       "hora_local_producto": "17:00",
       "duracion_min": 360,
@@ -6690,7 +7024,7 @@
       ],
       "texto_original_crudo": "11/28 5:00pm WWE Survivor Series War Games 🥊 | UFC PREMIUM",
       "titulo_original_crudo": "11/28 5:00pm WWE Survivor Series War Games 🥊 | UFC PREMIUM",
-      "ronda": "Evento en Vivo",
+      "ronda": "Evento Principal",
       "auditado_agy": true
     },
     {
@@ -6771,44 +7105,6 @@
       "ronda": "",
       "auditado_agy": true,
       "curado_integro": true
-    },
-    {
-      "id": "xtream_fe25db72",
-      "agenda_id": "",
-      "titulo": "San Diego St vs. Washington St",
-      "torneo": "NCAA Football",
-      "categoria": "Fútbol Americano",
-      "tipo_evento": "duelo",
-      "equipo_local": "San Diego St",
-      "equipo_visitante": "Washington St",
-      "subtitulo": "NCAA Football",
-      "referencia": "Temporada Regular",
-      "hora_utc": "2026-11-28T22:30:00Z",
-      "hora_local_producto": "17:30",
-      "duracion_min": 240,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F25484.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F3005.png&w=400&output=webp",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "17:30 - NCAA Football - San Diego St vs. Washington St",
-          "id_xtream": "500462"
-        }
-      ],
-      "texto_original_crudo": "17:30 - NCAA Football - San Diego St vs. Washington St ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "17:30 - NCAA Football - San Diego St vs. Washington St ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "",
-      "auditado_agy": true
     },
     {
       "id": "lineal_tnt_sports_63b551d5",
@@ -7750,6 +8046,70 @@
       "auditado_agy": true
     },
     {
+      "id": "lineal_dsports_2_85075d26",
+      "canales_mencionados_fuente": [
+        "DSports 2 (612/1612)",
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DAZN (Ver en directo)"
+      ],
+      "agenda_id": "",
+      "titulo": "Puerto Rico vs. Uruguay",
+      "torneo": "Fiba Copa Mundial",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Puerto Rico",
+      "equipo_visitante": "Uruguay",
+      "subtitulo": "Fiba Copa Mundial",
+      "referencia": "Clasificatorios",
+      "hora_utc": "2026-11-29T00:10:00Z",
+      "hora_local_producto": "19:10",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://flagcdn.com/256x192/pr.png",
+      "logo_visitante": "https://flagcdn.com/256x192/uy.png",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS 2 HD",
+          "id_xtream": "187377",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSports 2 | AR ❆",
+          "id_xtream": "316084",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSports 2",
+          "id_xtream": "316085",
+          "canal_lineal": "DSPORTS 2",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS 2"
+      ],
+      "texto_original_crudo": "21:10 FIBA Copa Mundial Puerto Rico Uruguay DSports 2 (612/1612) DGO Amazon Prime Video (Ver en vivo) Paramount+ DAZN (Ver en directo)",
+      "titulo_original_crudo": "21:10 FIBA Copa Mundial Puerto Rico Uruguay DSports 2 (612/1612) DGO Amazon Prime Video (Ver en vivo) Paramount+ DAZN (Ver en directo)",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "xtream_014695da",
       "agenda_id": "",
       "titulo": "Santa Fe vs Atletico Nacional",
@@ -7832,14 +8192,14 @@
     {
       "id": "xtream_60720911",
       "agenda_id": "",
-      "titulo": "Lafc vs. St. Louis",
+      "titulo": "Lafc vs. St. Louis City SC",
       "torneo": "Major League Soccer",
       "categoria": "Fútbol",
       "tipo_evento": "duelo",
       "equipo_local": "Lafc",
-      "equipo_visitante": "St. Louis",
+      "equipo_visitante": "St. Louis City SC",
       "subtitulo": "Major League Soccer",
-      "referencia": "Temporada Regular",
+      "referencia": "En Directo",
       "hora_utc": "2026-11-29T00:30:00Z",
       "hora_local_producto": "19:30",
       "duracion_min": 125,
@@ -8543,6 +8903,45 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_d95f314a",
+      "agenda_id": "",
+      "titulo": "DP World Tour",
+      "torneo": "DP World Tour",
+      "categoria": "Golf",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Ronda Final",
+      "referencia": "20:30 - BMW Australian PGA Championship (Ronda Final) - DP World Tour ▶️ Eventos del DIA ▶️ • BMW Australian PGA Championship vs. DP World Tour",
+      "hora_utc": "2026-11-29T01:30:00Z",
+      "hora_local_producto": "20:30",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/pga_tour.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/pga_tour.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "20:30 - BMW Australian PGA Championship (Ronda Final) - DP World Tour",
+          "id_xtream": "500496"
+        }
+      ],
+      "texto_original_crudo": "20:30 - BMW Australian PGA Championship (Ronda Final) - DP World Tour ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "20:30 - BMW Australian PGA Championship (Ronda Final) - DP World Tour ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Ronda Final",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "xtream_3bf463d7",
       "agenda_id": "",
       "titulo": "Colorado Avalanche vs San Jose Sharks",
@@ -8828,7 +9227,7 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-11-28",
-    "total_agenda_maestra": 91,
+    "total_agenda_maestra": 82,
     "total_canales_xtream": 5595,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
@@ -8836,9 +9235,9 @@
     "eventos_lineales_inyectados": 57,
     "eventos_xtream_aprobados": 204,
     "eventos_contrastados_api": 106,
-    "eventos_sellados_boveda_inmutable": 155,
-    "eventos_descartados_stale": 31,
-    "total_eventos_publicados": 200,
-    "hora_actualizacion_utc": "2026-11-28T22:35:33Z"
+    "eventos_sellados_boveda_inmutable": 162,
+    "eventos_descartados_stale": 38,
+    "total_eventos_publicados": 207,
+    "hora_actualizacion_utc": "2026-11-29T03:37:52Z"
   }
 }
