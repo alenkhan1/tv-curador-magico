@@ -1,22 +1,89 @@
 [
   {
-    "id": "lineal_win_sports_bae5d8cd",
+    "id": "lineal_dsports_ar_fe60dd67",
     "canales_mencionados_fuente": [],
     "agenda_id": "",
-    "titulo": "Boca Juniors vs Quindío",
-    "torneo": "Boca Juniors vs. Quindío",
+    "titulo": "Chile U17 vs Morocco U17",
+    "torneo": "Copa Mundial Sub-17",
     "categoria": "Fútbol",
     "tipo_evento": "duelo",
-    "equipo_local": "Boca Juniors",
-    "equipo_visitante": "Quindío",
-    "subtitulo": "Boca Juniors vs. Quindío",
-    "referencia": "Boca Juniors vs. Quindío",
-    "hora_utc": "2026-11-29T10:00:00Z",
-    "hora_local_producto": "05:00",
+    "equipo_local": "Chile U17",
+    "equipo_visitante": "Morocco U17",
+    "subtitulo": "Copa Mundial Sub-17",
+    "referencia": "Copa Mundial Sub-17 - 16avos de Final",
+    "hora_utc": "2026-11-30T15:30:00Z",
+    "hora_local_producto": "10:30",
     "duracion_min": 150,
+    "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F587.png&w=400&output=webp&trim=10",
+    "logo_local": "https://flagcdn.com/256x192/cl.png",
+    "logo_visitante": "https://flagcdn.com/256x192/ma.png",
+    "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F587.png&w=400&output=webp&trim=10",
+    "tier": 2,
+    "origen": "inyector_lineal",
+    "origenes": [
+      "inyector_lineal",
+      "agy_lineales"
+    ],
+    "estado": "confirmado",
+    "estado_evento": "confirmado",
+    "confianza": "alta",
+    "puntuacion_confianza": 0.95,
+    "fuentes": [
+      {
+        "nombre": "DSPORTS",
+        "id_xtream": "187374",
+        "canal_lineal": "DSPORTS AR",
+        "pais": "AR"
+      },
+      {
+        "nombre": "DSPORTS FIGHT",
+        "id_xtream": "187381",
+        "canal_lineal": "DSPORTS AR",
+        "pais": "AR"
+      },
+      {
+        "nombre": "DirecTV Sports (1080p)",
+        "id_xtream": "429016",
+        "canal_lineal": "DSPORTS AR",
+        "pais": "AR"
+      }
+    ],
+    "canales_candidatos": [
+      "DSPORTS AR"
+    ],
+    "texto_original_crudo": "Chile vs. Marruecos - 12:30 - DSports",
+    "titulo_original_crudo": "Chile vs. Marruecos - 12:30 - DSports",
+    "conflictos_lineales": [
+      {
+        "canal": "DSPORTS AR",
+        "oponente_id": "lineal_dsports_ar_2ad3342a",
+        "oponente_titulo": "México vs. Argentina",
+        "oponente_hora": "10:00"
+      }
+    ],
+    "fecha_confirmada": true,
+    "contrastado_api": true,
+    "ronda": "",
+    "motivo_descarte": "conflicto_canal_no_corresponde"
+  },
+  {
+    "id": "lineal_win_sports_7db894c8",
+    "canales_mencionados_fuente": [],
+    "agenda_id": "",
+    "titulo": "Deportes Quindío vs Boca Jrs. de Cali",
+    "torneo": "Deportes Quindío vs. Boca Jrs. de Cali",
+    "categoria": "Fútbol",
+    "tipo_evento": "duelo",
+    "equipo_local": "Deportes Quindío",
+    "equipo_visitante": "Boca Jrs. de Cali",
+    "subtitulo": "Deportes Quindío vs. Boca Jrs. de Cali",
+    "referencia": "Deportes Quindío vs. Boca Jrs. de Cali",
+    "hora_utc": "2026-11-30T10:00:00Z",
+    "hora_local_producto": "05:00",
+    "duracion_min": 180,
     "logo_torneo": "",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F451.png&w=400&output=webp&trim=10",
-    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1461.png&w=400&output=webp&trim=10",
+    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1461.png&w=400&output=webp&trim=10",
+    "logo_visitante": "",
     "banner": "",
     "tier": 2,
     "origen": "inyector_lineal",
@@ -39,19 +106,19 @@
     "canales_candidatos": [
       "WIN SPORTS"
     ],
-    "texto_original_crudo": "Boca Juniors vs. Quindío. Final ida. Vive los partidos de la 40º edición del Torneo BetPlay Dimayor, la segunda división del fútbol profesional colombiano",
-    "titulo_original_crudo": "Boca Juniors vs. Quindío. Final ida. Vive los partidos de la 40º edición del Torneo BetPlay Dimayor, la segunda división del fútbol profesional colombiano",
+    "texto_original_crudo": "Deportes Quindío vs. Boca Jrs. de Cali. Final - Vuelta, Estadio Centenario. Vive los partidos de la 40º edición del Torneo BetPlay Dimayor, la segunda división del fútbol profesional colombiano",
+    "titulo_original_crudo": "Deportes Quindío vs. Boca Jrs. de Cali. Final - Vuelta, Estadio Centenario. Vive los partidos de la 40º edición del Torneo BetPlay Dimayor, la segunda división del fútbol profesional colombiano",
     "conflictos_lineales": [
       {
         "canal": "WIN SPORTS",
-        "oponente_id": "lineal_win_sports_a94b19e2",
+        "oponente_id": "lineal_win_sports_ab37db09",
         "oponente_titulo": "Ind. Medellín vs Once Caldas Quadrangular - 3,",
-        "oponente_hora": "03:00"
+        "oponente_hora": "03:30"
       },
       {
         "canal": "WIN SPORTS",
-        "oponente_id": "lineal_win_sports_4e307d0f",
-        "oponente_titulo": "Deportes Quindío vs Boca Jrs. de Cali",
+        "oponente_id": "lineal_win_sports_c45cda79",
+        "oponente_titulo": "Ind. Medellín vs Once Caldas Quadrangular - 3,",
         "oponente_hora": "05:00"
       }
     ],
@@ -59,97 +126,7 @@
     "motivo_descarte": "repeticion_diferido"
   },
   {
-    "id": "lineal_win_sports_106df34a",
-    "canales_mencionados_fuente": [],
-    "agenda_id": "",
-    "titulo": "Millonarios vs América de Cali Cuadrangulares",
-    "torneo": "Millonarios vs. América de Cali",
-    "categoria": "Fútbol",
-    "tipo_evento": "duelo",
-    "equipo_local": "Millonarios",
-    "equipo_visitante": "América de Cali Cuadrangulares",
-    "subtitulo": "Millonarios vs. América de Cali",
-    "referencia": "Millonarios vs. América de Cali",
-    "hora_utc": "2026-11-29T12:30:00Z",
-    "hora_local_producto": "07:30",
-    "duracion_min": 150,
-    "logo_torneo": "",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1125.png&w=400&output=webp&trim=10",
-    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Flwxcn71576156105.png&w=400&output=webp",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "mitv_win_sports"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "Win Sports (1080p)",
-        "id_xtream": "429171",
-        "canal_lineal": "WIN SPORTS",
-        "pais": "CO"
-      }
-    ],
-    "canales_candidatos": [
-      "WIN SPORTS"
-    ],
-    "texto_original_crudo": "Millonarios vs. América de Cali. Cuadrangulares. Vive los partidos de la 103º edición de la Categoría Primera A de fútbol profesional colombiano. Los amantes del fútbol podrán disfrutar de una competición que reune a los mejores 20 equipos a nivel nacional",
-    "titulo_original_crudo": "Millonarios vs. América de Cali. Cuadrangulares. Vive los partidos de la 103º edición de la Categoría Primera A de fútbol profesional colombiano. Los amantes del fútbol podrán disfrutar de una competición que reune a los mejores 20 equipos a nivel nacional",
-    "ronda": "",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "id": "lineal_win_sports_8d525b6a",
-    "canales_mencionados_fuente": [],
-    "agenda_id": "",
-    "titulo": "Rueda de Prensa",
-    "torneo": "Rueda de Prensa",
-    "categoria": "Ciclismo",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "Final",
-    "referencia": "Final • Rueda de prensa",
-    "hora_utc": "2026-11-29T15:30:00Z",
-    "hora_local_producto": "10:30",
-    "duracion_min": 300,
-    "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "mitv_win_sports"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "Win Sports (1080p)",
-        "id_xtream": "429171",
-        "canal_lineal": "WIN SPORTS",
-        "pais": "CO"
-      }
-    ],
-    "canales_candidatos": [
-      "WIN SPORTS"
-    ],
-    "texto_original_crudo": "Final - Vuelta, Torneo. Rueda de prensa",
-    "titulo_original_crudo": "Final - Vuelta, Torneo. Rueda de prensa",
-    "ronda": "Final",
-    "motivo_descarte": "programa_debate_noticiero"
-  },
-  {
-    "id": "lineal_win_sports_a94b19e2",
+    "id": "lineal_win_sports_ab37db09",
     "canales_mencionados_fuente": [],
     "agenda_id": "",
     "titulo": "Ind. Medellín vs Once Caldas Quadrangular - 3,",
@@ -160,9 +137,9 @@
     "equipo_visitante": "Once Caldas Quadrangular - 3,",
     "subtitulo": "Ind. Medellín vs. Once Caldas",
     "referencia": "Ind. Medellín vs. Once Caldas",
-    "hora_utc": "2026-11-29T08:00:00Z",
-    "hora_local_producto": "03:00",
-    "duracion_min": 150,
+    "hora_utc": "2026-11-30T08:30:00Z",
+    "hora_local_producto": "03:30",
+    "duracion_min": 125,
     "logo_torneo": "",
     "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fmzezh31783226830.png&w=400&output=webp",
     "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fnuh9kd1778085916.png&w=400&output=webp",
@@ -193,14 +170,14 @@
     "conflictos_lineales": [
       {
         "canal": "WIN SPORTS",
-        "oponente_id": "lineal_win_sports_bae5d8cd",
-        "oponente_titulo": "Boca Juniors vs Quindío",
+        "oponente_id": "lineal_win_sports_7db894c8",
+        "oponente_titulo": "Deportes Quindío vs Boca Jrs. de Cali",
         "oponente_hora": "05:00"
       },
       {
         "canal": "WIN SPORTS",
-        "oponente_id": "lineal_win_sports_4e307d0f",
-        "oponente_titulo": "Deportes Quindío vs Boca Jrs. de Cali",
+        "oponente_id": "lineal_win_sports_c45cda79",
+        "oponente_titulo": "Ind. Medellín vs Once Caldas Quadrangular - 3,",
         "oponente_hora": "05:00"
       }
     ],
@@ -208,24 +185,24 @@
     "motivo_descarte": "repeticion_diferido"
   },
   {
-    "id": "lineal_espn_ar_2432a0e2",
+    "id": "lineal_espn_ar_134ed248",
     "canales_mencionados_fuente": [],
     "agenda_id": "",
-    "titulo": "Clasificación",
-    "torneo": "Clasificación",
-    "categoria": "Ciclismo",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "Moto GP",
-    "referencia": "Clasificación - Moto GP",
-    "hora_utc": "2026-11-29T09:45:00Z",
-    "hora_local_producto": "04:45",
-    "duracion_min": 300,
-    "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+    "titulo": "Paris Saint-Germain vs FC Lorient",
+    "torneo": "Paris Saint-Germain vs. FC Lorient",
+    "categoria": "Fútbol",
+    "tipo_evento": "duelo",
+    "equipo_local": "Paris Saint-Germain",
+    "equipo_visitante": "FC Lorient",
+    "subtitulo": "Paris Saint-Germain vs. FC Lorient",
+    "referencia": "Paris Saint-Germain vs. FC Lorient",
+    "hora_utc": "2026-11-30T07:30:00Z",
+    "hora_local_producto": "02:30",
+    "duracion_min": 150,
+    "logo_torneo": "",
+    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F85.png&w=400&output=webp&trim=10",
+    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F97.png&w=400&output=webp&trim=10",
+    "banner": "",
     "tier": 2,
     "origen": "inyector_lineal",
     "origenes": [
@@ -253,44 +230,103 @@
     "canales_candidatos": [
       "ESPN AR"
     ],
-    "texto_original_crudo": "Gran Premio de la Comunidad Valenciana, Circuito Ricardo Tormo. Clasificación - Moto GP. Vive las carreras de clasificación de la 78º edición de la Moto GP, la categoría principal del Campeonato Mundial de Motociclismo",
-    "titulo_original_crudo": "Gran Premio de la Comunidad Valenciana, Circuito Ricardo Tormo. Clasificación - Moto GP. Vive las carreras de clasificación de la 78º edición de la Moto GP, la categoría principal del Campeonato Mundial de Motociclismo",
+    "texto_original_crudo": "Paris Saint-Germain vs. FC Lorient. Fecha 12, Parc des Princes. Vive las emociones de los partidos de la 89º edición de la Ligue 1 de Francia. Los amantes del fútbol podrán disfrutar de la máxima competición profesional en el país",
+    "titulo_original_crudo": "Paris Saint-Germain vs. FC Lorient. Fecha 12, Parc des Princes. Vive las emociones de los partidos de la 89º edición de la Ligue 1 de Francia. Los amantes del fútbol podrán disfrutar de la máxima competición profesional en el país",
     "conflictos_lineales": [
       {
         "canal": "ESPN AR",
-        "oponente_id": "lineal_espn_ar_6528f5ec",
-        "oponente_titulo": "Nottingham Forest vs Chelsea",
-        "oponente_hora": "05:50"
+        "oponente_id": "lineal_espn_ar_f129204a",
+        "oponente_titulo": "Real Madrid vs Dep. Alavés",
+        "oponente_hora": "04:30"
       },
       {
         "canal": "ESPN AR",
-        "oponente_id": "lineal_espn_ar_f9a6fc8b",
+        "oponente_id": "lineal_espn_ar_085c6e03",
+        "oponente_titulo": "Ipswich Town vs Aston Villa",
+        "oponente_hora": "02:00"
+      }
+    ],
+    "ronda": "",
+    "motivo_descarte": "repeticion_diferido"
+  },
+  {
+    "id": "lineal_espn_ar_f129204a",
+    "canales_mencionados_fuente": [],
+    "agenda_id": "",
+    "titulo": "Real Madrid vs Dep. Alavés",
+    "torneo": "Real Madrid vs. Dep. Alavés",
+    "categoria": "Fútbol",
+    "tipo_evento": "duelo",
+    "equipo_local": "Real Madrid",
+    "equipo_visitante": "Dep. Alavés",
+    "subtitulo": "Real Madrid vs. Dep. Alavés",
+    "referencia": "Real Madrid vs. Dep. Alavés",
+    "hora_utc": "2026-11-30T09:30:00Z",
+    "hora_local_producto": "04:30",
+    "duracion_min": 125,
+    "logo_torneo": "",
+    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fvwvwrw1473502969.png&w=400&output=webp",
+    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F542.png&w=400&output=webp&trim=10",
+    "banner": "",
+    "tier": 2,
+    "origen": "inyector_lineal",
+    "origenes": [
+      "inyector_lineal",
+      "mitv_espn_ar"
+    ],
+    "estado": "confirmado",
+    "estado_evento": "confirmado",
+    "confianza": "alta",
+    "puntuacion_confianza": 0.95,
+    "fuentes": [
+      {
+        "nombre": "ESPN",
+        "id_xtream": "273604",
+        "canal_lineal": "ESPN AR",
+        "pais": "AR"
+      },
+      {
+        "nombre": "ESPN",
+        "id_xtream": "273605",
+        "canal_lineal": "ESPN AR",
+        "pais": "AR"
+      }
+    ],
+    "canales_candidatos": [
+      "ESPN AR"
+    ],
+    "texto_original_crudo": "Real Madrid vs. Dep. Alavés. Fecha 14, Santiago Bernabéu Stadium. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
+    "titulo_original_crudo": "Real Madrid vs. Dep. Alavés. Fecha 14, Santiago Bernabéu Stadium. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
+    "conflictos_lineales": [
+      {
+        "canal": "ESPN AR",
+        "oponente_id": "lineal_espn_ar_134ed248",
         "oponente_titulo": "Paris Saint-Germain vs FC Lorient",
         "oponente_hora": "02:30"
       }
     ],
-    "ronda": "Moto GP",
-    "motivo_descarte": "sesion_motor_anacronica_o_residuo"
+    "ronda": "",
+    "motivo_descarte": "repeticion_diferido"
   },
   {
-    "id": "lineal_espn_ar_0e9c1c54",
+    "id": "lineal_espn_ar_7ae04a48",
     "canales_mencionados_fuente": [],
     "agenda_id": "",
-    "titulo": "Moto GP",
-    "torneo": "Moto GP",
-    "categoria": "Motor",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "Sprint Race",
-    "referencia": "Moto GP - Sprint Race",
-    "hora_utc": "2026-11-29T21:45:00Z",
-    "hora_local_producto": "16:45",
-    "duracion_min": 300,
-    "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+    "titulo": "Escocia vs Argentina Rugby Nations Championship",
+    "torneo": "Escocia vs. Argentina",
+    "categoria": "Rugby",
+    "tipo_evento": "duelo",
+    "equipo_local": "Escocia",
+    "equipo_visitante": "Argentina Rugby Nations Championship",
+    "subtitulo": "Escocia vs. Argentina",
+    "referencia": "Escocia vs. Argentina",
+    "hora_utc": "2026-11-30T12:30:00Z",
+    "hora_local_producto": "07:30",
+    "duracion_min": 150,
+    "logo_torneo": "",
+    "logo_local": "https://flagcdn.com/256x192/gb-sct.png",
+    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F460.png&w=400&output=webp&trim=10",
+    "banner": "",
     "tier": 2,
     "origen": "inyector_lineal",
     "origenes": [
@@ -318,44 +354,140 @@
     "canales_candidatos": [
       "ESPN AR"
     ],
-    "texto_original_crudo": "Gran Premio de la Comunidad Valenciana, Circuito Ricardo Tormo. Moto GP - Sprint Race. Vive las emociones de la instancia de Sprint Race de la 78º edición de la Moto GP, la categoría principal del Campeonato Mundial de Motociclismo",
-    "titulo_original_crudo": "Gran Premio de la Comunidad Valenciana, Circuito Ricardo Tormo. Moto GP - Sprint Race. Vive las emociones de la instancia de Sprint Race de la 78º edición de la Moto GP, la categoría principal del Campeonato Mundial de Motociclismo",
+    "texto_original_crudo": "Escocia vs. Argentina. Rugby Nations Championship. Doce equipos de rugby, del hemisferio norte contra el hemisferio sur, compiten en el Campeonato de Naciones. Seis rondas y un fin de semana de finales sin precedentes determinarán la nación dominante",
+    "titulo_original_crudo": "Escocia vs. Argentina. Rugby Nations Championship. Doce equipos de rugby, del hemisferio norte contra el hemisferio sur, compiten en el Campeonato de Naciones. Seis rondas y un fin de semana de finales sin precedentes determinarán la nación dominante",
+    "ronda": "",
+    "motivo_descarte": "repeticion_diferido"
+  },
+  {
+    "id": "lineal_espn_ar_aad9233b",
+    "canales_mencionados_fuente": [],
+    "agenda_id": "",
+    "titulo": "Sudáfrica vs Francia Rugby Nations Championship",
+    "torneo": "Sudáfrica vs. Francia",
+    "categoria": "Rugby",
+    "tipo_evento": "duelo",
+    "equipo_local": "Sudáfrica",
+    "equipo_visitante": "Francia Rugby Nations Championship",
+    "subtitulo": "Sudáfrica vs. Francia",
+    "referencia": "Sudáfrica vs. Francia",
+    "hora_utc": "2026-11-30T15:55:00Z",
+    "hora_local_producto": "10:55",
+    "duracion_min": 150,
+    "logo_torneo": "",
+    "logo_local": "https://flagcdn.com/256x192/za.png",
+    "logo_visitante": "",
+    "banner": "",
+    "tier": 2,
+    "origen": "inyector_lineal",
+    "origenes": [
+      "inyector_lineal",
+      "mitv_espn_ar"
+    ],
+    "estado": "confirmado",
+    "estado_evento": "confirmado",
+    "confianza": "alta",
+    "puntuacion_confianza": 0.95,
+    "fuentes": [
+      {
+        "nombre": "ESPN",
+        "id_xtream": "273604",
+        "canal_lineal": "ESPN AR",
+        "pais": "AR"
+      },
+      {
+        "nombre": "ESPN",
+        "id_xtream": "273605",
+        "canal_lineal": "ESPN AR",
+        "pais": "AR"
+      }
+    ],
+    "canales_candidatos": [
+      "ESPN AR"
+    ],
+    "texto_original_crudo": "Sudáfrica vs. Francia. Rugby Nations Championship. Doce equipos de rugby, del hemisferio norte contra el hemisferio sur, compiten en el Campeonato de Naciones. Seis rondas y un fin de semana de finales sin precedentes determinarán la nación dominante",
+    "titulo_original_crudo": "Sudáfrica vs. Francia. Rugby Nations Championship. Doce equipos de rugby, del hemisferio norte contra el hemisferio sur, compiten en el Campeonato de Naciones. Seis rondas y un fin de semana de finales sin precedentes determinarán la nación dominante",
+    "ronda": "",
+    "motivo_descarte": "repeticion_diferido"
+  },
+  {
+    "id": "lineal_espn_ar_085c6e03",
+    "canales_mencionados_fuente": [],
+    "agenda_id": "",
+    "titulo": "Ipswich Town vs Aston Villa",
+    "torneo": "Ipswich Town vs. Aston Villa",
+    "categoria": "Fútbol",
+    "tipo_evento": "duelo",
+    "equipo_local": "Ipswich Town",
+    "equipo_visitante": "Aston Villa",
+    "subtitulo": "Ipswich Town vs. Aston Villa",
+    "referencia": "Ipswich Town vs. Aston Villa",
+    "hora_utc": "2026-11-30T07:00:00Z",
+    "hora_local_producto": "02:00",
+    "duracion_min": 150,
+    "logo_torneo": "",
+    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F20094.png&w=400&output=webp&trim=10",
+    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F24970.png&w=400&output=webp&trim=10",
+    "banner": "",
+    "tier": 2,
+    "origen": "inyector_lineal",
+    "origenes": [
+      "inyector_lineal",
+      "mitv_espn_ar"
+    ],
+    "estado": "confirmado",
+    "estado_evento": "confirmado",
+    "confianza": "alta",
+    "puntuacion_confianza": 0.95,
+    "fuentes": [
+      {
+        "nombre": "ESPN",
+        "id_xtream": "273604",
+        "canal_lineal": "ESPN AR",
+        "pais": "AR"
+      },
+      {
+        "nombre": "ESPN",
+        "id_xtream": "273605",
+        "canal_lineal": "ESPN AR",
+        "pais": "AR"
+      }
+    ],
+    "canales_candidatos": [
+      "ESPN AR"
+    ],
+    "texto_original_crudo": "Ipswich Town vs. Aston Villa. Fecha 12, Portman Road Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+    "titulo_original_crudo": "Ipswich Town vs. Aston Villa. Fecha 12, Portman Road Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
     "conflictos_lineales": [
       {
         "canal": "ESPN AR",
-        "oponente_id": "lineal_espn_ar_b0bc205d",
-        "oponente_titulo": "Inter vs Genoa",
-        "oponente_hora": "14:30"
-      },
-      {
-        "canal": "ESPN AR",
-        "oponente_id": "lineal_espn_ar_163bcd7a",
-        "oponente_titulo": "Inglaterra vs Nueva Zelanda Rugby Nations Championship",
-        "oponente_hora": "18:00"
+        "oponente_id": "lineal_espn_ar_134ed248",
+        "oponente_titulo": "Paris Saint-Germain vs FC Lorient",
+        "oponente_hora": "02:30"
       }
     ],
-    "ronda": "Sprint Race",
-    "motivo_descarte": "sesion_motor_anacronica_o_residuo"
+    "ronda": "",
+    "motivo_descarte": "repeticion_diferido"
   },
   {
-    "id": "lineal_espn_3_ar_c4c08260",
+    "id": "lineal_espn_3_ar_9e0bf2ae",
     "canales_mencionados_fuente": [],
     "agenda_id": "",
-    "titulo": "Moto GP",
-    "torneo": "Moto GP",
-    "categoria": "Motor",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "Sprint Race",
-    "referencia": "Sprint Race • Gran Premio de Portugal, Autódromo Internacional do Algarve • Moto GP - Sprint Race",
-    "hora_utc": "2026-11-29T13:30:00Z",
-    "hora_local_producto": "08:30",
-    "duracion_min": 300,
-    "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+    "titulo": "Levante vs R. Racing Club",
+    "torneo": "Levante vs. R. Racing Club",
+    "categoria": "Fútbol",
+    "tipo_evento": "duelo",
+    "equipo_local": "Levante",
+    "equipo_visitante": "R. Racing Club",
+    "subtitulo": "Levante vs. R. Racing Club",
+    "referencia": "Levante vs. R. Racing Club",
+    "hora_utc": "2026-11-30T10:30:00Z",
+    "hora_local_producto": "05:30",
+    "duracion_min": 150,
+    "logo_torneo": "",
+    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F539.png&w=400&output=webp&trim=10",
+    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fvi4mu41695734959.png&w=400&output=webp",
+    "banner": "",
     "tier": 2,
     "origen": "inyector_lineal",
     "origenes": [
@@ -377,216 +509,13 @@
     "canales_candidatos": [
       "ESPN 3 AR"
     ],
-    "texto_original_crudo": "Gran Premio de Portugal, Autódromo Internacional do Algarve. Moto GP - Sprint Race. Vive las emociones de la instancia de Sprint Race de la 78º edición de la Moto GP, la categoría principal del Campeonato Mundial de Motociclismo",
-    "titulo_original_crudo": "Gran Premio de Portugal, Autódromo Internacional do Algarve. Moto GP - Sprint Race. Vive las emociones de la instancia de Sprint Race de la 78º edición de la Moto GP, la categoría principal del Campeonato Mundial de Motociclismo",
-    "conflictos_lineales": [
-      {
-        "canal": "ESPN 3 AR",
-        "oponente_id": "lineal_espn_3_ar_51830932",
-        "oponente_titulo": "Venezia vs Bologna",
-        "oponente_hora": "06:30"
-      }
-    ],
-    "ronda": "Sprint Race",
-    "motivo_descarte": "sesion_motor_anacronica_o_residuo"
-  },
-  {
-    "id": "lineal_tyc_sports_61ce5e59",
-    "canales_mencionados_fuente": [],
-    "agenda_id": "",
-    "titulo": "El Relato de Vélez vs Independiente por los 4tos de",
-    "torneo": "El Relato de Vélez vs. Independiente por los 4tos de",
-    "categoria": "Fútbol",
-    "tipo_evento": "duelo",
-    "equipo_local": "El Relato de Vélez",
-    "equipo_visitante": "Independiente por los 4tos de",
-    "subtitulo": "El Relato de Vélez vs. Independiente por los 4tos de • Final",
-    "referencia": "El relato de Vélez vs. Independiente por los 4tos de Final del Torneo Clausura",
-    "hora_utc": "2026-11-29T23:00:00Z",
-    "hora_local_producto": "18:00",
-    "duracion_min": 150,
-    "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/torneo_betano.png",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F3381.png&w=400&output=webp&trim=10",
-    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Feki4nd1580842605.png&w=400&output=webp",
-    "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/torneo_betano.png",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "mitv_tyc_sports"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "TYC SPORTS HD",
-        "id_xtream": "187371",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      },
-      {
-        "nombre": "TyC Sports Latin America (1080p)",
-        "id_xtream": "429165",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      },
-      {
-        "nombre": "TyC Sports USA",
-        "id_xtream": "429166",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      }
-    ],
-    "canales_candidatos": [
-      "TYC SPORTS"
-    ],
-    "texto_original_crudo": "El relato de Vélez vs. Independiente por los 4tos de Final del Torneo Clausura. Domingol. La mejor manera de vivir la pasión del futbol como si estuvieras en la cancha. El relato de los partidos más importantes de cada fecha, móviles en todos los estadios, la previa y el post de cada partido",
-    "titulo_original_crudo": "El relato de Vélez vs. Independiente por los 4tos de Final del Torneo Clausura. Domingol. La mejor manera de vivir la pasión del futbol como si estuvieras en la cancha. El relato de los partidos más importantes de cada fecha, móviles en todos los estadios, la previa y el post de cada partido",
-    "conflictos_lineales": [
-      {
-        "canal": "TYC SPORTS",
-        "oponente_id": "lineal_tyc_sports_84f91e79",
-        "oponente_titulo": "El relato de Instituto vs River por los 4tos de",
-        "oponente_hora": "20:00"
-      }
-    ],
-    "ronda": "Final",
-    "motivo_descarte": "programa_debate_noticiero"
-  },
-  {
-    "id": "lineal_tyc_sports_84f91e79",
-    "canales_mencionados_fuente": [],
-    "agenda_id": "",
-    "titulo": "El Relato de Instituto vs River por los 4tos de",
-    "torneo": "El Relato de Instituto vs. River por los 4tos de",
-    "categoria": "Fútbol",
-    "tipo_evento": "duelo",
-    "equipo_local": "El Relato de Instituto",
-    "equipo_visitante": "River por los 4tos de",
-    "subtitulo": "El Relato de Instituto vs. River por los 4tos de • final",
-    "referencia": "El relato de Instituto vs. River por los 4tos de final del Torneo Clausura",
-    "hora_utc": "2026-11-30T01:00:00Z",
-    "hora_local_producto": "20:00",
-    "duracion_min": 150,
-    "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/torneo_betano.png",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F478.png&w=400&output=webp",
-    "logo_visitante": "",
-    "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/torneo_betano.png",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "mitv_tyc_sports"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "TYC SPORTS HD",
-        "id_xtream": "187371",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      },
-      {
-        "nombre": "TyC Sports Latin America (1080p)",
-        "id_xtream": "429165",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      },
-      {
-        "nombre": "TyC Sports USA",
-        "id_xtream": "429166",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      }
-    ],
-    "canales_candidatos": [
-      "TYC SPORTS"
-    ],
-    "texto_original_crudo": "El relato de Instituto vs. River por los 4tos de final del Torneo Clausura. Domingol. La mejor manera de vivir la pasión del futbol como si estuvieras en la cancha. El relato de los partidos más importantes de cada fecha, móviles en todos los estadios, la previa y el post de cada partido",
-    "titulo_original_crudo": "El relato de Instituto vs. River por los 4tos de final del Torneo Clausura. Domingol. La mejor manera de vivir la pasión del futbol como si estuvieras en la cancha. El relato de los partidos más importantes de cada fecha, móviles en todos los estadios, la previa y el post de cada partido",
-    "conflictos_lineales": [
-      {
-        "canal": "TYC SPORTS",
-        "oponente_id": "lineal_tyc_sports_61ce5e59",
-        "oponente_titulo": "El relato de Vélez vs Independiente por los 4tos de",
-        "oponente_hora": "18:00"
-      }
-    ],
-    "ronda": "final",
-    "motivo_descarte": "programa_debate_noticiero"
-  },
-  {
-    "id": "lineal_tyc_sports_8d9a7625",
-    "canales_mencionados_fuente": [],
-    "agenda_id": "",
-    "titulo": "Relato Vélez vs Independiente Ko 20 / Instituto vs. River - Ko 22 Domingol",
-    "torneo": "Relato Vélez vs. Independiente Ko 20 / Instituto vs. River - Ko 22",
-    "categoria": "Fútbol",
-    "tipo_evento": "duelo",
-    "equipo_local": "Relato Vélez",
-    "equipo_visitante": "Independiente Ko 20 / Instituto vs. River - Ko 22 Domingol",
-    "subtitulo": "Relato Vélez vs. Independiente Ko 20 / Instituto vs. River - Ko 22",
-    "referencia": "Relato Vélez vs. Independiente Ko 20 / Instituto vs. River - Ko 22",
-    "hora_utc": "2026-11-29T03:00:00Z",
-    "hora_local_producto": "22:00",
-    "duracion_min": 125,
-    "logo_torneo": "",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F3381.png&w=400&output=webp&trim=10",
-    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Feki4nd1580842605.png&w=400&output=webp",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "mitv_tyc_sports"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "TYC SPORTS HD",
-        "id_xtream": "187371",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      },
-      {
-        "nombre": "TyC Sports Latin America (1080p)",
-        "id_xtream": "429165",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      },
-      {
-        "nombre": "TyC Sports USA",
-        "id_xtream": "429166",
-        "canal_lineal": "TYC SPORTS",
-        "pais": "AR"
-      }
-    ],
-    "canales_candidatos": [
-      "TYC SPORTS"
-    ],
-    "texto_original_crudo": "Relato Vélez vs. Independiente Ko 20 / Instituto vs. River - Ko 22. Domingol. La mejor manera de vivir la pasión del futbol como si estuvieras en la cancha. El relato de los partidos más importantes de cada fecha, móviles en todos los estadios, la previa y el post de cada partido",
-    "titulo_original_crudo": "Relato Vélez vs. Independiente Ko 20 / Instituto vs. River - Ko 22. Domingol. La mejor manera de vivir la pasión del futbol como si estuvieras en la cancha. El relato de los partidos más importantes de cada fecha, móviles en todos los estadios, la previa y el post de cada partido",
-    "conflictos_lineales": [
-      {
-        "canal": "TYC SPORTS",
-        "oponente_id": "lineal_tyc_sports_95c98379",
-        "oponente_titulo": "Alan Crenz vs Jonathan Mena / Marco García vs. Víctor López Galaz Boxeo de primera",
-        "oponente_hora": "23:00"
-      }
-    ],
+    "texto_original_crudo": "Levante vs. R. Racing Club. Fecha 14, Estadio Ciudad de Valencia. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
+    "titulo_original_crudo": "Levante vs. R. Racing Club. Fecha 14, Estadio Ciudad de Valencia. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
     "ronda": "",
-    "motivo_descarte": "programa_debate_noticiero"
+    "motivo_descarte": "repeticion_diferido"
   },
   {
-    "id": "lineal_tyc_sports_5db2ec57",
+    "id": "lineal_tyc_sports_733aa483",
     "canales_mencionados_fuente": [],
     "agenda_id": "",
     "titulo": "Hay Equipo vs LA Juntada de los Artistas Hay Equipo",
@@ -597,9 +526,9 @@
     "equipo_visitante": "LA Juntada de los Artistas Hay Equipo",
     "subtitulo": "Hay Equipo vs. LA Juntada de los Artistas",
     "referencia": "Hay equipo vs. La juntada de los artistas",
-    "hora_utc": "2026-11-29T08:30:00Z",
+    "hora_utc": "2026-11-30T08:30:00Z",
     "hora_local_producto": "03:30",
-    "duracion_min": 150,
+    "duracion_min": 125,
     "logo_torneo": "",
     "logo_local": "",
     "logo_visitante": "",
@@ -640,392 +569,10 @@
     "texto_original_crudo": "Hay equipo vs. La juntada de los artistas. Hay equipo. El equipo de periodistas de TyC Sports se mide frente a combinados de diferentes orígenes en un partido de fútbol para luego entrevistarlos en un ambiente cálido y distendido",
     "titulo_original_crudo": "Hay equipo vs. La juntada de los artistas. Hay equipo. El equipo de periodistas de TyC Sports se mide frente a combinados de diferentes orígenes en un partido de fútbol para luego entrevistarlos en un ambiente cálido y distendido",
     "ronda": "",
-    "motivo_descarte": "programa_debate_noticiero"
-  },
-  {
-    "id": "lineal_eurosport_1_68a4f51b",
-    "canales_mencionados_fuente": [
-      "EUROSPORT 1"
-    ],
-    "agenda_id": "",
-    "titulo": "Copa del Mundo de Saltos de Esquí M - Ruka",
-    "torneo": "T2627 | Trampolín Largo - Día 1",
-    "categoria": "Otros Deportes",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "T2627",
-    "referencia": "T2627 | Trampolín largo - Día 1",
-    "hora_utc": "2026-11-30T04:00:00Z",
-    "hora_local_producto": "23:00",
-    "duracion_min": 130,
-    "logo_torneo": "",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "sincroguia_eurosport_1"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "EUROSPORT 1 FHD",
-        "id_xtream": "317038",
-        "canal_lineal": "EUROSPORT 1",
-        "pais": "ES"
-      }
-    ],
-    "canales_candidatos": [
-      "EUROSPORT 1"
-    ],
-    "texto_original_crudo": "Copa del mundo de saltos de esquí M - Ruka - T2627 | Trampolín largo - Día 1 (05:00 a 06:50 EUROSPORT 1)",
-    "titulo_original_crudo": "Copa del mundo de saltos de esquí M - Ruka - T2627 | Trampolín largo - Día 1 (05:00 a 06:50 EUROSPORT 1)",
-    "ronda": "T2627",
     "motivo_descarte": "repeticion_diferido"
   },
   {
-    "id": "lineal_eurosport_2_e2dacb75",
-    "canales_mencionados_fuente": [
-      "EUROSPORT 2"
-    ],
-    "agenda_id": "",
-    "titulo": "Campeonato del Reino Unido de Snooker",
-    "torneo": "T2026 | Día 1 - 1ª Ronda",
-    "categoria": "Snooker",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "T2026",
-    "referencia": "Campeonato del Reino Unido de Snooker - T2026 | Día 1 - 1ª Ronda (05:00 a 07:00 Eurosport) • T2026 | Día 1 - 1ª ronda",
-    "hora_utc": "2026-11-30T04:00:00Z",
-    "hora_local_producto": "23:00",
-    "duracion_min": 300,
-    "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "sincroguia_eurosport_2"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "EUROSPORT 2 FHD (B)",
-        "id_xtream": "317035",
-        "canal_lineal": "EUROSPORT 2",
-        "pais": "ES"
-      }
-    ],
-    "canales_candidatos": [
-      "EUROSPORT 2"
-    ],
-    "texto_original_crudo": "Campeonato del Reino Unido de snooker - T2026 | Día 1 - 1ª ronda (05:00 a 07:00 EUROSPORT 2)",
-    "titulo_original_crudo": "Campeonato del Reino Unido de snooker - T2026 | Día 1 - 1ª ronda (05:00 a 07:00 EUROSPORT 2)",
-    "ronda": "T2026",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "nombre": "20:00 - NCAA Football - Nevada vs UNLV",
-    "id_xtream": "501009",
-    "razon": "duelo_disputado_ayer (Nevada vs Unlv)"
-  },
-  {
-    "nombre": "20:30 - NCAA Football - Baylor vs. #18 Houston",
-    "id_xtream": "501011",
-    "razon": "duelo_disputado_ayer (Baylor vs 18 Houston)"
-  },
-  {
-    "nombre": "20:30 - NCAA Football - Texas State vs Utah State",
-    "id_xtream": "501012",
-    "razon": "duelo_disputado_ayer (Texas State vs Utah State)"
-  },
-  {
-    "nombre": "21:00 - NCAA Football - Oregon State vs. Fresno St",
-    "id_xtream": "501014",
-    "razon": "duelo_disputado_ayer (Oregon State vs Fresno St)"
-  },
-  {
-    "nombre": "21:30 - MLS 11 - Portland vs. Dallas (English)",
-    "id_xtream": "501015",
-    "razon": "duelo_disputado_ayer (Portland vs Dallas (English))"
-  },
-  {
-    "nombre": "21:30 - MLS 12 - Portland vs. Dallas (Spanish)",
-    "id_xtream": "501016",
-    "razon": "duelo_disputado_ayer (Portland vs Dallas ())"
-  },
-  {
-    "nombre": "11/28 PELEAS 10:00am Agit Kabayel - Nelson Hysa (Prelims)",
-    "id_xtream": "372016",
-    "razon": "fecha_ajena (11/28)"
-  },
-  {
-    "nombre": "11/28 11:00am Musas Fight Night 4 Loriga v Cariaco",
-    "id_xtream": "372017",
-    "razon": "fecha_ajena (11/28)"
-  },
-  {
-    "nombre": "11/28 PELEAS 1:00pm Agit Kabayel - Nelson Hysa (Main Cards)",
-    "id_xtream": "372015",
-    "razon": "fecha_ajena (11/28)"
-  },
-  {
-    "nombre": "11/28 12:00pm KOK Fight Night",
-    "id_xtream": "137283",
-    "razon": "fecha_ajena (11/28)"
-  },
-  {
-    "nombre": "11/28 12:00pm Memphis Wrestling Thanksgiving Little Boogeyman",
-    "id_xtream": "208175",
-    "razon": "fecha_ajena (11/28)"
-  },
-  {
-    "nombre": "11/28 1:00pm Cage Warriors 215",
-    "id_xtream": "208176",
-    "razon": "fecha_ajena (11/28)"
-  },
-  {
-    "nombre": "11/28 2:00pm True Grit Wrestling Test Your Mettle",
-    "id_xtream": "466748",
-    "razon": "fecha_ajena (11/28)"
-  },
-  {
-    "nombre": "11/28 5:00pm WWE Survivor Series War Games",
-    "id_xtream": "466749",
-    "razon": "fecha_ajena (11/28)"
-  },
-  {
-    "nombre": "10/17 UFC 8:00pm Mike Malott vs. Joaquin Buckley = CITYTV CANADA",
-    "id_xtream": "469079",
-    "razon": "fecha_ajena (10/17)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - San Marcos de Arica vs San Luis",
-    "id_xtream": "492687",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - Magallanes vs Deportes Antofagasta",
-    "id_xtream": "492690",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - Unión San Felipe vs Unión Española",
-    "id_xtream": "492693",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - Deportes Santa Cruz vs Rangers de Talca",
-    "id_xtream": "492696",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - San Marcos de Arica vs San Luis",
-    "id_xtream": "454298",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - Cobreloa vs Deportes Puerto Montt",
-    "id_xtream": "454301",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - Magallanes vs Deportes Antofagasta",
-    "id_xtream": "429417",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - Unión San Felipe vs Unión Española",
-    "id_xtream": "429416",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - Cobreloa vs Deportes Puerto Montt",
-    "id_xtream": "429414",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "15/11 - 18:00 - Deportes Santa Cruz vs Rangers de Talca",
-    "id_xtream": "429415",
-    "razon": "fecha_ajena (15/11)"
-  },
-  {
-    "nombre": "Soccer 09/07 09:00am - Argentina vs Egypt: FIFA World Cup 2026",
-    "id_xtream": "446712",
-    "razon": "fecha_ajena (09/07)"
-  },
-  {
-    "nombre": "Soccer 09/07 11:00am - Argentina vs Egypt: FIFA World Cup 2026",
-    "id_xtream": "446713",
-    "razon": "fecha_ajena (09/07)"
-  },
-  {
-    "id": "lineal_win_sports_4e307d0f",
-    "canales_mencionados_fuente": [],
-    "agenda_id": "",
-    "titulo": "Deportes Quindío vs Boca Jrs. de Cali",
-    "torneo": "Deportes Quindío vs. Boca Jrs. de Cali",
-    "categoria": "Fútbol",
-    "tipo_evento": "duelo",
-    "equipo_local": "Deportes Quindío",
-    "equipo_visitante": "Boca Jrs. de Cali",
-    "subtitulo": "Deportes Quindío vs. Boca Jrs. de Cali",
-    "referencia": "Deportes Quindío vs. Boca Jrs. de Cali",
-    "hora_utc": "2026-11-29T10:00:00Z",
-    "hora_local_producto": "05:00",
-    "duracion_min": 180,
-    "logo_torneo": "",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1461.png&w=400&output=webp&trim=10",
-    "logo_visitante": "",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "mitv_win_sports"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "Win Sports (1080p)",
-        "id_xtream": "429171",
-        "canal_lineal": "WIN SPORTS",
-        "pais": "CO"
-      }
-    ],
-    "canales_candidatos": [
-      "WIN SPORTS"
-    ],
-    "texto_original_crudo": "Deportes Quindío vs. Boca Jrs. de Cali. Final - Vuelta, Estadio Centenario. Vive los partidos de la 40º edición del Torneo BetPlay Dimayor, la segunda división del fútbol profesional colombiano",
-    "titulo_original_crudo": "Deportes Quindío vs. Boca Jrs. de Cali. Final - Vuelta, Estadio Centenario. Vive los partidos de la 40º edición del Torneo BetPlay Dimayor, la segunda división del fútbol profesional colombiano",
-    "conflictos_lineales": [
-      {
-        "canal": "WIN SPORTS",
-        "oponente_id": "lineal_win_sports_805480ce",
-        "oponente_titulo": "Ind. Medellín vs Once Caldas Quadrangular - 3,",
-        "oponente_hora": "03:30"
-      },
-      {
-        "canal": "WIN SPORTS",
-        "oponente_id": "lineal_win_sports_75b73564",
-        "oponente_titulo": "Ind. Medellín vs Once Caldas Quadrangular - 3,",
-        "oponente_hora": "05:00"
-      }
-    ],
-    "ronda": "",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "id": "lineal_win_sports_d6512af3",
-    "canales_mencionados_fuente": [],
-    "agenda_id": "",
-    "titulo": "Coritiba vs Flamengo",
-    "torneo": "Coritiba vs. Flamengo",
-    "categoria": "Fútbol",
-    "tipo_evento": "duelo",
-    "equipo_local": "Coritiba",
-    "equipo_visitante": "Flamengo",
-    "subtitulo": "Coritiba vs. Flamengo",
-    "referencia": "Coritiba vs. Flamengo",
-    "hora_utc": "2026-11-29T05:00:00Z",
-    "hora_local_producto": "00:00",
-    "duracion_min": 150,
-    "logo_torneo": "",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F147.png&w=400&output=webp&trim=10",
-    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F11054.png&w=400&output=webp&trim=10",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "mitv_win_sports"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "Win Sports (1080p)",
-        "id_xtream": "429171",
-        "canal_lineal": "WIN SPORTS",
-        "pais": "CO"
-      }
-    ],
-    "canales_candidatos": [
-      "WIN SPORTS"
-    ],
-    "texto_original_crudo": "Coritiba vs. Flamengo. Fecha 37, Estádio Couto Pereira. Vive los partidos de la 69º edición del Brasileirão, donde 20 equipos se enfrentan en partidos de ida y vuelta en un todos contra todos. Al final de las 38 fechas el club con la mayor cantidad de puntos será el campeón",
-    "titulo_original_crudo": "Coritiba vs. Flamengo. Fecha 37, Estádio Couto Pereira. Vive los partidos de la 69º edición del Brasileirão, donde 20 equipos se enfrentan en partidos de ida y vuelta en un todos contra todos. Al final de las 38 fechas el club con la mayor cantidad de puntos será el campeón",
-    "ronda": "",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "id": "lineal_espn_3_ar_477d1c41",
-    "canales_mencionados_fuente": [],
-    "agenda_id": "",
-    "titulo": "Feyenoord vs Ajax",
-    "torneo": "Feyenoord vs. Ajax",
-    "categoria": "Fútbol",
-    "tipo_evento": "duelo",
-    "equipo_local": "Feyenoord",
-    "equipo_visitante": "Ajax",
-    "subtitulo": "Feyenoord vs. Ajax",
-    "referencia": "Feyenoord vs. Ajax",
-    "hora_utc": "2026-11-29T05:00:00Z",
-    "hora_local_producto": "00:00",
-    "duracion_min": 150,
-    "logo_torneo": "",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F7981.png&w=400&output=webp&trim=10",
-    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F194.png&w=400&output=webp&trim=10",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "mitv_espn_3_ar"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "07:30 - Eredivisie - Feyenoord vs. Ajax",
-        "id_xtream": "500918"
-      },
-      {
-        "nombre": "ESPN 3",
-        "id_xtream": "273609",
-        "canal_lineal": "ESPN 3 AR",
-        "pais": "AR"
-      }
-    ],
-    "canales_candidatos": [
-      "ESPN 3 AR"
-    ],
-    "texto_original_crudo": "Feyenoord vs. Ajax. Fecha 14, Stadion Feijenoord. Vive las emociones de los partidos de la 71º edición de la Eredivisie, la máxima competición profesional de fútbol en Países Bajos que reúne a los equipos más destacados del país en encuentros cargados de adrenalina y competencia",
-    "titulo_original_crudo": "Feyenoord vs. Ajax. Fecha 14, Stadion Feijenoord. Vive las emociones de los partidos de la 71º edición de la Eredivisie, la máxima competición profesional de fútbol en Países Bajos que reúne a los equipos más destacados del país en encuentros cargados de adrenalina y competencia",
-    "ronda": "",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "id": "lineal_tyc_sports_d0da67e7",
+    "id": "lineal_tyc_sports_4739e519",
     "canales_mencionados_fuente": [],
     "agenda_id": "",
     "titulo": "Hay Equipo vs Un Poco de Ruido Hay Equipo",
@@ -1036,7 +583,7 @@
     "equipo_visitante": "Un Poco de Ruido Hay Equipo",
     "subtitulo": "Hay Equipo vs. Un Poco de Ruido",
     "referencia": "Hay equipo vs. Un poco de ruido",
-    "hora_utc": "2026-11-29T11:00:00Z",
+    "hora_utc": "2026-11-30T11:00:00Z",
     "hora_local_producto": "06:00",
     "duracion_min": 125,
     "logo_torneo": "",
@@ -1079,10 +626,10 @@
     "texto_original_crudo": "Hay equipo vs. Un poco de ruido. Hay equipo. El equipo de periodistas de TyC Sports se mide frente a combinados de diferentes orígenes en un partido de fútbol para luego entrevistarlos en un ambiente cálido y distendido",
     "titulo_original_crudo": "Hay equipo vs. Un poco de ruido. Hay equipo. El equipo de periodistas de TyC Sports se mide frente a combinados de diferentes orígenes en un partido de fútbol para luego entrevistarlos en un ambiente cálido y distendido",
     "ronda": "",
-    "motivo_descarte": "programa_debate_noticiero"
+    "motivo_descarte": "repeticion_diferido"
   },
   {
-    "id": "lineal_tyc_sports_fee219af",
+    "id": "lineal_tyc_sports_37afd750",
     "canales_mencionados_fuente": [],
     "agenda_id": "",
     "titulo": "Boca vs Gimnasia Domingol",
@@ -1093,7 +640,7 @@
     "equipo_visitante": "Gimnasia Domingol",
     "subtitulo": "Relato: Boca vs. Gimnasia",
     "referencia": "Relato: Boca vs. Gimnasia",
-    "hora_utc": "2026-11-29T23:00:00Z",
+    "hora_utc": "2026-11-30T23:00:00Z",
     "hora_local_producto": "18:00",
     "duracion_min": 180,
     "logo_torneo": "",
@@ -1139,219 +686,7 @@
     "motivo_descarte": "programa_debate_noticiero"
   },
   {
-    "id": "xtream_e964dcc6",
-    "agenda_id": "",
-    "titulo": "Freiburg vs Leipzig",
-    "torneo": "Otros Deportes",
-    "categoria": "Hockey",
-    "tipo_evento": "duelo",
-    "equipo_local": "Freiburg",
-    "equipo_visitante": "Leipzig",
-    "subtitulo": "Otros Deportes",
-    "referencia": "Bundesliga",
-    "hora_utc": "2026-11-30T01:30:00Z",
-    "hora_local_producto": "20:30",
-    "duracion_min": 130,
-    "logo_torneo": "",
-    "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F263.png&w=400&output=webp&trim=10",
-    "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F1384.png&w=400&output=webp&trim=10",
-    "banner": "",
-    "tier": 2,
-    "origen": "xtream_evento",
-    "origenes": [
-      "xtream_evento"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "media",
-    "puntuacion_confianza": 0.75,
-    "fuentes": [
-      {
-        "nombre": "20:30 - Bundesliga - Freiburg vs. Leipzig",
-        "id_xtream": "501010"
-      }
-    ],
-    "texto_original_crudo": "20:30 - Bundesliga - Freiburg vs. Leipzig ▶️ EVENTOS DEL DIA  ▶️",
-    "titulo_original_crudo": "20:30 - Bundesliga - Freiburg vs. Leipzig ▶️ EVENTOS DEL DIA  ▶️",
-    "ronda": "",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "id": "xtream_796b5159",
-    "agenda_id": "",
-    "titulo": "Ladies European Tour",
-    "torneo": "Ladies European Tour",
-    "categoria": "Golf",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "Ronda Final",
-    "referencia": "Ronda Final • 07:00 - Andalucia Costa del Sol Open de Espana Final Round - Golf ▶️ Eventos del DIA ▶️ • Andalucia Costa del Sol Open de Espana Final Round vs.",
-    "hora_utc": "2026-11-29T12:00:00Z",
-    "hora_local_producto": "07:00",
-    "duracion_min": 300,
-    "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/pga_tour.png",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/pga_tour.png",
-    "tier": 2,
-    "origen": "xtream_evento",
-    "origenes": [
-      "xtream_evento"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "media",
-    "puntuacion_confianza": 0.75,
-    "fuentes": [
-      {
-        "nombre": "07:00 - Andalucia Costa del Sol Open de Espana Final Round - Golf",
-        "id_xtream": "500914"
-      }
-    ],
-    "texto_original_crudo": "07:00 - Andalucia Costa del Sol Open de Espana Final Round - Golf ▶️ EVENTOS DEL DIA  ▶️",
-    "titulo_original_crudo": "07:00 - Andalucia Costa del Sol Open de Espana Final Round - Golf ▶️ EVENTOS DEL DIA  ▶️",
-    "ronda": "Ronda Final",
-    "auditado_agy": true,
-    "curado_integro": true,
-    "motivo_descarte": "sin_certificacion_agy"
-  },
-  {
-    "id": "xtream_58434723",
-    "agenda_id": "",
-    "titulo": "America's Day at The Races",
-    "torneo": "America's Day at The Races",
-    "categoria": "Ecuestre",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "En Directo",
-    "referencia": "En Directo • America's Day at The Races",
-    "hora_utc": "2026-11-29T15:30:00Z",
-    "hora_local_producto": "10:30",
-    "duracion_min": 130,
-    "logo_torneo": "",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "",
-    "tier": 2,
-    "origen": "xtream_evento",
-    "origenes": [
-      "xtream_evento"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "media",
-    "puntuacion_confianza": 0.75,
-    "fuentes": [
-      {
-        "nombre": "10:30 - Ecuestre - America's Day at the Races",
-        "id_xtream": "500934"
-      }
-    ],
-    "texto_original_crudo": "10:30 - Ecuestre - America's Day at the Races ▶️ EVENTOS DEL DIA  ▶️",
-    "titulo_original_crudo": "10:30 - Ecuestre - America's Day at the Races ▶️ EVENTOS DEL DIA  ▶️",
-    "ronda": "En Directo",
-    "auditado_agy": true,
-    "curado_integro": true,
-    "motivo_descarte": "sin_certificacion_agy"
-  },
-  {
-    "id": "lineal_eurosport_1_089dd00e",
-    "canales_mencionados_fuente": [
-      "EUROSPORT 1"
-    ],
-    "agenda_id": "",
-    "titulo": "Copa del Mundo de Biatlón M - Kontiolahti",
-    "torneo": "T2627 | Esprín (10km)",
-    "categoria": "Otros Deportes",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "T2627",
-    "referencia": "T2627 | Esprín (10km)",
-    "hora_utc": "2026-11-29T22:00:00Z",
-    "hora_local_producto": "17:00",
-    "duracion_min": 130,
-    "logo_torneo": "",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "sincroguia_eurosport_1"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "EUROSPORT 1 FHD",
-        "id_xtream": "317038",
-        "canal_lineal": "EUROSPORT 1",
-        "pais": "ES"
-      }
-    ],
-    "canales_candidatos": [
-      "EUROSPORT 1"
-    ],
-    "texto_original_crudo": "Copa del mundo de biatlón M - Kontiolahti - T2627 | Esprín (10km) (23:00 a 00:00 EUROSPORT 1)",
-    "titulo_original_crudo": "Copa del mundo de biatlón M - Kontiolahti - T2627 | Esprín (10km) (23:00 a 00:00 EUROSPORT 1)",
-    "ronda": "T2627",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "id": "lineal_eurosport_1_73733fed",
-    "canales_mencionados_fuente": [
-      "EUROSPORT 1"
-    ],
-    "agenda_id": "",
-    "titulo": "Copa del Mundo de Esquí Alpino M - Copper Mountain",
-    "torneo": "T2627 | Eslalon Gigante - 1ª Manga",
-    "categoria": "Otros Deportes",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "T2627",
-    "referencia": "T2627 | Eslalon gigante - 1ª manga",
-    "hora_utc": "2026-11-30T03:00:00Z",
-    "hora_local_producto": "22:00",
-    "duracion_min": 130,
-    "logo_torneo": "",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "sincroguia_eurosport_1"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "EUROSPORT 1 FHD",
-        "id_xtream": "317038",
-        "canal_lineal": "EUROSPORT 1",
-        "pais": "ES"
-      }
-    ],
-    "canales_candidatos": [
-      "EUROSPORT 1"
-    ],
-    "texto_original_crudo": "Copa del mundo de esquí alpino M - Copper Mountain - T2627 | Eslalon gigante - 1ª manga (04:00 a 04:30 EUROSPORT 1)",
-    "titulo_original_crudo": "Copa del mundo de esquí alpino M - Copper Mountain - T2627 | Eslalon gigante - 1ª manga (04:00 a 04:30 EUROSPORT 1)",
-    "ronda": "T2627",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "id": "lineal_eurosport_1_c633886a",
+    "id": "lineal_eurosport_1_22b3baa8",
     "canales_mencionados_fuente": [
       "EUROSPORT 1"
     ],
@@ -1364,8 +699,8 @@
     "equipo_visitante": "",
     "subtitulo": "T2627",
     "referencia": "T2627 | Eslalon - 2ª manga",
-    "hora_utc": "2026-11-29T23:30:00Z",
-    "hora_local_producto": "18:30",
+    "hora_utc": "2026-12-01T04:30:00Z",
+    "hora_local_producto": "23:30",
     "duracion_min": 130,
     "logo_torneo": "",
     "logo_local": "",
@@ -1392,13 +727,13 @@
     "canales_candidatos": [
       "EUROSPORT 1"
     ],
-    "texto_original_crudo": "Copa del mundo de esquí alpino F - Killington - T2627 | Eslalon - 2ª manga (00:30 a 01:30 EUROSPORT 1)",
-    "titulo_original_crudo": "Copa del mundo de esquí alpino F - Killington - T2627 | Eslalon - 2ª manga (00:30 a 01:30 EUROSPORT 1)",
+    "texto_original_crudo": "Copa del mundo de esquí alpino F - Killington - T2627 | Eslalon - 2ª manga (05:30 a 06:30 EUROSPORT 1)",
+    "titulo_original_crudo": "Copa del mundo de esquí alpino F - Killington - T2627 | Eslalon - 2ª manga (05:30 a 06:30 EUROSPORT 1)",
     "ronda": "T2627",
     "motivo_descarte": "repeticion_diferido"
   },
   {
-    "id": "lineal_eurosport_2_afa404d6",
+    "id": "lineal_eurosport_2_547c049a",
     "canales_mencionados_fuente": [
       "EUROSPORT 2"
     ],
@@ -1411,7 +746,7 @@
     "equipo_visitante": "",
     "subtitulo": "T2026",
     "referencia": "Campeonato del Reino Unido de Snooker - T2026 | Día 2 - 1ª Ronda (04:00 a 06:30 Eurosport) • T2026 | Día 2 - 1ª ronda",
-    "hora_utc": "2026-11-30T03:00:00Z",
+    "hora_utc": "2026-12-01T03:00:00Z",
     "hora_local_producto": "22:00",
     "duracion_min": 300,
     "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
@@ -1442,53 +777,6 @@
     "texto_original_crudo": "Campeonato del Reino Unido de snooker - T2026 | Día 2 - 1ª ronda (04:00 a 06:30 EUROSPORT 2)",
     "titulo_original_crudo": "Campeonato del Reino Unido de snooker - T2026 | Día 2 - 1ª ronda (04:00 a 06:30 EUROSPORT 2)",
     "ronda": "T2026",
-    "motivo_descarte": "repeticion_diferido"
-  },
-  {
-    "id": "lineal_eurosport_2_bcff6215",
-    "canales_mencionados_fuente": [
-      "EUROSPORT 2"
-    ],
-    "agenda_id": "",
-    "titulo": "6 Horas de Spa - Mundial de Resistencia de LA FIA",
-    "torneo": "T2026 | Carrera",
-    "categoria": "Otros Deportes",
-    "tipo_evento": "circuito",
-    "equipo_local": "",
-    "equipo_visitante": "",
-    "subtitulo": "Carrera",
-    "referencia": "T2026 | Carrera",
-    "hora_utc": "2026-11-29T23:00:00Z",
-    "hora_local_producto": "18:00",
-    "duracion_min": 130,
-    "logo_torneo": "",
-    "logo_local": "",
-    "logo_visitante": "",
-    "banner": "",
-    "tier": 2,
-    "origen": "inyector_lineal",
-    "origenes": [
-      "inyector_lineal",
-      "sincroguia_eurosport_2"
-    ],
-    "estado": "confirmado",
-    "estado_evento": "confirmado",
-    "confianza": "alta",
-    "puntuacion_confianza": 0.95,
-    "fuentes": [
-      {
-        "nombre": "EUROSPORT 2 FHD (B)",
-        "id_xtream": "317035",
-        "canal_lineal": "EUROSPORT 2",
-        "pais": "ES"
-      }
-    ],
-    "canales_candidatos": [
-      "EUROSPORT 2"
-    ],
-    "texto_original_crudo": "6 Horas de Spa - Mundial de resistencia de la FIA - T2026 | Carrera (00:00 a 02:00 EUROSPORT 2)",
-    "titulo_original_crudo": "6 Horas de Spa - Mundial de resistencia de la FIA - T2026 | Carrera (00:00 a 02:00 EUROSPORT 2)",
-    "ronda": "Carrera",
     "motivo_descarte": "repeticion_diferido"
   }
 ]
