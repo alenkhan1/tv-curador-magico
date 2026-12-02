@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-02T15:06:22Z",
+  "generado_utc": "2026-12-02T22:18:58Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-02",
   "base_media": "http://miotv.cc:8080",
@@ -54,6 +54,12 @@
         {
           "nombre": "PPV TNTSPORTS UK",
           "id_xtream": "469071",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "466751",
           "canal_lineal": "TNT SPORTS",
           "pais": "AR"
         }
@@ -316,12 +322,12 @@
       "id": "xtream_6bee1ef1",
       "agenda_id": "",
       "titulo": "Umbc vs. Army",
-      "torneo": "NCAA Men's Basketball",
+      "torneo": "NCAA Basketball",
       "categoria": "Baloncesto",
       "tipo_evento": "duelo",
       "equipo_local": "Umbc",
       "equipo_visitante": "Army",
-      "subtitulo": "NCAA Men's Basketball",
+      "subtitulo": "NCAA Basketball",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-12-02T15:00:00Z",
       "hora_local_producto": "10:00",
@@ -716,14 +722,14 @@
     {
       "id": "xtream_07710d14",
       "agenda_id": "",
-      "titulo": "Pardubice vs. Eisbären Berlin",
+      "titulo": "HC Dynamo Pardubice vs. Eisbären Berlin",
       "torneo": "Champions Hockey League",
       "categoria": "Hockey Sobre Hielo",
       "tipo_evento": "duelo",
-      "equipo_local": "Pardubice",
+      "equipo_local": "HC Dynamo Pardubice",
       "equipo_visitante": "Eisbären Berlin",
       "subtitulo": "Champions Hockey League",
-      "referencia": "En Directo",
+      "referencia": "UEFA Champions League",
       "hora_utc": "2026-12-02T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 125,
@@ -1528,6 +1534,46 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_843d49dd",
+      "agenda_id": "",
+      "titulo": "Brentford vs Arsenal",
+      "torneo": "Brentford vs. Arsenal",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Brentford",
+      "equipo_visitante": "Arsenal",
+      "subtitulo": "Brentford vs. Arsenal",
+      "referencia": "EPL",
+      "hora_utc": "2026-12-02T20:15:00Z",
+      "hora_local_producto": "15:15",
+      "duracion_min": 125,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F55.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F42.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.9,
+      "fuentes": [
+        {
+          "nombre": "14:15 - EPL - Brentford vs. Arsenal",
+          "id_xtream": "503726"
+        }
+      ],
+      "texto_original_crudo": "14:15 - EPL - Brentford vs. Arsenal ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "14:15 - EPL - Brentford vs. Arsenal ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "lineal_dsports_ar_9fc4f6d7",
       "canales_mencionados_fuente": [
         "DGO",
@@ -1738,7 +1784,7 @@
       "equipo_local": "Harvard",
       "equipo_visitante": "New Hampshire",
       "subtitulo": "NCAA Men's Basketball",
-      "referencia": "En Directo",
+      "referencia": "NCAA Basketball",
       "hora_utc": "2026-12-02T22:00:00Z",
       "hora_local_producto": "17:00",
       "duracion_min": 150,
@@ -1967,7 +2013,7 @@
       "equipo_local": "Toronto North",
       "equipo_visitante": "New York Empire",
       "subtitulo": "Toronto North vs. New York Empire",
-      "referencia": "Cobertura Mixta",
+      "referencia": "Mixed Coverage",
       "hora_utc": "2026-12-02T23:00:00Z",
       "hora_local_producto": "18:00",
       "duracion_min": 240,
@@ -2429,45 +2475,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_edf52226",
-      "agenda_id": "",
-      "titulo": "AEW Dynamite",
-      "torneo": "AEW Dynamite",
-      "categoria": "Combate",
-      "tipo_evento": "circuito",
-      "equipo_local": "",
-      "equipo_visitante": "",
-      "subtitulo": "Show en Vivo",
-      "referencia": "Show en Vivo • AEW Dynamite",
-      "hora_utc": "2026-12-03T00:00:00Z",
-      "hora_local_producto": "19:00",
-      "duracion_min": 360,
-      "logo_torneo": "",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "19:00 - AEW Dynamite",
-          "id_xtream": "503759"
-        }
-      ],
-      "texto_original_crudo": "19:00 - AEW Dynamite ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "19:00 - AEW Dynamite ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "Show en Vivo",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
       "id": "xtream_0b33eee8",
       "agenda_id": "",
       "titulo": "Central Arkansas vs. Houston",
@@ -2797,46 +2804,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_0336a638",
-      "agenda_id": "",
-      "titulo": "Remo vs Corinthians",
-      "torneo": "Otros Deportes",
-      "categoria": "Remo",
-      "tipo_evento": "duelo",
-      "equipo_local": "Remo",
-      "equipo_visitante": "Corinthians",
-      "subtitulo": "Otros Deportes",
-      "referencia": "En Directo",
-      "hora_utc": "2026-12-03T00:30:00Z",
-      "hora_local_producto": "19:30",
-      "duracion_min": 130,
-      "logo_torneo": "",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "18:30 - Brasileirao - Remo vs Corinthians",
-          "id_xtream": "503751"
-        }
-      ],
-      "texto_original_crudo": "18:30 - Brasileirao - Remo vs Corinthians ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "18:30 - Brasileirao - Remo vs Corinthians ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "auditado_agy": true
-    },
-    {
       "id": "xtream_5cd79b2b",
       "agenda_id": "",
       "titulo": "Santos vs Botafogo",
@@ -3037,16 +3004,56 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_0336a638",
+      "agenda_id": "",
+      "titulo": "Remo vs Corinthians",
+      "torneo": "Otros Deportes",
+      "categoria": "Remo",
+      "tipo_evento": "duelo",
+      "equipo_local": "Remo",
+      "equipo_visitante": "Corinthians",
+      "subtitulo": "Otros Deportes",
+      "referencia": "Brasileirão",
+      "hora_utc": "2026-12-03T00:30:00Z",
+      "hora_local_producto": "19:30",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:30 - Brasileirao - Remo vs Corinthians",
+          "id_xtream": "503751"
+        }
+      ],
+      "texto_original_crudo": "18:30 - Brasileirao - Remo vs Corinthians ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:30 - Brasileirao - Remo vs Corinthians ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
       "id": "xtream_b285c5b3",
       "agenda_id": "",
-      "titulo": "St. Louis City vs. Lafc",
+      "titulo": "St. Louis City SC vs. Lafc",
       "torneo": "Major League Soccer",
       "categoria": "Fútbol",
       "tipo_evento": "duelo",
-      "equipo_local": "St. Louis City",
+      "equipo_local": "St. Louis City SC",
       "equipo_visitante": "Lafc",
       "subtitulo": "Major League Soccer",
-      "referencia": "En Directo",
+      "referencia": "MLS",
       "hora_utc": "2026-12-03T00:30:00Z",
       "hora_local_producto": "19:30",
       "duracion_min": 125,
@@ -3446,12 +3453,12 @@
       "id": "xtream_60c4380a",
       "agenda_id": "",
       "titulo": "California vs. Utah",
-      "torneo": "NCAA Men's Basketball",
+      "torneo": "NCAA Basketball",
       "categoria": "Baloncesto",
       "tipo_evento": "duelo",
       "equipo_local": "California",
       "equipo_visitante": "Utah",
-      "subtitulo": "NCAA Men's Basketball",
+      "subtitulo": "NCAA Basketball",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-12-03T01:00:00Z",
       "hora_local_producto": "20:00",
@@ -3481,16 +3488,16 @@
       "auditado_agy": true
     },
     {
-      "id": "xtream_d45756cb",
+      "id": "xtream_9c8a025c",
       "agenda_id": "",
-      "titulo": "All Elite Wrestling (AEW)",
-      "torneo": "All Elite Wrestling (AEW)",
+      "titulo": "AEW Dynamite",
+      "torneo": "AEW Dynamite",
       "categoria": "Combate",
       "tipo_evento": "circuito",
       "equipo_local": "",
       "equipo_visitante": "",
-      "subtitulo": "En Vivo",
-      "referencia": "En Vivo • PELEAS:00pm AEW Dynamite = Tsn2 Canada",
+      "subtitulo": "En Directo",
+      "referencia": "En Directo - TNT • PELEAS:00pm AEW Dynamite = TNT",
       "hora_utc": "2026-12-03T01:00:00Z",
       "hora_local_producto": "20:00",
       "duracion_min": 360,
@@ -3509,17 +3516,13 @@
       "puntuacion_confianza": 0.75,
       "fuentes": [
         {
-          "nombre": "12/02 PELEAS 8:00pm AEW Dynamite = TSN2 CANADA",
-          "id_xtream": "469062"
-        },
-        {
           "nombre": "12/02 PELEAS 8:00pm AEW Dynamite = TNT",
           "id_xtream": "469063"
         }
       ],
-      "texto_original_crudo": "12/02 PELEAS 8:00pm AEW Dynamite = TSN2 CANADA 🥊 | UFC PREMIUM",
-      "titulo_original_crudo": "12/02 PELEAS 8:00pm AEW Dynamite = TSN2 CANADA 🥊 | UFC PREMIUM",
-      "ronda": "En Vivo",
+      "texto_original_crudo": "12/02 PELEAS 8:00pm AEW Dynamite = TNT 🥊 | UFC PREMIUM",
+      "titulo_original_crudo": "12/02 PELEAS 8:00pm AEW Dynamite = TNT 🥊 | UFC PREMIUM",
+      "ronda": "En Directo",
       "auditado_agy": true,
       "curado_integro": true
     },
@@ -3527,12 +3530,12 @@
       "id": "xtream_77c1792b",
       "agenda_id": "",
       "titulo": "Alabama vs. Miami",
-      "torneo": "NCAA Men's Basketball",
+      "torneo": "NCAA Basketball",
       "categoria": "Baloncesto",
       "tipo_evento": "duelo",
       "equipo_local": "Alabama",
       "equipo_visitante": "Miami",
-      "subtitulo": "NCAA Men's Basketball",
+      "subtitulo": "NCAA Basketball",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-12-03T01:15:00Z",
       "hora_local_producto": "20:15",
@@ -3688,54 +3691,15 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_171be5b0",
-      "agenda_id": "",
-      "titulo": "DP World Tour",
-      "torneo": "DP World Tour",
-      "categoria": "Golf",
-      "tipo_evento": "circuito",
-      "equipo_local": "",
-      "equipo_visitante": "",
-      "subtitulo": "1ª Ronda",
-      "referencia": "1ª Ronda • Capital.com Australian Open (1° Ronda) DP World Tour",
-      "hora_utc": "2026-12-03T01:30:00Z",
-      "hora_local_producto": "20:30",
-      "duracion_min": 300,
-      "logo_torneo": "",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "20:30 - Capital.com Australian Open (1° Ronda) En español - DP World Tour",
-          "id_xtream": "503779"
-        }
-      ],
-      "texto_original_crudo": "20:30 - Capital.com Australian Open (1° Ronda) En español - DP World Tour ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "20:30 - Capital.com Australian Open (1° Ronda) En español - DP World Tour ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "1ª Ronda",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
       "id": "xtream_df534973",
       "agenda_id": "",
       "titulo": "Cañeros de los Mochis vs. Charros de Jalisco",
-      "torneo": "Liga Mexicana del Pacífico",
+      "torneo": "Liga Arco Mexicana del Pacífico",
       "categoria": "Béisbol",
       "tipo_evento": "duelo",
       "equipo_local": "Cañeros de los Mochis",
       "equipo_visitante": "Charros de Jalisco",
-      "subtitulo": "Liga Mexicana del Pacífico",
+      "subtitulo": "Liga Arco Mexicana del Pacífico",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-12-03T01:30:00Z",
       "hora_local_producto": "20:30",
@@ -4001,6 +3965,46 @@
       "ronda": ""
     },
     {
+      "id": "xtream_5dcd58c1",
+      "agenda_id": "",
+      "titulo": "Utah Mammoth vs Winnipeg Jets",
+      "torneo": "NHL",
+      "categoria": "Hockey",
+      "tipo_evento": "duelo",
+      "equipo_local": "Utah Mammoth",
+      "equipo_visitante": "Winnipeg Jets",
+      "subtitulo": "NHL",
+      "referencia": "NHL",
+      "hora_utc": "2026-12-03T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F2483.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F704.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "20:30 - NHL 03 - Winnipeg Jets vs. Utah Mammoth",
+          "id_xtream": "503783"
+        }
+      ],
+      "texto_original_crudo": "20:30 - NHL 03 - Winnipeg Jets vs. Utah Mammoth ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "20:30 - NHL 03 - Winnipeg Jets vs. Utah Mammoth ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_a4602c0a",
       "agenda_id": "",
       "titulo": "Mayos de Navojoa vs Algodoneros",
@@ -4095,46 +4099,6 @@
       "ronda": ""
     },
     {
-      "id": "xtream_5dcd58c1",
-      "agenda_id": "",
-      "titulo": "Utah Mammoth vs Winnipeg Jets",
-      "torneo": "NHL",
-      "categoria": "Hockey",
-      "tipo_evento": "duelo",
-      "equipo_local": "Utah Mammoth",
-      "equipo_visitante": "Winnipeg Jets",
-      "subtitulo": "NHL",
-      "referencia": "NHL",
-      "hora_utc": "2026-12-03T02:30:00Z",
-      "hora_local_producto": "21:30",
-      "duracion_min": 130,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F2483.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F704.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "20:30 - NHL 03 - Winnipeg Jets vs. Utah Mammoth",
-          "id_xtream": "503783"
-        }
-      ],
-      "texto_original_crudo": "20:30 - NHL 03 - Winnipeg Jets vs. Utah Mammoth ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "20:30 - NHL 03 - Winnipeg Jets vs. Utah Mammoth ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
       "id": "xtream_244160fd",
       "agenda_id": "",
       "titulo": "San Francisco vs Unlv",
@@ -4169,6 +4133,46 @@
       ],
       "texto_original_crudo": "21:00 - NCAA Basketball - UNLV vs. San Francisco ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "21:00 - NCAA Basketball - UNLV vs. San Francisco ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_ea735e0a",
+      "agenda_id": "",
+      "titulo": "Los Angeles Clippers vs Minnesota Timberwolves",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Los Angeles Clippers",
+      "equipo_visitante": "Minnesota Timberwolves",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-03T03:30:00Z",
+      "hora_local_producto": "22:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F144.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F149.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "21:30 - NBA 12 - Clippers vs Timberwolves",
+          "id_xtream": "503788"
+        }
+      ],
+      "texto_original_crudo": "21:30 - NBA 12 - Clippers vs Timberwolves ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "21:30 - NBA 12 - Clippers vs Timberwolves ▶️ EVENTOS DEL DIA  ▶️",
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
@@ -4220,61 +4224,21 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": ""
-    },
-    {
-      "id": "xtream_ea735e0a",
-      "agenda_id": "",
-      "titulo": "Los Angeles Clippers vs Minnesota Timberwolves",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Los Angeles Clippers",
-      "equipo_visitante": "Minnesota Timberwolves",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
-      "hora_utc": "2026-12-03T03:30:00Z",
-      "hora_local_producto": "22:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F144.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F149.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "21:30 - NBA 12 - Clippers vs Timberwolves",
-          "id_xtream": "503788"
-        }
-      ],
-      "texto_original_crudo": "21:30 - NBA 12 - Clippers vs Timberwolves ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "21:30 - NBA 12 - Clippers vs Timberwolves ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
     }
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-02",
-    "total_agenda_maestra": 46,
-    "total_canales_xtream": 5482,
+    "total_agenda_maestra": 48,
+    "total_canales_xtream": 5480,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 812,
-    "eventos_lineales_inyectados": 35,
-    "eventos_xtream_aprobados": 95,
-    "eventos_contrastados_api": 60,
-    "eventos_sellados_boveda_inmutable": 81,
-    "eventos_descartados_stale": 25,
-    "total_eventos_publicados": 95,
-    "hora_actualizacion_utc": "2026-12-02T15:06:22Z"
+    "eventos_lineales_inyectados": 24,
+    "eventos_xtream_aprobados": 94,
+    "eventos_contrastados_api": 61,
+    "eventos_sellados_boveda_inmutable": 80,
+    "eventos_descartados_stale": 30,
+    "total_eventos_publicados": 94,
+    "hora_actualizacion_utc": "2026-12-02T22:18:58Z"
   }
 }
