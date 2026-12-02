@@ -1,10 +1,72 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-01T22:19:09Z",
+  "generado_utc": "2026-12-02T03:19:29Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-01",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
+    {
+      "id": "lineal_tnt_sports_b7ad0a05",
+      "canales_mencionados_fuente": [
+        "NBA League Pass",
+        "HBO MAX",
+        "TNT Sports Premium"
+      ],
+      "agenda_id": "",
+      "titulo": "Portland Trail Blazers vs. Minnesota Timberwolves",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Portland Trail Blazers",
+      "equipo_visitante": "Minnesota Timberwolves",
+      "subtitulo": "NBA",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-01T04:00:00Z",
+      "hora_local_producto": "23:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F156.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F149.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ARG | TNT SPORTS  FHD",
+          "id_xtream": "272070",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "466753",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469071",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "TNT SPORTS"
+      ],
+      "texto_original_crudo": "01:00 NBA Liga Regular Portland Trail Blazers Minnesota Timberwolves NBA League Pass HBO MAX TNT Sports Premium",
+      "titulo_original_crudo": "01:00 NBA Liga Regular Portland Trail Blazers Minnesota Timberwolves NBA League Pass HBO MAX TNT Sports Premium",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
     {
       "id": "lineal_teledeporte_0c7d8e44",
       "canales_mencionados_fuente": [],
@@ -454,24 +516,6 @@
         {
           "nombre": "08:30 - Mundial Sub17 - Grecia vs. Ecuador",
           "id_xtream": "501292"
-        },
-        {
-          "nombre": "DSPORTS 2 HD",
-          "id_xtream": "187377",
-          "canal_lineal": "DSPORTS 2",
-          "pais": "AR"
-        },
-        {
-          "nombre": "DSports 2 | AR ❆",
-          "id_xtream": "316084",
-          "canal_lineal": "DSPORTS 2",
-          "pais": "AR"
-        },
-        {
-          "nombre": "DSports 2",
-          "id_xtream": "316085",
-          "canal_lineal": "DSPORTS 2",
-          "pais": "AR"
         }
       ],
       "canales_candidatos": [
@@ -783,12 +827,12 @@
       "id": "xtream_47dc09fb",
       "agenda_id": "",
       "titulo": "RPI vs. Union",
-      "torneo": "NCAA Men's Ice Hockey",
+      "torneo": "NCAA Ice Hockey",
       "categoria": "Hockey Sobre Hielo",
       "tipo_evento": "duelo",
       "equipo_local": "RPI",
       "equipo_visitante": "Union",
-      "subtitulo": "NCAA Men's Ice Hockey",
+      "subtitulo": "NCAA Ice Hockey",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-12-01T15:00:00Z",
       "hora_local_producto": "10:00",
@@ -1062,7 +1106,7 @@
       "equipo_local": "Reus FCR",
       "equipo_visitante": "Racing",
       "subtitulo": "Copa del Rey",
-      "referencia": "Reus FCR vs Racing",
+      "referencia": "Eliminatoria",
       "hora_utc": "2026-12-01T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 125,
@@ -1093,11 +1137,11 @@
     {
       "id": "xtream_0d1482ac",
       "agenda_id": "",
-      "titulo": "HC Davos vs. Adler Mannheim",
+      "titulo": "Davos vs. Adler Mannheim",
       "torneo": "Champions Hockey League",
       "categoria": "Hockey Sobre Hielo",
       "tipo_evento": "duelo",
-      "equipo_local": "HC Davos",
+      "equipo_local": "Davos",
       "equipo_visitante": "Adler Mannheim",
       "subtitulo": "Champions Hockey League",
       "referencia": "Fase de Grupos",
@@ -1873,12 +1917,12 @@
       "id": "xtream_3b1936e4",
       "agenda_id": "",
       "titulo": "Maine-Augusta vs. Maine",
-      "torneo": "NCAA Men's Basketball",
+      "torneo": "NCAA Basketball",
       "categoria": "Baloncesto",
       "tipo_evento": "duelo",
       "equipo_local": "Maine-Augusta",
       "equipo_visitante": "Maine",
-      "subtitulo": "NCAA Men's Basketball",
+      "subtitulo": "NCAA Basketball",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-12-01T22:00:00Z",
       "hora_local_producto": "17:00",
@@ -1911,12 +1955,12 @@
       "id": "xtream_183f33b8",
       "agenda_id": "",
       "titulo": "Vassar vs. Bryant",
-      "torneo": "NCAA Men's Basketball",
+      "torneo": "NCAA Basketball",
       "categoria": "Baloncesto",
       "tipo_evento": "duelo",
       "equipo_local": "Vassar",
       "equipo_visitante": "Bryant",
-      "subtitulo": "NCAA Men's Basketball",
+      "subtitulo": "NCAA Basketball",
       "referencia": "Temporada Regular",
       "hora_utc": "2026-12-01T22:00:00Z",
       "hora_local_producto": "17:00",
@@ -2102,44 +2146,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_30ea448c",
-      "agenda_id": "",
-      "titulo": "Little Rock vs. Jacksonville State",
-      "torneo": "NCAA Men's Basketball",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Little Rock",
-      "equipo_visitante": "Jacksonville State",
-      "subtitulo": "NCAA Men's Basketball",
-      "referencia": "Temporada Regular",
-      "hora_utc": "2026-12-01T23:00:00Z",
-      "hora_local_producto": "18:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F1493.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "18:00 - NCAA Basketball - Little Rock vs. Jax State",
-          "id_xtream": "501327"
-        }
-      ],
-      "texto_original_crudo": "18:00 - NCAA Basketball - Little Rock vs. Jax State ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "18:00 - NCAA Basketball - Little Rock vs. Jax State ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "",
-      "auditado_agy": true
-    },
-    {
       "id": "xtream_10abb8c1",
       "agenda_id": "",
       "titulo": "Mercer vs. Georgia State",
@@ -2177,6 +2183,44 @@
       "ronda": "",
       "auditado_agy": true,
       "curado_integro": true
+    },
+    {
+      "id": "xtream_30ea448c",
+      "agenda_id": "",
+      "titulo": "Little Rock vs. Jacksonville State",
+      "torneo": "NCAA Men's Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Little Rock",
+      "equipo_visitante": "Jacksonville State",
+      "subtitulo": "NCAA Men's Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-01T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F1493.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - NCAA Basketball - Little Rock vs. Jax State",
+          "id_xtream": "501327"
+        }
+      ],
+      "texto_original_crudo": "18:00 - NCAA Basketball - Little Rock vs. Jax State ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - NCAA Basketball - Little Rock vs. Jax State ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
     },
     {
       "id": "xtream_e65a253a",
@@ -2226,7 +2270,7 @@
       "equipo_local": "New York Empire",
       "equipo_visitante": "Florida Flamingos",
       "subtitulo": "World TeamTennis",
-      "referencia": "En Vivo",
+      "referencia": "Cobertura Mixta",
       "hora_utc": "2026-12-01T23:00:00Z",
       "hora_local_producto": "18:00",
       "duracion_min": 240,
@@ -2858,7 +2902,7 @@
       "equipo_local": "New York Golf Club",
       "equipo_visitante": "Motor City Golf Club",
       "subtitulo": "Wtgl",
-      "referencia": "En Vivo",
+      "referencia": "Temporada Regular",
       "hora_utc": "2026-12-02T00:00:00Z",
       "hora_local_producto": "19:00",
       "duracion_min": 300,
@@ -3493,7 +3537,7 @@
       "equipo_local": "Cañeros de los Mochis",
       "equipo_visitante": "Charros de Jalisco",
       "subtitulo": "Liga Mexicana del Pacífico",
-      "referencia": "En Vivo",
+      "referencia": "Temporada Regular",
       "hora_utc": "2026-12-02T01:30:00Z",
       "hora_local_producto": "20:30",
       "duracion_min": 240,
@@ -4101,17 +4145,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-01",
-    "total_agenda_maestra": 39,
+    "total_agenda_maestra": 37,
     "total_canales_xtream": 5478,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 504,
-    "eventos_lineales_inyectados": 27,
-    "eventos_xtream_aprobados": 81,
+    "eventos_lineales_inyectados": 26,
+    "eventos_xtream_aprobados": 83,
     "eventos_contrastados_api": 46,
-    "eventos_sellados_boveda_inmutable": 73,
-    "eventos_descartados_stale": 23,
-    "total_eventos_publicados": 87,
-    "hora_actualizacion_utc": "2026-12-01T22:19:09Z"
+    "eventos_sellados_boveda_inmutable": 74,
+    "eventos_descartados_stale": 28,
+    "total_eventos_publicados": 88,
+    "hora_actualizacion_utc": "2026-12-02T03:19:29Z"
   }
 }
