@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-04T05:19:28Z",
+  "generado_utc": "2026-12-04T15:03:22Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-04",
   "base_media": "http://miotv.cc:8080",
@@ -232,6 +232,66 @@
       "texto_original_crudo": "FIS Cross Country World Cup: Trondheim (12:00 EUROSPORT 2)",
       "titulo_original_crudo": "FIS Cross Country World Cup: Trondheim (12:00 EUROSPORT 2)",
       "ronda": "Copa del Mundo",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_ae65f97e",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Campeonato del Mundo de Natación en Piscina Corta",
+      "torneo": "Campeonato del Mundo de Natación en Piscina Corta",
+      "categoria": "Natación",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Sesión Vespertina",
+      "referencia": "Natación Campeonato Del Mundo Piscina Corta Sesión Vespertina",
+      "hora_utc": "2026-12-04T12:30:00Z",
+      "hora_local_producto": "07:30",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE"
+      ],
+      "texto_original_crudo": "NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)",
+      "titulo_original_crudo": "NATACIÓN CAMPEONATO DEL MUNDO PISCINA CORTA SESIÓN VESPERTINA DESDE PEKÍN (CHINA)",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_d13d9026",
+          "oponente_titulo": "Natación Campeonato Del Mundo Piscina Corta Sesión Vespertina",
+          "oponente_hora": "05:55"
+        }
+      ],
+      "ronda": "Sesión Vespertina",
       "auditado_agy": true,
       "curado_integro": true
     },
@@ -496,13 +556,13 @@
       "canales_mencionados_fuente": [],
       "agenda_id": "",
       "titulo": "Florida Goats vs. Toronto Polar Bears",
-      "torneo": "Pro Padel League (Miami 2026)",
+      "torneo": "Pro Padel League",
       "categoria": "Pádel",
       "tipo_evento": "duelo",
       "equipo_local": "Florida Goats",
       "equipo_visitante": "Toronto Polar Bears",
-      "subtitulo": "Pro Padel League (Miami 2026)",
-      "referencia": "Femenino",
+      "subtitulo": "Pro Padel League",
+      "referencia": "Miami 2026 - Femenino",
       "hora_utc": "2026-12-04T15:00:00Z",
       "hora_local_producto": "10:00",
       "duracion_min": 240,
@@ -573,6 +633,60 @@
       ],
       "ronda": "",
       "auditado_agy": true
+    },
+    {
+      "id": "lineal_espn_3_ar_0e28308e",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Lyon vs. Stade Toulousain",
+      "torneo": "Top",
+      "categoria": "Rugby",
+      "tipo_evento": "duelo",
+      "equipo_local": "Lyon",
+      "equipo_visitante": "Stade Toulousain",
+      "subtitulo": "Top",
+      "referencia": "Jornada",
+      "hora_utc": "2026-12-04T15:00:00Z",
+      "hora_local_producto": "10:00",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F101.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F107.png&w=400&output=webp&trim=10",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Lyon vs. Stade Toulousain. Fecha 10, Stade de Gerland. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
+      "titulo_original_crudo": "Lyon vs. Stade Toulousain. Fecha 10, Stade de Gerland. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_852aada9",
+          "oponente_titulo": "Brentford vs Arsenal",
+          "oponente_hora": "11:55"
+        }
+      ],
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "lineal_dsports_ar_606acea2",
@@ -1017,6 +1131,68 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_espn_ar_7d77a299",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Toulouse vs Paris Saint Germain",
+      "torneo": "Toulouse FC vs. Paris Saint-Germain",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Toulouse",
+      "equipo_visitante": "Paris Saint Germain",
+      "subtitulo": "Toulouse FC vs. Paris Saint-Germain",
+      "referencia": "Fecha",
+      "hora_utc": "2026-12-04T19:45:00Z",
+      "hora_local_producto": "14:45",
+      "duracion_min": 165,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F61.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F96.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F85.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F61.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273604",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273605",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN AR"
+      ],
+      "texto_original_crudo": "Toulouse FC vs. Paris Saint-Germain. Fecha 13, Stadium Municipal. Vive las emociones de los partidos de la 89º edición de la Ligue 1 de Francia. Los amantes del fútbol podrán disfrutar de la máxima competición profesional en el país",
+      "titulo_original_crudo": "Toulouse FC vs. Paris Saint-Germain. Fecha 13, Stadium Municipal. Vive las emociones de los partidos de la 89º edición de la Ligue 1 de Francia. Los amantes del fútbol podrán disfrutar de la máxima competición profesional en el país",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN AR",
+          "oponente_id": "lineal_espn_ar_14de7498",
+          "oponente_titulo": "Tottenham Hotspur vs Fulham",
+          "oponente_hora": "12:25"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_espn_3_ar_ae2e2984",
       "canales_mencionados_fuente": [
         "ESPN 3",
@@ -1194,6 +1370,100 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_win_sports_12ce1306",
+      "canales_mencionados_fuente": [
+        "Win Fútbol +",
+        "Win Sports"
+      ],
+      "agenda_id": "",
+      "titulo": "Envigado vs Real Cartagena",
+      "torneo": "Envigado vs Real Cartagena",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Envigado",
+      "equipo_visitante": "Real Cartagena",
+      "subtitulo": "Envigado vs Real Cartagena",
+      "referencia": "En Directo",
+      "hora_utc": "2026-12-04T21:00:00Z",
+      "hora_local_producto": "16:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F240.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1129.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1459.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F240.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_co"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "Win Sports (1080p)",
+          "id_xtream": "429171",
+          "canal_lineal": "WIN SPORTS",
+          "pais": "CO"
+        }
+      ],
+      "canales_candidatos": [
+        "WIN SPORTS"
+      ],
+      "texto_original_crudo": "16:00 Envigado Real Cartagena Win Fútbol + Win Sports",
+      "titulo_original_crudo": "16:00 Envigado Real Cartagena Win Fútbol + Win Sports",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_39dc0c0d",
+      "agenda_id": "",
+      "titulo": "Charros de Jalisco vs. Tomateros de Culiacán",
+      "torneo": "Liga Mexicana del Pacífico",
+      "categoria": "Béisbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Charros de Jalisco",
+      "equipo_visitante": "Tomateros de Culiacán",
+      "subtitulo": "Liga Mexicana del Pacífico",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-05T01:30:00Z",
+      "hora_local_producto": "20:30",
+      "duracion_min": 240,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F306.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F303.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12/04 08:30 PM | LMP | Tomateros de Culiacan @ Charros de Jalisco [EN]",
+          "id_xtream": "504984"
+        },
+        {
+          "nombre": "12/04 08:30 PM | LMP | Tomateros de Culiacan @ Charros de Jalisco [ES]",
+          "id_xtream": "504985"
+        }
+      ],
+      "texto_original_crudo": "12/04 08:30 PM | LMP | Tomateros de Culiacan @ Charros de Jalisco [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "titulo_original_crudo": "12/04 08:30 PM | LMP | Tomateros de Culiacan @ Charros de Jalisco [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_dsports_2_f4b85e4b",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -1250,21 +1520,244 @@
       "ronda": "Quinta Jornada",
       "auditado_agy": true,
       "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_ar_c473e4ea",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Angel Patron Cruz vs. Jose Garcia Rodriguez",
+      "torneo": "ESPN Knockout",
+      "categoria": "Combate",
+      "tipo_evento": "duelo",
+      "equipo_local": "Angel Patron Cruz",
+      "equipo_visitante": "Jose Garcia Rodriguez",
+      "subtitulo": "ESPN Knockout",
+      "referencia": "Boxeo en Vivo",
+      "hora_utc": "2026-12-05T02:00:00Z",
+      "hora_local_producto": "21:00",
+      "duracion_min": 360,
+      "logo_torneo": "",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273604",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273605",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN AR"
+      ],
+      "texto_original_crudo": "Angel Patron Cruz vs. Jose Garcia Rodriguez. ESPN Knockout. Los mejores combates de boxeo y MMA",
+      "titulo_original_crudo": "Angel Patron Cruz vs. Jose Garcia Rodriguez. ESPN Knockout. Los mejores combates de boxeo y MMA",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_fc534748",
+      "agenda_id": "",
+      "titulo": "Yaquis de Obregón vs. Algodoneros de Guasave",
+      "torneo": "Liga Mexicana del Pacífico",
+      "categoria": "Béisbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Yaquis de Obregón",
+      "equipo_visitante": "Algodoneros de Guasave",
+      "subtitulo": "Liga Mexicana del Pacífico",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-05T02:10:00Z",
+      "hora_local_producto": "21:10",
+      "duracion_min": 240,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F300.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F307.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12/04 09:10 PM | LMP | Algodoneros de Guasave @ Yaquis de Obregon [EN]",
+          "id_xtream": "504986"
+        },
+        {
+          "nombre": "12/04 09:10 PM | LMP | Algodoneros de Guasave @ Yaquis de Obregon [ES]",
+          "id_xtream": "504987"
+        }
+      ],
+      "texto_original_crudo": "12/04 09:10 PM | LMP | Algodoneros de Guasave @ Yaquis de Obregon [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "titulo_original_crudo": "12/04 09:10 PM | LMP | Algodoneros de Guasave @ Yaquis de Obregon [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_5706ec9b",
+      "agenda_id": "",
+      "titulo": "Naranjeros de Hermosillo vs. Cañeros de los Mochis",
+      "torneo": "Liga Mexicana del Pacífico",
+      "categoria": "Béisbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Naranjeros de Hermosillo",
+      "equipo_visitante": "Cañeros de los Mochis",
+      "subtitulo": "Liga Mexicana del Pacífico",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-05T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 240,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F302.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F302.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12/04 09:30 PM | LMP | Caneros de los Mochis @ Naranjeros de Hermosillo [EN]",
+          "id_xtream": "504988"
+        },
+        {
+          "nombre": "12/04 09:30 PM | LMP | Caneros de los Mochis @ Naranjeros de Hermosillo [ES]",
+          "id_xtream": "504990"
+        }
+      ],
+      "texto_original_crudo": "12/04 09:30 PM | LMP | Caneros de los Mochis @ Naranjeros de Hermosillo [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "titulo_original_crudo": "12/04 09:30 PM | LMP | Caneros de los Mochis @ Naranjeros de Hermosillo [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_5cc013f1",
+      "agenda_id": "",
+      "titulo": "Jaguares de Nayarit vs. Venados de Mazatlán",
+      "torneo": "Liga Mexicana del Pacífico",
+      "categoria": "Béisbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Jaguares de Nayarit",
+      "equipo_visitante": "Venados de Mazatlán",
+      "subtitulo": "Liga Mexicana del Pacífico",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-05T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 240,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fv8ihyl1580498473.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F1012.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12/04 09:30 PM | LMP | Venados de Mazatlan @ Jaguares de Nayarit [EN]",
+          "id_xtream": "504989"
+        },
+        {
+          "nombre": "12/04 09:30 PM | LMP | Venados de Mazatlan @ Jaguares de Nayarit [ES]",
+          "id_xtream": "504991"
+        }
+      ],
+      "texto_original_crudo": "12/04 09:30 PM | LMP | Venados de Mazatlan @ Jaguares de Nayarit [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "titulo_original_crudo": "12/04 09:30 PM | LMP | Venados de Mazatlan @ Jaguares de Nayarit [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_3081cd1c",
+      "agenda_id": "",
+      "titulo": "Aguilas de Mexicali vs Mayos de Navojoa",
+      "torneo": "LMP",
+      "categoria": "Béisbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Aguilas de Mexicali",
+      "equipo_visitante": "Mayos de Navojoa",
+      "subtitulo": "LMP",
+      "referencia": "LMP",
+      "hora_utc": "2026-12-05T03:30:00Z",
+      "hora_local_producto": "22:30",
+      "duracion_min": 240,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F299.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fteams%2F304.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbaseball%2Fleagues%2F22.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12/04 10:30 PM | LMP | Mayos de Navojoa @ Aguilas de Mexicali [EN]",
+          "id_xtream": "504992"
+        },
+        {
+          "nombre": "12/04 10:30 PM | LMP | Mayos de Navojoa @ Aguilas de Mexicali [ES]",
+          "id_xtream": "504993"
+        }
+      ],
+      "texto_original_crudo": "12/04 10:30 PM | LMP | Mayos de Navojoa @ Aguilas de Mexicali [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "titulo_original_crudo": "12/04 10:30 PM | LMP | Mayos de Navojoa @ Aguilas de Mexicali [EN] ⚾ EVENTOS DIARIOS LIGA BEISBOL MEXICANA",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
     }
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-04",
-    "total_agenda_maestra": 63,
-    "total_canales_xtream": 5490,
-    "xtream_procesada_hoy": false,
-    "lista_xtream_actualizada_hoy": false,
+    "total_agenda_maestra": 60,
+    "total_canales_xtream": 5387,
+    "xtream_procesada_hoy": true,
+    "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 907,
     "eventos_lineales_inyectados": 44,
-    "eventos_xtream_aprobados": 0,
-    "eventos_contrastados_api": 7,
-    "eventos_sellados_boveda_inmutable": 16,
-    "eventos_descartados_stale": 11,
-    "total_eventos_publicados": 19,
-    "hora_actualizacion_utc": "2026-12-04T05:19:28Z"
+    "eventos_xtream_aprobados": 5,
+    "eventos_contrastados_api": 9,
+    "eventos_sellados_boveda_inmutable": 24,
+    "eventos_descartados_stale": 25,
+    "total_eventos_publicados": 29,
+    "hora_actualizacion_utc": "2026-12-04T15:03:22Z"
   }
 }
