@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-08T15:12:00Z",
+  "generado_utc": "2026-12-08T22:25:18Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-08",
   "base_media": "http://miotv.cc:8080",
@@ -514,6 +514,66 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_dsports_ar_31197b16",
+      "canales_mencionados_fuente": [
+        "Básquet Pass",
+        "DGO",
+        "DSports (610/1610)"
+      ],
+      "agenda_id": "",
+      "titulo": "Barça Basket vs iLERNA Lleida",
+      "torneo": "Liga Endesa",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Barça Basket",
+      "equipo_visitante": "iLERNA Lleida",
+      "subtitulo": "Liga Endesa",
+      "referencia": "Liga Endesa",
+      "hora_utc": "2026-12-08T11:00:00Z",
+      "hora_local_producto": "06:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/liga_endesa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fq6wzc51721548609.png&w=400&output=webp&trim=10",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/liga_endesa.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS",
+          "id_xtream": "187374",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSPORTS FIGHT",
+          "id_xtream": "187381",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DirecTV Sports (1080p)",
+          "id_xtream": "429016",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS AR"
+      ],
+      "texto_original_crudo": "08:00 Liga Endesa Liga Regular Barça Basket iLERNA Lleida Básquet Pass DGO DSports (610/1610)",
+      "titulo_original_crudo": "08:00 Liga Endesa Liga Regular Barça Basket iLERNA Lleida Básquet Pass DGO DSports (610/1610)",
+      "ronda": ""
+    },
+    {
       "id": "lineal_teledeporte_768a4b41",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -856,65 +916,6 @@
       ],
       "fecha_confirmada": true,
       "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_3_ar_0afe129c",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Villarreal vs Real Sociedad",
-      "torneo": "Villarreal vs. Real Sociedad",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Villarreal",
-      "equipo_visitante": "Real Sociedad",
-      "subtitulo": "Villarreal vs. Real Sociedad",
-      "referencia": "Villarreal vs. Real Sociedad",
-      "hora_utc": "2026-12-08T17:05:00Z",
-      "hora_local_producto": "12:05",
-      "duracion_min": 185,
-      "logo_torneo": "",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F17702.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fvptvpr1473502986.png&w=400&output=webp",
-      "banner": "",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_3_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 3",
-          "id_xtream": "273609",
-          "canal_lineal": "ESPN 3 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 3 AR"
-      ],
-      "texto_original_crudo": "Villarreal vs. Real Sociedad. Fecha 15, Estadio de la Cerámica. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
-      "titulo_original_crudo": "Villarreal vs. Real Sociedad. Fecha 15, Estadio de la Cerámica. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_3afb31f1",
-          "oponente_titulo": "Fiorentina vs Cagliari",
-          "oponente_hora": "10:00"
-        },
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_7a4411b1",
-          "oponente_titulo": "Roma vs Sporting CP",
-          "oponente_hora": "14:40"
-        }
-      ],
       "ronda": "",
       "curado_integro": true
     },
@@ -1323,61 +1324,6 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_espn_3_ar_acb653d4",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Aston Villa vs Paris Saint Germain",
-      "torneo": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra)",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Aston Villa",
-      "equipo_visitante": "Paris Saint Germain",
-      "subtitulo": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra)",
-      "referencia": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra)",
-      "hora_utc": "2026-12-08T20:00:00Z",
-      "hora_local_producto": "15:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F2.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F66.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F85.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F2.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_3_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 3",
-          "id_xtream": "273609",
-          "canal_lineal": "ESPN 3 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 3 AR"
-      ],
-      "texto_original_crudo": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra). Fecha 6, Villa Park. Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa",
-      "titulo_original_crudo": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra). Fecha 6, Villa Park. Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_b65656fb",
-          "oponente_titulo": "Viking vs Feyenoord",
-          "oponente_hora": "20:00"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
       "id": "xtream_89ef3a8c",
       "agenda_id": "",
       "titulo": "West Ham vs Middlesbrough",
@@ -1657,6 +1603,53 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_eurosport_2_b5940559",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 2"
+      ],
+      "agenda_id": "",
+      "titulo": "International Championship de Snooker",
+      "torneo": "T2026 |",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "International Championship de Snooker - T2026 | Final (23:00 a 00:00 Eurosport) • T2026 | Final",
+      "hora_utc": "2026-12-08T22:00:00Z",
+      "hora_local_producto": "17:00",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_2"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 2 FHD (B)",
+          "id_xtream": "317035",
+          "canal_lineal": "EUROSPORT 2",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 2"
+      ],
+      "texto_original_crudo": "International Championship de snooker - T2026 | Final (23:00 a 00:00 EUROSPORT 2)",
+      "titulo_original_crudo": "International Championship de snooker - T2026 | Final (23:00 a 00:00 EUROSPORT 2)",
+      "ronda": "T2026",
       "curado_integro": true
     },
     {
@@ -2555,80 +2548,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_b4f397e5",
-      "agenda_id": "",
-      "titulo": "Bryant vs Kentucky",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Bryant",
-      "equipo_visitante": "Kentucky",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-08T23:30:00Z",
-      "hora_local_producto": "18:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F74.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F6957.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "18:30 - NCAA Basketball - Bryant vs. Kentucky",
-          "id_xtream": "506598"
-        }
-      ],
-      "texto_original_crudo": "18:30 - NCAA Basketball - Bryant vs. Kentucky ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "18:30 - NCAA Basketball - Bryant vs. Kentucky ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_704c86d2",
-      "agenda_id": "",
-      "titulo": "Omaha vs 9 Texas Tech",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Omaha",
-      "equipo_visitante": "9 Texas Tech",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-08T23:30:00Z",
-      "hora_local_producto": "18:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F10283.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2146.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "18:30 - NCAA Basketball - Omaha vs. #9 Texas Tech",
-          "id_xtream": "506599"
-        }
-      ],
-      "texto_original_crudo": "18:30 - NCAA Basketball - Omaha vs. #9 Texas Tech ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "18:30 - NCAA Basketball - Omaha vs. #9 Texas Tech ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
       "id": "xtream_77f593f0",
       "agenda_id": "",
       "titulo": "Aguilas Cibaenas vs Toros del Este",
@@ -2759,6 +2678,80 @@
       "contrastado_api": true,
       "ronda": "",
       "curado_integro": true
+    },
+    {
+      "id": "xtream_b4f397e5",
+      "agenda_id": "",
+      "titulo": "Bryant vs Kentucky",
+      "torneo": "NCAA Baloncesto",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Bryant",
+      "equipo_visitante": "Kentucky",
+      "subtitulo": "NCAA Baloncesto",
+      "referencia": "NCAA Basketball",
+      "hora_utc": "2026-12-08T23:30:00Z",
+      "hora_local_producto": "18:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F74.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F6957.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:30 - NCAA Basketball - Bryant vs. Kentucky",
+          "id_xtream": "506598"
+        }
+      ],
+      "texto_original_crudo": "18:30 - NCAA Basketball - Bryant vs. Kentucky ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:30 - NCAA Basketball - Bryant vs. Kentucky ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": ""
+    },
+    {
+      "id": "xtream_704c86d2",
+      "agenda_id": "",
+      "titulo": "Omaha vs 9 Texas Tech",
+      "torneo": "NCAA Baloncesto",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Omaha",
+      "equipo_visitante": "9 Texas Tech",
+      "subtitulo": "NCAA Baloncesto",
+      "referencia": "NCAA Basketball",
+      "hora_utc": "2026-12-08T23:30:00Z",
+      "hora_local_producto": "18:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F10283.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2146.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:30 - NCAA Basketball - Omaha vs. #9 Texas Tech",
+          "id_xtream": "506599"
+        }
+      ],
+      "texto_original_crudo": "18:30 - NCAA Basketball - Omaha vs. #9 Texas Tech ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:30 - NCAA Basketball - Omaha vs. #9 Texas Tech ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": ""
     },
     {
       "id": "xtream_9ca5e001",
@@ -3363,6 +3356,44 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_f535e451",
+      "agenda_id": "",
+      "titulo": "Saint Xavier vs Valparaiso",
+      "torneo": "NCAA Baloncesto",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Saint Xavier",
+      "equipo_visitante": "Valparaiso",
+      "subtitulo": "NCAA Baloncesto",
+      "referencia": "NCAA Basketball",
+      "hora_utc": "2026-12-09T00:00:00Z",
+      "hora_local_producto": "19:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fepohhb1587329205.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2184.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "19:00 - NCAA Basketball - Saint Xavier vs. Valparaiso",
+          "id_xtream": "506607"
+        }
+      ],
+      "texto_original_crudo": "19:00 - NCAA Basketball - Saint Xavier vs. Valparaiso ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "19:00 - NCAA Basketball - Saint Xavier vs. Valparaiso ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_1ff816cf",
       "agenda_id": "",
       "titulo": "Alabama St vs TCU",
@@ -3509,44 +3540,6 @@
       "texto_original_crudo": "19:00 - NCAA Basketball - Nebraska at Penn State ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "19:00 - NCAA Basketball - Nebraska at Penn State ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": ""
-    },
-    {
-      "id": "xtream_f535e451",
-      "agenda_id": "",
-      "titulo": "Saint Xavier vs Valparaiso",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Saint Xavier",
-      "equipo_visitante": "Valparaiso",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-09T00:00:00Z",
-      "hora_local_producto": "19:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fepohhb1587329205.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2184.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "19:00 - NCAA Basketball - Saint Xavier vs. Valparaiso",
-          "id_xtream": "506607"
-        }
-      ],
-      "texto_original_crudo": "19:00 - NCAA Basketball - Saint Xavier vs. Valparaiso ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "19:00 - NCAA Basketball - Saint Xavier vs. Valparaiso ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "",
-      "curado_integro": true
     },
     {
       "id": "xtream_1c80a72a",
@@ -3859,6 +3852,44 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_db8c5da5",
+      "agenda_id": "",
+      "titulo": "South Dakota vs Montana",
+      "torneo": "NCAA Baloncesto",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "South Dakota",
+      "equipo_visitante": "Montana",
+      "subtitulo": "NCAA Baloncesto",
+      "referencia": "NCAA Basketball",
+      "hora_utc": "2026-12-09T01:00:00Z",
+      "hora_local_producto": "20:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F7152.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2012.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "20:00 - NCAA Basketball - South Dakota vs. Montana",
+          "id_xtream": "506623"
+        }
+      ],
+      "texto_original_crudo": "20:00 - NCAA Basketball - South Dakota vs. Montana ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "20:00 - NCAA Basketball - South Dakota vs. Montana ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_1e98a268",
       "agenda_id": "",
       "titulo": "IU Indy vs Kansas St",
@@ -4007,44 +4038,6 @@
       "ronda": ""
     },
     {
-      "id": "xtream_db8c5da5",
-      "agenda_id": "",
-      "titulo": "South Dakota vs Montana",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "South Dakota",
-      "equipo_visitante": "Montana",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-09T01:00:00Z",
-      "hora_local_producto": "20:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F7152.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2012.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "20:00 - NCAA Basketball - South Dakota vs. Montana",
-          "id_xtream": "506623"
-        }
-      ],
-      "texto_original_crudo": "20:00 - NCAA Basketball - South Dakota vs. Montana ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "20:00 - NCAA Basketball - South Dakota vs. Montana ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
       "id": "lineal_win_sports_33b39be1",
       "canales_mencionados_fuente": [
         "Win Play",
@@ -4135,6 +4128,44 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_63d6928f",
+      "agenda_id": "",
+      "titulo": "22 USC vs San Diego",
+      "torneo": "NCAA Baloncesto",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "22 USC",
+      "equipo_visitante": "San Diego",
+      "subtitulo": "NCAA Baloncesto",
+      "referencia": "NCAA Basketball",
+      "hora_utc": "2026-12-09T01:30:00Z",
+      "hora_local_producto": "20:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2172.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F7133.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "20:30 - NCAA Basketball - #22 USC vs. San Diego",
+          "id_xtream": "506631"
+        }
+      ],
+      "texto_original_crudo": "20:30 - NCAA Basketball - #22 USC vs. San Diego ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "20:30 - NCAA Basketball - #22 USC vs. San Diego ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_f2ed9096",
       "agenda_id": "",
       "titulo": "Cañeros de los Mochis vs Jaguares de Nayarit",
@@ -4178,44 +4209,6 @@
       "texto_original_crudo": "20:30 - LMP 03 - Cañeros de Los Mochis vs Jaguares de Nayarit ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "20:30 - LMP 03 - Cañeros de Los Mochis vs Jaguares de Nayarit ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": ""
-    },
-    {
-      "id": "xtream_63d6928f",
-      "agenda_id": "",
-      "titulo": "22 USC vs San Diego",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "22 USC",
-      "equipo_visitante": "San Diego",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-09T01:30:00Z",
-      "hora_local_producto": "20:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2172.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F7133.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "20:30 - NCAA Basketball - #22 USC vs. San Diego",
-          "id_xtream": "506631"
-        }
-      ],
-      "texto_original_crudo": "20:30 - NCAA Basketball - #22 USC vs. San Diego ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "20:30 - NCAA Basketball - #22 USC vs. San Diego ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "",
-      "curado_integro": true
     },
     {
       "id": "xtream_3f93cb8c",
@@ -4534,6 +4527,50 @@
       "ronda": ""
     },
     {
+      "id": "xtream_b92da58a",
+      "agenda_id": "",
+      "titulo": "Memphis Grizzlies vs San Antonio Spurs",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Memphis Grizzlies",
+      "equipo_visitante": "San Antonio Spurs",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-09T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F146.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F158.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "20:30 - NBA 03 - Grizzlies vs Spurs",
+          "id_xtream": "506629"
+        },
+        {
+          "nombre": "20:30 - NBA 04 - Grizzlies vs Spurs Español",
+          "id_xtream": "506630"
+        }
+      ],
+      "texto_original_crudo": "20:30 - NBA 03 - Grizzlies vs Spurs ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "20:30 - NBA 03 - Grizzlies vs Spurs ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_62c3f55c",
       "agenda_id": "",
       "titulo": "Algodoneros vs Jalisco",
@@ -4675,50 +4712,6 @@
       "ronda": ""
     },
     {
-      "id": "xtream_b92da58a",
-      "agenda_id": "",
-      "titulo": "Memphis Grizzlies vs San Antonio Spurs",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Memphis Grizzlies",
-      "equipo_visitante": "San Antonio Spurs",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
-      "hora_utc": "2026-12-09T02:30:00Z",
-      "hora_local_producto": "21:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F146.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F158.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "20:30 - NBA 03 - Grizzlies vs Spurs",
-          "id_xtream": "506629"
-        },
-        {
-          "nombre": "20:30 - NBA 04 - Grizzlies vs Spurs Español",
-          "id_xtream": "506630"
-        }
-      ],
-      "texto_original_crudo": "20:30 - NBA 03 - Grizzlies vs Spurs ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "20:30 - NBA 03 - Grizzlies vs Spurs ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
       "id": "xtream_b7bb13c6",
       "agenda_id": "",
       "titulo": "San Jose Sharks vs Seattle Kraken",
@@ -4808,17 +4801,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-08",
-    "total_agenda_maestra": 31,
+    "total_agenda_maestra": 34,
     "total_canales_xtream": 5496,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 562,
-    "eventos_lineales_inyectados": 25,
-    "eventos_xtream_aprobados": 97,
+    "eventos_lineales_inyectados": 28,
+    "eventos_xtream_aprobados": 99,
     "eventos_contrastados_api": 48,
-    "eventos_sellados_boveda_inmutable": 69,
-    "eventos_descartados_stale": 10,
+    "eventos_sellados_boveda_inmutable": 68,
+    "eventos_descartados_stale": 14,
     "total_eventos_publicados": 111,
-    "hora_actualizacion_utc": "2026-12-08T15:12:00Z"
+    "hora_actualizacion_utc": "2026-12-08T22:25:18Z"
   }
 }
