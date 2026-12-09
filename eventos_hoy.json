@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-08T22:25:18Z",
+  "generado_utc": "2026-12-09T03:24:34Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-08",
   "base_media": "http://miotv.cc:8080",
@@ -514,66 +514,6 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_dsports_ar_31197b16",
-      "canales_mencionados_fuente": [
-        "Básquet Pass",
-        "DGO",
-        "DSports (610/1610)"
-      ],
-      "agenda_id": "",
-      "titulo": "Barça Basket vs iLERNA Lleida",
-      "torneo": "Liga Endesa",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Barça Basket",
-      "equipo_visitante": "iLERNA Lleida",
-      "subtitulo": "Liga Endesa",
-      "referencia": "Liga Endesa",
-      "hora_utc": "2026-12-08T11:00:00Z",
-      "hora_local_producto": "06:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/liga_endesa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fq6wzc51721548609.png&w=400&output=webp&trim=10",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/liga_endesa.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "DSPORTS",
-          "id_xtream": "187374",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
-        },
-        {
-          "nombre": "DSPORTS FIGHT",
-          "id_xtream": "187381",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
-        },
-        {
-          "nombre": "DirecTV Sports (1080p)",
-          "id_xtream": "429016",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "DSPORTS AR"
-      ],
-      "texto_original_crudo": "08:00 Liga Endesa Liga Regular Barça Basket iLERNA Lleida Básquet Pass DGO DSports (610/1610)",
-      "titulo_original_crudo": "08:00 Liga Endesa Liga Regular Barça Basket iLERNA Lleida Básquet Pass DGO DSports (610/1610)",
-      "ronda": ""
-    },
-    {
       "id": "lineal_teledeporte_768a4b41",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -916,6 +856,65 @@
       ],
       "fecha_confirmada": true,
       "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_3_ar_0afe129c",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Villarreal vs Real Sociedad",
+      "torneo": "Villarreal vs. Real Sociedad",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Villarreal",
+      "equipo_visitante": "Real Sociedad",
+      "subtitulo": "Villarreal vs. Real Sociedad",
+      "referencia": "Villarreal vs. Real Sociedad",
+      "hora_utc": "2026-12-08T17:05:00Z",
+      "hora_local_producto": "12:05",
+      "duracion_min": 185,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F17702.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fvptvpr1473502986.png&w=400&output=webp",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Villarreal vs. Real Sociedad. Fecha 15, Estadio de la Cerámica. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
+      "titulo_original_crudo": "Villarreal vs. Real Sociedad. Fecha 15, Estadio de la Cerámica. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_3afb31f1",
+          "oponente_titulo": "Fiorentina vs Cagliari",
+          "oponente_hora": "10:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_7a4411b1",
+          "oponente_titulo": "Roma vs Sporting CP",
+          "oponente_hora": "14:40"
+        }
+      ],
       "ronda": "",
       "curado_integro": true
     },
@@ -1524,6 +1523,61 @@
       ],
       "texto_original_crudo": "14:00 - UCL - Napoli vs. Club Brugge ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "14:00 - UCL - Napoli vs. Club Brugge ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_3_ar_acb653d4",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Aston Villa vs Paris Saint Germain",
+      "torneo": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra)",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Aston Villa",
+      "equipo_visitante": "Paris Saint Germain",
+      "subtitulo": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra)",
+      "referencia": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra)",
+      "hora_utc": "2026-12-08T20:00:00Z",
+      "hora_local_producto": "15:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F2.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F66.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F85.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F2.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra). Fecha 6, Villa Park. Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa",
+      "titulo_original_crudo": "Aston Villa (Ing) vs. Paris Saint-Germain (Fra). Fecha 6, Villa Park. Vive los partidos de la 72º edición de la UEFA Champions League, la competición internacional de fútbol más prestigiosa a nivel de clubes de Europa",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_b65656fb",
+          "oponente_titulo": "Viking vs Feyenoord",
+          "oponente_hora": "20:00"
+        }
+      ],
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
@@ -4571,6 +4625,53 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_eurosport_2_b57b31dd",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Campeonato del Reino Unido de Snooker",
+      "torneo": "T2026 |",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "Campeonato del Reino Unido de Snooker - T2026 | Final (03:30 a 05:00 Eurosport) • T2026 | Final",
+      "hora_utc": "2026-12-09T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_2"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 2 FHD (B)",
+          "id_xtream": "317035",
+          "canal_lineal": "EUROSPORT 2",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 2"
+      ],
+      "texto_original_crudo": "Campeonato del Reino Unido de snooker - T2026 | Final (03:30 a 05:00 EUROSPORT 2)",
+      "titulo_original_crudo": "Campeonato del Reino Unido de snooker - T2026 | Final (03:30 a 05:00 EUROSPORT 2)",
+      "ronda": "T2026",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_62c3f55c",
       "agenda_id": "",
       "titulo": "Algodoneros vs Jalisco",
@@ -4801,17 +4902,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-08",
-    "total_agenda_maestra": 34,
+    "total_agenda_maestra": 32,
     "total_canales_xtream": 5496,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 562,
-    "eventos_lineales_inyectados": 28,
+    "eventos_lineales_inyectados": 26,
     "eventos_xtream_aprobados": 99,
     "eventos_contrastados_api": 48,
-    "eventos_sellados_boveda_inmutable": 68,
-    "eventos_descartados_stale": 14,
-    "total_eventos_publicados": 111,
-    "hora_actualizacion_utc": "2026-12-08T22:25:18Z"
+    "eventos_sellados_boveda_inmutable": 71,
+    "eventos_descartados_stale": 21,
+    "total_eventos_publicados": 113,
+    "hora_actualizacion_utc": "2026-12-09T03:24:34Z"
   }
 }
