@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-09T22:24:32Z",
+  "generado_utc": "2026-12-10T03:24:49Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-09",
   "base_media": "http://miotv.cc:8080",
@@ -615,6 +615,51 @@
       "ronda": ""
     },
     {
+      "id": "lineal_espn_3_ar_86517d02",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Atl. de Madrid vs Betis",
+      "torneo": "Atl. de Madrid vs. Betis",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Atl. de Madrid",
+      "equipo_visitante": "Betis",
+      "subtitulo": "Atl. de Madrid vs. Betis",
+      "referencia": "Atl. de Madrid vs. Betis",
+      "hora_utc": "2026-12-09T14:00:00Z",
+      "hora_local_producto": "09:00",
+      "duracion_min": 155,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F530.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F25195.png&w=400&output=webp&trim=10",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Atl. de Madrid vs. Betis. Fecha 15, Riyadh Air Metropolitano. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
+      "titulo_original_crudo": "Atl. de Madrid vs. Betis. Fecha 15, Riyadh Air Metropolitano. Vive las emociones de los partidos de la 96º edición de LaLiga EA Sports, la máxima competición profesional de fútbol en España, en la cual participan 20 equipos en formato de liga",
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "lineal_espn_3_ar_a11c9d31",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -1091,6 +1136,14 @@
       ],
       "texto_original_crudo": "UCI Cycling Gala (19:10 EUROSPORT 2)",
       "titulo_original_crudo": "UCI Cycling Gala (19:10 EUROSPORT 2)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_c31f1a22",
+          "oponente_titulo": "Lo mejor de la UFC",
+          "oponente_hora": "18:00"
+        }
+      ],
       "ronda": ""
     },
     {
@@ -2262,6 +2315,73 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_eurosport_2_c31f1a22",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Lo Mejor de LA UFC",
+      "torneo": "T2026 | 11/12/2026",
+      "categoria": "Combate",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "T2026 | 11/12/2026",
+      "hora_utc": "2026-12-09T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 360,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_2"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 2 FHD (B)",
+          "id_xtream": "317035",
+          "canal_lineal": "EUROSPORT 2",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 2"
+      ],
+      "texto_original_crudo": "Lo mejor de la UFC - T2026 | 11/12/2026 (00:00 a 01:30 EUROSPORT 2)",
+      "titulo_original_crudo": "Lo mejor de la UFC - T2026 | 11/12/2026 (00:00 a 01:30 EUROSPORT 2)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_48c5775a",
+          "oponente_titulo": "UCI Cycling Gala",
+          "oponente_hora": "13:10"
+        },
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_04386e20",
+          "oponente_titulo": "Shoot Out de snooker",
+          "oponente_hora": "21:30"
+        },
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_329bb7d5",
+          "oponente_titulo": "Copa del mundo de esquí acrobático - Val Thorens",
+          "oponente_hora": "18:30"
+        }
+      ],
+      "ronda": "T2026",
       "curado_integro": true
     },
     {
@@ -3991,6 +4111,61 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_eurosport_2_04386e20",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Shoot Out de Snooker",
+      "torneo": "T2026 | Día 1 - 1ª Ronda",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "Shoot Out de Snooker - T2026 | Día 1 - 1ª Ronda (03:30 a 05:00 Eurosport) • T2026 | Día 1 - 1ª ronda",
+      "hora_utc": "2026-12-10T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_2"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 2 FHD (B)",
+          "id_xtream": "317035",
+          "canal_lineal": "EUROSPORT 2",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 2"
+      ],
+      "texto_original_crudo": "Shoot Out de snooker - T2026 | Día 1 - 1ª ronda (03:30 a 05:00 EUROSPORT 2)",
+      "titulo_original_crudo": "Shoot Out de snooker - T2026 | Día 1 - 1ª ronda (03:30 a 05:00 EUROSPORT 2)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_c31f1a22",
+          "oponente_titulo": "Lo mejor de la UFC",
+          "oponente_hora": "18:00"
+        }
+      ],
+      "ronda": "T2026",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_ee73da3d",
       "agenda_id": "",
       "titulo": "Algodoneros vs Jalisco",
@@ -4186,12 +4361,12 @@
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 687,
-    "eventos_lineales_inyectados": 26,
+    "eventos_lineales_inyectados": 28,
     "eventos_xtream_aprobados": 85,
     "eventos_contrastados_api": 42,
-    "eventos_sellados_boveda_inmutable": 61,
-    "eventos_descartados_stale": 29,
-    "total_eventos_publicados": 94,
-    "hora_actualizacion_utc": "2026-12-09T22:24:32Z"
+    "eventos_sellados_boveda_inmutable": 64,
+    "eventos_descartados_stale": 39,
+    "total_eventos_publicados": 97,
+    "hora_actualizacion_utc": "2026-12-10T03:24:49Z"
   }
 }
