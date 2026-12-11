@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-10T22:23:38Z",
+  "generado_utc": "2026-12-11T03:23:36Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-10",
   "base_media": "http://miotv.cc:8080",
@@ -1029,12 +1029,6 @@
       "conflictos_lineales": [
         {
           "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_20adcc39",
-          "oponente_titulo": "Jagiellonia Bialystok vs Crystal Palace",
-          "oponente_hora": "12:45"
-        },
-        {
-          "canal": "ESPN 2 AR",
           "oponente_id": "lineal_espn_2_ar_97224967",
           "oponente_titulo": "Milan vs Sunderland",
           "oponente_hora": "14:40"
@@ -1085,12 +1079,6 @@
       "texto_original_crudo": "Stade Rennais (Fra) vs. Dinamo Zagreb (Cro). Fecha 6, Roazhon Park. Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón",
       "titulo_original_crudo": "Stade Rennais (Fra) vs. Dinamo Zagreb (Cro). Fecha 6, Roazhon Park. Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón",
       "conflictos_lineales": [
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_44543585",
-          "oponente_titulo": "O. Marseille vs Celta",
-          "oponente_hora": "12:45"
-        },
         {
           "canal": "ESPN 3 AR",
           "oponente_id": "lineal_espn_3_ar_4aaef2f9",
@@ -1930,6 +1918,14 @@
       ],
       "texto_original_crudo": "9Club Snooker Shoot Out (20:00 EUROSPORT 1)",
       "titulo_original_crudo": "9Club Snooker Shoot Out (20:00 EUROSPORT 1)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 1",
+          "oponente_id": "lineal_eurosport_1_c6d06b16",
+          "oponente_titulo": "Lo mejor de la UFC",
+          "oponente_hora": "18:00"
+        }
+      ],
       "ronda": ""
     },
     {
@@ -1968,6 +1964,59 @@
       "texto_original_crudo": "14:00 - UEL - Red Bull Salzburg vs. AC Sparta Prague ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "14:00 - UEL - Red Bull Salzburg vs. AC Sparta Prague ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": ""
+    },
+    {
+      "id": "lineal_espn_3_ar_4aaef2f9",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Olympique Lyon vs Royale Union SG",
+      "torneo": "Olympique Lyon (Fra) vs. Royale Union SG (Bel)",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Olympique Lyon",
+      "equipo_visitante": "Royale Union SG",
+      "subtitulo": "Olympique Lyon (Fra) vs. Royale Union SG (Bel)",
+      "referencia": "Olympique Lyon (Fra) vs. Royale Union SG (Bel)",
+      "hora_utc": "2026-12-10T19:40:00Z",
+      "hora_local_producto": "14:40",
+      "duracion_min": 165,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fblk9771656932845.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F9586.png&w=400&output=webp&trim=10",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Olympique Lyon (Fra) vs. Royale Union SG (Bel). Fecha 6 - Fase de Liga, Groupama Stadium. Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón",
+      "titulo_original_crudo": "Olympique Lyon (Fra) vs. Royale Union SG (Bel). Fecha 6 - Fase de Liga, Groupama Stadium. Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_8bda0093",
+          "oponente_titulo": "Stade Rennais vs Dinamo Zagreb",
+          "oponente_hora": "12:30"
+        }
+      ],
+      "ronda": "",
+      "curado_integro": true
     },
     {
       "id": "lineal_espn_2_ar_01a95a48",
@@ -2847,52 +2896,6 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_eurosport_2_93fab41a",
-      "canales_mencionados_fuente": [
-        "EUROSPORT 2"
-      ],
-      "agenda_id": "",
-      "titulo": "UFC",
-      "torneo": "UFC",
-      "categoria": "Combate",
-      "tipo_evento": "circuito",
-      "equipo_local": "",
-      "equipo_visitante": "",
-      "subtitulo": "26",
-      "referencia": "T2026 | UFC Fight Night: Adesanya vs. Magomedov",
-      "hora_utc": "2026-12-10T21:00:00Z",
-      "hora_local_producto": "16:00",
-      "duracion_min": 360,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "sincroguia_eurosport_2"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "EUROSPORT 2 FHD (B)",
-          "id_xtream": "317035",
-          "canal_lineal": "EUROSPORT 2",
-          "pais": "ES"
-        }
-      ],
-      "canales_candidatos": [
-        "EUROSPORT 2"
-      ],
-      "texto_original_crudo": "UFC - T2026 | UFC Fight Night: Adesanya vs. Magomedov (22:00 a 23:30 EUROSPORT 2)",
-      "titulo_original_crudo": "UFC - T2026 | UFC Fight Night: Adesanya vs. Magomedov (22:00 a 23:30 EUROSPORT 2)",
-      "ronda": "26"
-    },
-    {
       "id": "xtream_00584cef",
       "agenda_id": "",
       "titulo": "St Thomas vs Grand Canyon",
@@ -2981,6 +2984,14 @@
       ],
       "texto_original_crudo": "Argentina vs. Gran Bretaña. FIH Pro League Masculino. Vive las emociones de la séptima edición de esta competencia de hockey sobre césped organizada por la FIH para equipos nacionales masculinos. Participan 9 selecciones",
       "titulo_original_crudo": "Argentina vs. Gran Bretaña. FIH Pro League Masculino. Vive las emociones de la séptima edición de esta competencia de hockey sobre césped organizada por la FIH para equipos nacionales masculinos. Participan 9 selecciones",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN AR",
+          "oponente_id": "lineal_espn_ar_180b98fc",
+          "oponente_titulo": "Benfica vs OFI Creta",
+          "oponente_hora": "14:40"
+        }
+      ],
       "ronda": ""
     },
     {
@@ -3223,6 +3234,61 @@
       "texto_original_crudo": "18:00 - NCAA Basketball - Wisconsin vs. Valparaiso ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "18:00 - NCAA Basketball - Wisconsin vs. Valparaiso ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_eurosport_1_c6d06b16",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 1"
+      ],
+      "agenda_id": "",
+      "titulo": "Lo Mejor de LA UFC",
+      "torneo": "T2026 | 11/12/2026",
+      "categoria": "Combate",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "T2026 | 11/12/2026",
+      "hora_utc": "2026-12-10T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 360,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "Lo mejor de la UFC - T2026 | 11/12/2026 (00:00 a 00:30 EUROSPORT 1)",
+      "titulo_original_crudo": "Lo mejor de la UFC - T2026 | 11/12/2026 (00:00 a 00:30 EUROSPORT 1)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 1",
+          "oponente_id": "lineal_eurosport_1_589687ba",
+          "oponente_titulo": "9Club Snooker Shoot Out",
+          "oponente_hora": "14:00"
+        }
+      ],
+      "ronda": "T2026",
       "curado_integro": true
     },
     {
@@ -4973,6 +5039,53 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_eurosport_2_b17e823a",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Shoot Out de Snooker",
+      "torneo": "T2026 | Día 2 - 1ª Ronda",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "Shoot Out de Snooker - T2026 | Día 2 - 1ª Ronda (03:30 a 05:00 Eurosport) • T2026 | Día 2 - 1ª ronda",
+      "hora_utc": "2026-12-11T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_2"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 2 FHD (B)",
+          "id_xtream": "317035",
+          "canal_lineal": "EUROSPORT 2",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 2"
+      ],
+      "texto_original_crudo": "Shoot Out de snooker - T2026 | Día 2 - 1ª ronda (03:30 a 05:00 EUROSPORT 2)",
+      "titulo_original_crudo": "Shoot Out de snooker - T2026 | Día 2 - 1ª ronda (03:30 a 05:00 EUROSPORT 2)",
+      "ronda": "T2026",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_84f7e4e2",
       "agenda_id": "",
       "titulo": "Algodoneros vs Jalisco",
@@ -5369,17 +5482,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-10",
-    "total_agenda_maestra": 39,
+    "total_agenda_maestra": 37,
     "total_canales_xtream": 5509,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 399,
-    "eventos_lineales_inyectados": 27,
+    "eventos_lineales_inyectados": 26,
     "eventos_xtream_aprobados": 119,
     "eventos_contrastados_api": 66,
-    "eventos_sellados_boveda_inmutable": 88,
-    "eventos_descartados_stale": 33,
-    "total_eventos_publicados": 118,
-    "hora_actualizacion_utc": "2026-12-10T22:23:38Z"
+    "eventos_sellados_boveda_inmutable": 91,
+    "eventos_descartados_stale": 45,
+    "total_eventos_publicados": 120,
+    "hora_actualizacion_utc": "2026-12-11T03:23:36Z"
   }
 }
