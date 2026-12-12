@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-11T22:23:59Z",
+  "generado_utc": "2026-12-12T03:24:20Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-11",
   "base_media": "http://miotv.cc:8080",
@@ -884,6 +884,67 @@
       "ronda": ""
     },
     {
+      "id": "lineal_eurosport_2_444612db",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 2"
+      ],
+      "agenda_id": "",
+      "titulo": "FIS Cross Country World Cup",
+      "torneo": "FIS Cross Country World Cup",
+      "categoria": "Ciclismo",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Davos",
+      "referencia": "FIS Cross Country World Cup: Davos",
+      "hora_utc": "2026-12-11T16:55:00Z",
+      "hora_local_producto": "11:55",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mundodeportivo_eurosport_2"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 2 FHD (B)",
+          "id_xtream": "317035",
+          "canal_lineal": "EUROSPORT 2",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 2"
+      ],
+      "texto_original_crudo": "FIS Cross Country World Cup: Davos (17:55 EUROSPORT 2)",
+      "titulo_original_crudo": "FIS Cross Country World Cup: Davos (17:55 EUROSPORT 2)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_51649793",
+          "oponente_titulo": "FIS Ski Jumping World Cup: Titisee Neustadt",
+          "oponente_hora": "09:55"
+        },
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_338e8784",
+          "oponente_titulo": "Liga Nexus Energía Asobal: Recoletas Salud Atlético Valladolid - Abanca Ademar León",
+          "oponente_hora": "13:00"
+        }
+      ],
+      "ronda": "Davos",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_29fd035a",
       "agenda_id": "",
       "titulo": "Wisla Plock vs Raków Częstochowa",
@@ -1193,71 +1254,6 @@
       "titulo_original_crudo": "12:00 - Bundesliga 3 - Fortuna Dusseldorf vs. Viktoria Koln ▶️ EVENTOS DEL DIA  ▶️",
       "fecha_confirmada": true,
       "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_3_ar_0337c5c7",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Olympique Lyon vs Royale Union SG",
-      "torneo": "Olympique Lyon (Fra) vs. Royale Union SG (Bel)",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Olympique Lyon",
-      "equipo_visitante": "Royale Union SG",
-      "subtitulo": "Olympique Lyon (Fra) vs. Royale Union SG (Bel)",
-      "referencia": "Olympique Lyon (Fra) vs. Royale Union SG (Bel)",
-      "hora_utc": "2026-12-11T18:00:00Z",
-      "hora_local_producto": "13:00",
-      "duracion_min": 150,
-      "logo_torneo": "",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fblk9771656932845.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F9586.png&w=400&output=webp&trim=10",
-      "banner": "",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_3_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 3",
-          "id_xtream": "273609",
-          "canal_lineal": "ESPN 3 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 3 AR"
-      ],
-      "texto_original_crudo": "Olympique Lyon (Fra) vs. Royale Union SG (Bel). Fecha 6 - Fase de Liga, Groupama Stadium. Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón",
-      "titulo_original_crudo": "Olympique Lyon (Fra) vs. Royale Union SG (Bel). Fecha 6 - Fase de Liga, Groupama Stadium. Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_e7b1b1f1",
-          "oponente_titulo": "Hamburger SV vs Schalke 04",
-          "oponente_hora": "14:30"
-        },
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_e527714f",
-          "oponente_titulo": "Stade Rennais vs Dinamo Zagreb",
-          "oponente_hora": "11:00"
-        },
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_98f6a5b9",
-          "oponente_titulo": "Olympique de Marseille vs Celta de Vigo",
-          "oponente_hora": "15:00"
-        }
-      ],
       "ronda": "",
       "curado_integro": true
     },
@@ -1852,6 +1848,59 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_espn_3_ar_98f6a5b9",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Olympique de Marseille vs Celta de Vigo",
+      "torneo": "Olympique de Marseille (Fra) vs. Celta de Vigo (Esp)",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Olympique de Marseille",
+      "equipo_visitante": "Celta de Vigo",
+      "subtitulo": "Olympique de Marseille (Fra) vs. Celta de Vigo (Esp)",
+      "referencia": "Olympique de Marseille (Fra) vs. Celta de Vigo (Esp)",
+      "hora_utc": "2026-12-11T20:00:00Z",
+      "hora_local_producto": "15:00",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F81.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F9ysns21734456007.png&w=400&output=webp",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Olympique de Marseille (Fra) vs. Celta de Vigo (Esp). Fecha 6 - Fase de Liga, Orange Vélodrome. Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón",
+      "titulo_original_crudo": "Olympique de Marseille (Fra) vs. Celta de Vigo (Esp). Fecha 6 - Fase de Liga, Orange Vélodrome. Vive los partidos de la 56º edición de la UEFA Europa League, la segunda competición más importante de fútbol en la región que otorga un lugar en la UEFA Champions League al campeón",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_0337c5c7",
+          "oponente_titulo": "Olympique Lyon vs Royale Union SG",
+          "oponente_hora": "13:00"
+        }
+      ],
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "lineal_eurosport_2_29d84f47",
       "canales_mencionados_fuente": [
         "EUROSPORT 2"
@@ -2073,6 +2122,61 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_eurosport_2_154a3a99",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 2"
+      ],
+      "agenda_id": "",
+      "titulo": "El Club de LA UFC",
+      "torneo": "T2026 | 12/12/2026",
+      "categoria": "Combate",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "T2026 | 12/12/2026",
+      "hora_utc": "2026-12-11T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 360,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_2"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 2 FHD (B)",
+          "id_xtream": "317035",
+          "canal_lineal": "EUROSPORT 2",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 2"
+      ],
+      "texto_original_crudo": "El club de la UFC - T2026 | 12/12/2026 (00:00 a 01:00 EUROSPORT 2)",
+      "titulo_original_crudo": "El club de la UFC - T2026 | 12/12/2026 (00:00 a 01:00 EUROSPORT 2)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_7c892147",
+          "oponente_titulo": "Shoot Out de snooker",
+          "oponente_hora": "21:30"
+        }
+      ],
+      "ronda": "T2026",
       "curado_integro": true
     },
     {
@@ -2447,6 +2551,10 @@
         {
           "nombre": "18:00 - NHL 01 - New York Islanders vs. Carolina Hurricanes",
           "id_xtream": "507172"
+        },
+        {
+          "nombre": "21:00 | NHL | Hurricanes vs Islanders",
+          "id_xtream": "507374"
         }
       ],
       "texto_original_crudo": "18:00 - NHL 01 - New York Islanders vs. Carolina Hurricanes ▶️ EVENTOS DEL DIA  ▶️",
@@ -2487,6 +2595,10 @@
         {
           "nombre": "18:00 - NHL 02 - New York Rangers vs. Detroit Red Wings",
           "id_xtream": "507173"
+        },
+        {
+          "nombre": "21:00 | NHL | Red Wings vs Rangers",
+          "id_xtream": "507373"
         }
       ],
       "texto_original_crudo": "18:00 - NHL 02 - New York Rangers vs. Detroit Red Wings ▶️ EVENTOS DEL DIA  ▶️",
@@ -2764,6 +2876,14 @@
         {
           "nombre": "19:00 - NBA 02 - Celtics vs Spurs Español",
           "id_xtream": "507181"
+        },
+        {
+          "nombre": "22:00 | NBA | Celtics vs Spurs | OP1",
+          "id_xtream": "507375"
+        },
+        {
+          "nombre": "22:00 | NBA | Celtics vs Spurs | OP2",
+          "id_xtream": "507378"
         }
       ],
       "texto_original_crudo": "19:00 - NBA 01 - Celtics vs Spurs ▶️ EVENTOS DEL DIA  ▶️",
@@ -2904,39 +3024,40 @@
       "ronda": ""
     },
     {
-      "id": "lineal_espn_3_ar_bdf7ae23",
-      "canales_mencionados_fuente": [],
+      "id": "lineal_espn_3_ar_54654eaa",
+      "canales_mencionados_fuente": [
+        "Disney+ Premium",
+        "NBA League Pass",
+        "ESPN 3",
+        "ESPN 2"
+      ],
       "agenda_id": "",
-      "titulo": "Oregon State vs SMU",
-      "torneo": "Oregon State vs. SMU",
-      "categoria": "Fútbol",
+      "titulo": "Miami Heat vs New York Knicks",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
       "tipo_evento": "duelo",
-      "equipo_local": "Oregon State",
-      "equipo_visitante": "SMU",
-      "subtitulo": "Oregon State vs. SMU",
-      "referencia": "Oregon State vs. SMU",
+      "equipo_local": "Miami Heat",
+      "equipo_visitante": "New York Knicks",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
       "hora_utc": "2026-12-12T01:30:00Z",
       "hora_local_producto": "20:30",
       "duracion_min": 150,
-      "logo_torneo": "",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fp7qmdy1564336566.png&w=400&output=webp",
-      "logo_visitante": "",
-      "banner": "",
-      "tier": 2,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F147.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F151.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
       "origen": "inyector_lineal",
       "origenes": [
         "inyector_lineal",
-        "mitv_espn_3_ar"
+        "futbolenvivo_ar"
       ],
       "estado": "confirmado",
       "estado_evento": "confirmado",
       "confianza": "alta",
       "puntuacion_confianza": 0.95,
       "fuentes": [
-        {
-          "nombre": "19:30 - NCAA Soccer - #6 Oregon State vs. #1 SMU",
-          "id_xtream": "507187"
-        },
         {
           "nombre": "ESPN 3",
           "id_xtream": "273609",
@@ -2947,9 +3068,18 @@
       "canales_candidatos": [
         "ESPN 3 AR"
       ],
-      "texto_original_crudo": "Oregon State vs. SMU. Semifinal 2, First Horizon Stadium, Cary, NC, USA",
-      "titulo_original_crudo": "Oregon State vs. SMU. Semifinal 2, First Horizon Stadium, Cary, NC, USA",
-      "ronda": ""
+      "texto_original_crudo": "22:30 NBA Liga Regular Miami Heat New York Knicks Disney+ Premium NBA League Pass ESPN 3 ESPN 2",
+      "titulo_original_crudo": "22:30 NBA Liga Regular Miami Heat New York Knicks Disney+ Premium NBA League Pass ESPN 3 ESPN 2",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_bdf7ae23",
+          "oponente_titulo": "Oregon State vs SMU",
+          "oponente_hora": "20:30"
+        }
+      ],
+      "ronda": "",
+      "curado_integro": true
     },
     {
       "id": "xtream_85630895",
@@ -2999,6 +3129,43 @@
       "ronda": ""
     },
     {
+      "id": "xtream_6b603046",
+      "agenda_id": "",
+      "titulo": "6 Oregon State vs 1 SMU",
+      "torneo": "Oregon State vs. SMU",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "6 Oregon State",
+      "equipo_visitante": "1 SMU",
+      "subtitulo": "Oregon State vs. SMU",
+      "referencia": "NCAA Soccer",
+      "hora_utc": "2026-12-12T01:30:00Z",
+      "hora_local_producto": "20:30",
+      "duracion_min": 125,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fp7qmdy1564336566.png&w=400&output=webp",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.9,
+      "fuentes": [
+        {
+          "nombre": "19:30 - NCAA Soccer - #6 Oregon State vs. #1 SMU",
+          "id_xtream": "507187"
+        }
+      ],
+      "texto_original_crudo": "19:30 - NCAA Soccer - #6 Oregon State vs. #1 SMU ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "19:30 - NCAA Soccer - #6 Oregon State vs. #1 SMU ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": ""
+    },
+    {
       "id": "xtream_f0369e8a",
       "agenda_id": "",
       "titulo": "Prairie View vs San Diego",
@@ -3034,6 +3201,61 @@
       "texto_original_crudo": "20:30 - NCAA Basketball - Prairie View vs. San Diego ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "20:30 - NCAA Basketball - Prairie View vs. San Diego ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": ""
+    },
+    {
+      "id": "lineal_eurosport_2_7c892147",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Shoot Out de Snooker",
+      "torneo": "T2026 | Día 3 - 2ª Ronda",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "Shoot Out de Snooker - T2026 | Día 3 - 2ª Ronda (03:30 a 05:00 Eurosport) • T2026 | Día 3 - 2ª ronda",
+      "hora_utc": "2026-12-12T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_2"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 2 FHD (B)",
+          "id_xtream": "317035",
+          "canal_lineal": "EUROSPORT 2",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 2"
+      ],
+      "texto_original_crudo": "Shoot Out de snooker - T2026 | Día 3 - 2ª ronda (03:30 a 05:00 EUROSPORT 2)",
+      "titulo_original_crudo": "Shoot Out de snooker - T2026 | Día 3 - 2ª ronda (03:30 a 05:00 EUROSPORT 2)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 2",
+          "oponente_id": "lineal_eurosport_2_154a3a99",
+          "oponente_titulo": "El club de la UFC",
+          "oponente_hora": "18:00"
+        }
+      ],
+      "ronda": "T2026",
+      "curado_integro": true
     },
     {
       "id": "xtream_5756be31",
@@ -3437,17 +3659,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-11",
-    "total_agenda_maestra": 45,
-    "total_canales_xtream": 5478,
+    "total_agenda_maestra": 44,
+    "total_canales_xtream": 5484,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 759,
     "eventos_lineales_inyectados": 35,
-    "eventos_xtream_aprobados": 87,
+    "eventos_xtream_aprobados": 91,
     "eventos_contrastados_api": 36,
-    "eventos_sellados_boveda_inmutable": 51,
-    "eventos_descartados_stale": 60,
-    "total_eventos_publicados": 76,
-    "hora_actualizacion_utc": "2026-12-11T22:23:59Z"
+    "eventos_sellados_boveda_inmutable": 55,
+    "eventos_descartados_stale": 87,
+    "total_eventos_publicados": 80,
+    "hora_actualizacion_utc": "2026-12-12T03:24:20Z"
   }
 }
