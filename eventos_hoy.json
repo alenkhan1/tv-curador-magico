@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-14T22:19:10Z",
+  "generado_utc": "2026-12-15T03:19:00Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-14",
   "base_media": "http://miotv.cc:8080",
@@ -344,6 +344,59 @@
       "contrastado_api": true,
       "ronda": "",
       "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_3_ar_66e79ea5",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Ipswich Town vs Newcastle Utd.",
+      "torneo": "Ipswich Town vs. Newcastle Utd.",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Ipswich Town",
+      "equipo_visitante": "Newcastle Utd.",
+      "subtitulo": "Ipswich Town vs. Newcastle Utd.",
+      "referencia": "Ipswich Town vs. Newcastle Utd.",
+      "hora_utc": "2026-12-14T16:30:00Z",
+      "hora_local_producto": "11:30",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F20094.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F34.png&w=400&output=webp&trim=10",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Ipswich Town vs. Newcastle Utd.. Fecha 15, Portman Road Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "titulo_original_crudo": "Ipswich Town vs. Newcastle Utd.. Fecha 15, Portman Road Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_02f48966",
+          "oponente_titulo": "Málaga vs Barcelona",
+          "oponente_hora": "13:30"
+        }
+      ],
+      "ronda": "",
       "curado_integro": true
     },
     {
@@ -2272,6 +2325,53 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_eurosport_1_0eb8d08b",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 1"
+      ],
+      "agenda_id": "",
+      "titulo": "Abierto de Escocia de Snooker",
+      "torneo": "T2026 | Día 1 - 1ª Ronda",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "Abierto de Escocia de Snooker - T2026 | Día 1 - 1ª Ronda (03:00 a 05:00 Eurosport) • T2026 | Día 1 - 1ª ronda",
+      "hora_utc": "2026-12-15T02:00:00Z",
+      "hora_local_producto": "21:00",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "Abierto de Escocia de snooker - T2026 | Día 1 - 1ª ronda (03:00 a 05:00 EUROSPORT 1)",
+      "titulo_original_crudo": "Abierto de Escocia de snooker - T2026 | Día 1 - 1ª ronda (03:00 a 05:00 EUROSPORT 1)",
+      "ronda": "T2026",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_6c9bd261",
       "agenda_id": "",
       "titulo": "Los Angeles Lakers vs New Orleans Pelicans",
@@ -2395,16 +2495,16 @@
   "metricas": {
     "fecha_local_producto": "2026-12-14",
     "total_agenda_maestra": 29,
-    "total_canales_xtream": 5472,
+    "total_canales_xtream": 5460,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 279,
-    "eventos_lineales_inyectados": 14,
-    "eventos_xtream_aprobados": 63,
+    "eventos_lineales_inyectados": 15,
+    "eventos_xtream_aprobados": 59,
     "eventos_contrastados_api": 33,
-    "eventos_sellados_boveda_inmutable": 44,
-    "eventos_descartados_stale": 30,
-    "total_eventos_publicados": 49,
-    "hora_actualizacion_utc": "2026-12-14T22:19:10Z"
+    "eventos_sellados_boveda_inmutable": 46,
+    "eventos_descartados_stale": 37,
+    "total_eventos_publicados": 51,
+    "hora_actualizacion_utc": "2026-12-15T03:19:00Z"
   }
 }
