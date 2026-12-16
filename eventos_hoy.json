@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-15T22:19:57Z",
+  "generado_utc": "2026-12-16T03:20:09Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-15",
   "base_media": "http://miotv.cc:8080",
@@ -130,10 +130,73 @@
         {
           "nombre": "01:00 | NBA | Trail Blazers vs Nuggets | OP2",
           "id_xtream": "512613"
+        },
+        {
+          "nombre": "ARG | TNT SPORTS  FHD",
+          "id_xtream": "272070",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "466748",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469071",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
         }
       ],
       "texto_original_crudo": "01:00 | NBA | Trail Blazers vs Nuggets | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
       "titulo_original_crudo": "01:00 | NBA | Trail Blazers vs Nuggets | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_win_sports_a9ce4374",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "América de Cali vs Once Caldas",
+      "torneo": "América de Cali vs. Once Caldas",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "América de Cali",
+      "equipo_visitante": "Once Caldas",
+      "subtitulo": "América de Cali vs. Once Caldas",
+      "referencia": "América de Cali vs. Once Caldas",
+      "hora_utc": "2026-12-15T06:00:00Z",
+      "hora_local_producto": "01:00",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1138.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1136.png&w=400&output=webp&trim=10",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_win_sports"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "Win Sports (1080p)",
+          "id_xtream": "429171",
+          "canal_lineal": "WIN SPORTS",
+          "pais": "CO"
+        }
+      ],
+      "canales_candidatos": [
+        "WIN SPORTS"
+      ],
+      "texto_original_crudo": "América de Cali vs. Once Caldas. Final ida. Vive las emociones de la Copa BetPlay Dimayor",
+      "titulo_original_crudo": "América de Cali vs. Once Caldas. Final ida. Vive las emociones de la Copa BetPlay Dimayor",
       "ronda": "",
       "curado_integro": true
     },
@@ -1285,22 +1348,16 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_dsports_ar_392990f6",
-      "canales_mencionados_fuente": [
-        "DGO",
-        "Amazon Prime Video (Ver en vivo)",
-        "Paramount+",
-        "DSports (610/1610)"
-      ],
+      "id": "xtream_54b2e7cb",
       "agenda_id": "",
       "titulo": "Bologna vs Palermo",
-      "torneo": "Bologna vs Palermo SSD",
+      "torneo": "Otros Deportes",
       "categoria": "Polo",
       "tipo_evento": "duelo",
       "equipo_local": "Bologna",
       "equipo_visitante": "Palermo",
-      "subtitulo": "Bologna vs Palermo SSD",
-      "referencia": "Coppa Italia",
+      "subtitulo": "Otros Deportes",
+      "referencia": "Copa Italia",
       "hora_utc": "2026-12-15T20:00:00Z",
       "hora_local_producto": "15:00",
       "duracion_min": 130,
@@ -1309,52 +1366,22 @@
       "logo_visitante": "",
       "banner": "",
       "tier": 2,
-      "origen": "inyector_lineal",
+      "origen": "xtream_evento",
       "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
+        "xtream_evento"
       ],
       "estado": "confirmado",
       "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
       "fuentes": [
         {
           "nombre": "14:00 - Copa Italia - Bologna vs. Palermo",
           "id_xtream": "512631"
-        },
-        {
-          "nombre": "17:00 | Coppa Italia | Bologna vs Palermo | OP1",
-          "id_xtream": "512586"
-        },
-        {
-          "nombre": "17:00 | Coppa Italia | Bologna vs Palermo | OP2",
-          "id_xtream": "512587"
-        },
-        {
-          "nombre": "DSPORTS",
-          "id_xtream": "187374",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
-        },
-        {
-          "nombre": "DSPORTS FIGHT",
-          "id_xtream": "187381",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
-        },
-        {
-          "nombre": "DirecTV Sports (1080p)",
-          "id_xtream": "429016",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
         }
       ],
-      "canales_candidatos": [
-        "DSPORTS AR"
-      ],
-      "texto_original_crudo": "17:00 1/8 de final Bologna Palermo SSD DGO Amazon Prime Video (Ver en vivo) Paramount+ DSports (610/1610)",
-      "titulo_original_crudo": "17:00 1/8 de final Bologna Palermo SSD DGO Amazon Prime Video (Ver en vivo) Paramount+ DSports (610/1610)",
+      "texto_original_crudo": "14:00 - Copa Italia - Bologna vs. Palermo ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "14:00 - Copa Italia - Bologna vs. Palermo ▶️ EVENTOS DEL DIA  ▶️",
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": ""
@@ -2597,6 +2624,55 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_espn_2_ar_d1d7ef93",
+      "canales_mencionados_fuente": [
+        "NBA League Pass",
+        "Disney+ Premium",
+        "ESPN 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Boston Celtics vs Washington Wizards",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Boston Celtics",
+      "equipo_visitante": "Washington Wizards",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-16T00:00:00Z",
+      "hora_local_producto": "19:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F133.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F161.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "21:00 NBA Liga Regular Boston Celtics Washington Wizards NBA League Pass Disney+ Premium ESPN 2",
+      "titulo_original_crudo": "21:00 NBA Liga Regular Boston Celtics Washington Wizards NBA League Pass Disney+ Premium ESPN 2",
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "lineal_tyc_sports_701347cd",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -3251,6 +3327,53 @@
       "ronda": ""
     },
     {
+      "id": "lineal_eurosport_1_8d6dde1a",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 1"
+      ],
+      "agenda_id": "",
+      "titulo": "Abierto de Escocia de Snooker",
+      "torneo": "T2026 | Día 2 - 1ª Ronda",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "Abierto de Escocia de Snooker - T2026 | Día 2 - 1ª Ronda (03:00 a 05:00 Eurosport) • T2026 | Día 2 - 1ª ronda",
+      "hora_utc": "2026-12-16T02:00:00Z",
+      "hora_local_producto": "21:00",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "Abierto de Escocia de snooker - T2026 | Día 2 - 1ª ronda (03:00 a 05:00 EUROSPORT 1)",
+      "titulo_original_crudo": "Abierto de Escocia de snooker - T2026 | Día 2 - 1ª ronda (03:00 a 05:00 EUROSPORT 1)",
+      "ronda": "T2026",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_97b6ee38",
       "agenda_id": "",
       "titulo": "Tomateros vs Aguilas de Mexicali",
@@ -3430,6 +3553,55 @@
       "titulo_original_crudo": "23:30 | NHL | Stars vs Capitals | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
       "fecha_confirmada": true,
       "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_2_ar_cc788aae",
+      "canales_mencionados_fuente": [
+        "Disney+ Premium",
+        "NBA League Pass",
+        "ESPN 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Minnesota Timberwolves vs los Angeles Lakers",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Minnesota Timberwolves",
+      "equipo_visitante": "Los Angeles Lakers",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-16T02:30:00Z",
+      "hora_local_producto": "21:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F149.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F145.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "23:30 NBA Liga Regular Minnesota Timberwolves Los Angeles Lakers Disney+ Premium NBA League Pass ESPN 2",
+      "titulo_original_crudo": "23:30 NBA Liga Regular Minnesota Timberwolves Los Angeles Lakers Disney+ Premium NBA League Pass ESPN 2",
       "ronda": "",
       "curado_integro": true
     },
@@ -3662,17 +3834,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-15",
-    "total_agenda_maestra": 24,
-    "total_canales_xtream": 5501,
+    "total_agenda_maestra": 25,
+    "total_canales_xtream": 5491,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 475,
-    "eventos_lineales_inyectados": 15,
-    "eventos_xtream_aprobados": 85,
+    "eventos_lineales_inyectados": 17,
+    "eventos_xtream_aprobados": 80,
     "eventos_contrastados_api": 41,
-    "eventos_sellados_boveda_inmutable": 62,
-    "eventos_descartados_stale": 20,
-    "total_eventos_publicados": 81,
-    "hora_actualizacion_utc": "2026-12-15T22:19:57Z"
+    "eventos_sellados_boveda_inmutable": 66,
+    "eventos_descartados_stale": 26,
+    "total_eventos_publicados": 85,
+    "hora_actualizacion_utc": "2026-12-16T03:20:09Z"
   }
 }
