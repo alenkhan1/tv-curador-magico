@@ -1,10 +1,53 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-19T15:14:34Z",
+  "generado_utc": "2026-12-19T22:26:43Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-19",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
+    {
+      "id": "xtream_34eed11e",
+      "agenda_id": "",
+      "titulo": "Vancouver Canucks vs. San Jose Sharks",
+      "torneo": "NHL",
+      "categoria": "Hockey",
+      "tipo_evento": "duelo",
+      "equipo_local": "Vancouver Canucks",
+      "equipo_visitante": "San Jose Sharks",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T05:00:00Z",
+      "hora_local_producto": "00:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fxqxxpw1421875519.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fyui7871546193006.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "00:00 | NHL | Canucks vs Sharks | OP1",
+          "id_xtream": "518336"
+        },
+        {
+          "nombre": "00:00 | NHL | Canucks vs Sharks | OP2",
+          "id_xtream": "518337"
+        }
+      ],
+      "texto_original_crudo": "00:00 | NHL | Canucks vs Sharks | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
+      "titulo_original_crudo": "00:00 | NHL | Canucks vs Sharks | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
     {
       "id": "lineal_win_sports_def9211c",
       "canales_mencionados_fuente": [],
@@ -80,6 +123,10 @@
       "confianza": "alta",
       "puntuacion_confianza": 0.95,
       "fuentes": [
+        {
+          "nombre": "11:00 - Serie A - Milan vs. Como",
+          "id_xtream": "518388"
+        },
         {
           "nombre": "ESPN",
           "id_xtream": "273604",
@@ -242,13 +289,13 @@
       "id": "lineal_teledeporte_483183e8",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
-      "titulo": "Natación Copa de España de Clubes División de Honor Sesión Matinal",
-      "torneo": "Natación Copa de España de Clubes División de Honor Sesión Matinal",
+      "titulo": "Copa de España de Clubes División de Honor",
+      "torneo": "Copa de España de Clubes División de Honor",
       "categoria": "Natación",
       "tipo_evento": "circuito",
       "equipo_local": "",
       "equipo_visitante": "",
-      "subtitulo": "",
+      "subtitulo": "Sesión Matinal",
       "referencia": "Natación Copa De España De Clubes División De Honor Sesión Matinal",
       "hora_utc": "2026-12-19T09:00:00Z",
       "hora_local_producto": "04:00",
@@ -294,7 +341,9 @@
           "oponente_hora": "05:55"
         }
       ],
-      "ronda": ""
+      "ronda": "Sesión Matinal",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "lineal_win_sports_8dbc160b",
@@ -454,6 +503,45 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_9f8c3f64",
+      "agenda_id": "",
+      "titulo": "Naiza FC",
+      "torneo": "Naiza FC",
+      "categoria": "Combate",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Velada MMA",
+      "referencia": "Velada MMA • Naiza FC vs.",
+      "hora_utc": "2026-12-19T11:00:00Z",
+      "hora_local_producto": "06:00",
+      "duracion_min": 360,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "06:00 - Naiza FC - MMA",
+          "id_xtream": "518348"
+        }
+      ],
+      "texto_original_crudo": "06:00 - Naiza FC - MMA ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "06:00 - Naiza FC - MMA ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Velada MMA",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "xtream_d9fae5b9",
       "agenda_id": "",
       "titulo": "Alemannia vs MSV Duisburg",
@@ -563,50 +651,6 @@
       "contrastado_api": true,
       "ronda": "",
       "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_3_ar_fc60f7e8",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Polo LA Natividad-La Dolfina vs LA Hache",
-      "torneo": "Polo LA Natividad-La Dolfina vs. LA Hache",
-      "categoria": "Polo",
-      "tipo_evento": "duelo",
-      "equipo_local": "Polo LA Natividad-La Dolfina",
-      "equipo_visitante": "LA Hache",
-      "subtitulo": "Polo LA Natividad-La Dolfina vs. LA Hache",
-      "referencia": "Polo La Natividad-La Dolfina vs. La Hache Final",
-      "hora_utc": "2026-12-19T12:30:00Z",
-      "hora_local_producto": "07:30",
-      "duracion_min": 150,
-      "logo_torneo": "",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd3%2FPolo_pictogram.svg%2F512px-Polo_pictogram.svg.png&w=400&output=webp",
-      "banner": "",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_3_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 3",
-          "id_xtream": "273609",
-          "canal_lineal": "ESPN 3 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 3 AR"
-      ],
-      "texto_original_crudo": "Polo La Natividad-La Dolfina vs. La Hache Final. Abierto de Hurlingham. Sigue el Abierto de Hurlingham, el torneo de polo abierto más antiguo del mundo y uno de los certámenes más importantes del circuito internacional",
-      "titulo_original_crudo": "Polo La Natividad-La Dolfina vs. La Hache Final. Abierto de Hurlingham. Sigue el Abierto de Hurlingham, el torneo de polo abierto más antiguo del mundo y uno de los certámenes más importantes del circuito internacional",
-      "ronda": ""
     },
     {
       "id": "xtream_99dcfb82",
@@ -839,19 +883,19 @@
     {
       "id": "xtream_66820a9f",
       "agenda_id": "",
-      "titulo": "Genclerbirli vs Çorum FK",
-      "torneo": "Liga Turquia",
+      "titulo": "Gençlerbirliği vs. Çorum FK",
+      "torneo": "Liga de Turquía",
       "categoria": "Fútbol",
       "tipo_evento": "duelo",
-      "equipo_local": "Genclerbirli",
+      "equipo_local": "Gençlerbirliği",
       "equipo_visitante": "Çorum FK",
-      "subtitulo": "Liga Turquia",
-      "referencia": "Liga Turquia",
+      "subtitulo": "Liga de Turquía",
+      "referencia": "En Directo",
       "hora_utc": "2026-12-19T12:30:00Z",
       "hora_local_producto": "07:30",
       "duracion_min": 130,
       "logo_torneo": "",
-      "logo_local": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F28247.png&w=400&output=webp&trim=10",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F6343.png&w=400&output=webp&trim=10",
       "banner": "",
       "tier": 2,
@@ -875,7 +919,9 @@
       ],
       "texto_original_crudo": "07:30 | Liga Turquia | Genclerbirli vs Çorum FK | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
       "titulo_original_crudo": "07:30 | Liga Turquia | Genclerbirli vs Çorum FK | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "xtream_1c8d9ea0",
@@ -1270,12 +1316,6 @@
         {
           "nombre": "11:00 | Serie A | Sassuolo vs Parma | OP2",
           "id_xtream": "518231"
-        },
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
         }
       ],
       "canales_candidatos": [
@@ -1286,71 +1326,6 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_teledeporte_0a47897e",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Ciclo Cross Copa del Mundo Prueba Elite Masculina",
-      "torneo": "Ciclo Cross Copa del Mundo Prueba Elite Masculina",
-      "categoria": "Ciclismo",
-      "tipo_evento": "circuito",
-      "equipo_local": "",
-      "equipo_visitante": "",
-      "subtitulo": "Masculina",
-      "referencia": "Ciclismo Ciclo Cross Copa Del Mundo Prueba Elite Masculina",
-      "hora_utc": "2026-12-19T14:00:00Z",
-      "hora_local_producto": "09:00",
-      "duracion_min": 300,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "rtve_teledeporte_oficial"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "TELEDEPORTE FHD",
-          "id_xtream": "317023",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        },
-        {
-          "nombre": "TELEDEPORTE FHD (B)",
-          "id_xtream": "317022",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        }
-      ],
-      "canales_candidatos": [
-        "TELEDEPORTE"
-      ],
-      "texto_original_crudo": "CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE AMBERES (BÉLGICA)",
-      "titulo_original_crudo": "CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE AMBERES (BÉLGICA)",
-      "conflictos_lineales": [
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_4d9d42b3",
-          "oponente_titulo": "Ciclismo Ciclo Cross Copa Del Mundo Prueba Elite Femenina",
-          "oponente_hora": "07:55"
-        },
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_0ccdfe12",
-          "oponente_titulo": "Cajasol Ángel Ximénez P.Genil vs. Bm Caserío Ciudad Real",
-          "oponente_hora": "10:40"
-        }
-      ],
-      "ronda": "Masculina",
       "curado_integro": true
     },
     {
@@ -1392,24 +1367,67 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_b531f0cc",
+      "agenda_id": "",
+      "titulo": "Grand Slam of Curling",
+      "torneo": "Grand Slam of Curling",
+      "categoria": "Curling",
+      "tipo_evento": "circuito",
+      "equipo_local": "Grand Slam of Curling Player´s Cup",
+      "equipo_visitante": "Curling",
+      "subtitulo": "Torneo",
+      "referencia": "Torneo • Otros Deportes",
+      "hora_utc": "2026-12-19T14:00:00Z",
+      "hora_local_producto": "09:00",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "09:00 - Grand Slam of Curling Player´s Cup - Curling",
+          "id_xtream": "518369"
+        },
+        {
+          "nombre": "14:00 - Grand Slam of Curling Player´s Cup - Curling",
+          "id_xtream": "518415"
+        }
+      ],
+      "texto_original_crudo": "09:00 - Grand Slam of Curling Player´s Cup - Curling ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "09:00 - Grand Slam of Curling Player´s Cup - Curling ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Torneo",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_tyc_sports_3500e95d",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
-      "titulo": "Olímpico vs Gimnasia Temporada Regular,",
-      "torneo": "Olímpico vs. Gimnasia",
-      "categoria": "Fútbol",
+      "titulo": "Ciclista Olímpico vs. Gimnasia y Esgrima",
+      "torneo": "Liga Nacional de Básquet",
+      "categoria": "Baloncesto",
       "tipo_evento": "duelo",
-      "equipo_local": "Olímpico",
-      "equipo_visitante": "Gimnasia Temporada Regular,",
-      "subtitulo": "Olímpico vs. Gimnasia",
-      "referencia": "Olímpico vs. Gimnasia",
+      "equipo_local": "Ciclista Olímpico",
+      "equipo_visitante": "Gimnasia y Esgrima",
+      "subtitulo": "Liga Nacional de Básquet",
+      "referencia": "Temporada Regular",
       "hora_utc": "2026-12-19T14:25:00Z",
       "hora_local_producto": "09:25",
       "duracion_min": 155,
-      "logo_torneo": "",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F9818.png&w=400&output=webp&trim=10",
-      "logo_visitante": "",
-      "banner": "",
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F292.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F286.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
       "tier": 2,
       "origen": "inyector_lineal",
       "origenes": [
@@ -1445,7 +1463,9 @@
       ],
       "texto_original_crudo": "Olímpico vs. Gimnasia. Temporada regular, Estadio Vicente Rosales. Vive los partidos de la 43º edición de la Liga Nacional de Básquet, la máxima división nacional de básquet por clubes de Argentina. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos presentes",
       "titulo_original_crudo": "Olímpico vs. Gimnasia. Temporada regular, Estadio Vicente Rosales. Vive los partidos de la 43º edición de la Liga Nacional de Básquet, la máxima división nacional de básquet por clubes de Argentina. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos presentes",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "xtream_39c41e13",
@@ -1667,6 +1687,45 @@
       "texto_original_crudo": "09:30 - Bundesliga 3 - Ingolstadt vs. SV Meppen ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "09:30 - Bundesliga 3 - Ingolstadt vs. SV Meppen ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_62447096",
+      "agenda_id": "",
+      "titulo": "Excelsior vs. AZ Alkmaar",
+      "torneo": "Eredivisie",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Excelsior",
+      "equipo_visitante": "AZ Alkmaar",
+      "subtitulo": "Eredivisie",
+      "referencia": "Excelsior vs AZ",
+      "hora_utc": "2026-12-19T14:30:00Z",
+      "hora_local_producto": "09:30",
+      "duracion_min": 125,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F88.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F196.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Flzqhed1673938793.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F88.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "09:30 - Eredivisie - Excelsior vs. AZ",
+          "id_xtream": "518374"
+        }
+      ],
+      "texto_original_crudo": "09:30 - Eredivisie - Excelsior vs. AZ ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "09:30 - Eredivisie - Excelsior vs. AZ ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -2443,6 +2502,45 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_6fdc0f89",
+      "agenda_id": "",
+      "titulo": "Professional Fighters League (PFL)",
+      "torneo": "Professional Fighters League (PFL)",
+      "categoria": "Combate",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "MMA",
+      "referencia": "MMA • PFL Lyon vs.",
+      "hora_utc": "2026-12-19T15:00:00Z",
+      "hora_local_producto": "10:00",
+      "duracion_min": 360,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "10:00 - PFL Lyon - MMA",
+          "id_xtream": "518379"
+        }
+      ],
+      "texto_original_crudo": "10:00 - PFL Lyon - MMA ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "10:00 - PFL Lyon - MMA ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "MMA",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_espn_3_ar_395ed0bc",
       "canales_mencionados_fuente": [
         "ESPN 3",
@@ -2563,23 +2661,23 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_62447096",
+      "id": "xtream_75277651",
       "agenda_id": "",
-      "titulo": "Excelsior vs AZ",
-      "torneo": "Fútbol",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Excelsior",
-      "equipo_visitante": "AZ",
-      "subtitulo": "Excelsior vs AZ",
-      "referencia": "Eredivisie",
+      "titulo": "America's Day at The Races",
+      "torneo": "America's Day at The Races",
+      "categoria": "Ecuestre",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Carreras en Vivo",
+      "referencia": "Carreras en Vivo • America's Day at The Races",
       "hora_utc": "2026-12-19T15:30:00Z",
       "hora_local_producto": "10:30",
-      "duracion_min": 125,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F88.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F196.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Flzqhed1673938793.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F88.png&w=400&output=webp&trim=10",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "",
       "tier": 2,
       "origen": "xtream_evento",
       "origenes": [
@@ -2591,22 +2689,87 @@
       "puntuacion_confianza": 0.75,
       "fuentes": [
         {
-          "nombre": "09:30 - Eredivisie - Excelsior vs. AZ",
-          "id_xtream": "518374"
-        },
-        {
-          "nombre": "12:30 | Eredivisie | Excelsior vs AZ Alkmaar | OP1",
-          "id_xtream": "518272"
-        },
-        {
-          "nombre": "12:30 | Eredivisie | Excelsior vs AZ Alkmaar | OP2",
-          "id_xtream": "518273"
+          "nombre": "10:30 - Ecuestre - America's Day at the Races",
+          "id_xtream": "518381"
         }
       ],
-      "texto_original_crudo": "09:30 - Eredivisie - Excelsior vs. AZ ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "09:30 - Eredivisie - Excelsior vs. AZ ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "",
-      "contrastado_api": true
+      "texto_original_crudo": "10:30 - Ecuestre - America's Day at the Races ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "10:30 - Ecuestre - America's Day at the Races ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Carreras en Vivo",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_0ccdfe12",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Ángel Ximénez Puente Genil vs. BM Caserío Ciudad Real",
+      "torneo": "Liga ASOBAL",
+      "categoria": "Balonmano",
+      "tipo_evento": "duelo",
+      "equipo_local": "Ángel Ximénez Puente Genil",
+      "equipo_visitante": "BM Caserío Ciudad Real",
+      "subtitulo": "Liga ASOBAL • 14ª Jornada",
+      "referencia": "Jornada",
+      "hora_utc": "2026-12-19T15:40:00Z",
+      "hora_local_producto": "10:40",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/liga_asobal.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhandball%2Fteams%2F971.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F5b916o1690057010.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/liga_asobal.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE"
+      ],
+      "texto_original_crudo": "BALONMANO LIGA ASOBAL 14ª JORNADA CAJASOL ÁNGEL XIMÉNEZ P.GENIL – BM CASERÍO CIUDAD REAL DESDE PUENTE GENIL (CÓRDOBA)",
+      "titulo_original_crudo": "BALONMANO LIGA ASOBAL 14ª JORNADA CAJASOL ÁNGEL XIMÉNEZ P.GENIL – BM CASERÍO CIUDAD REAL DESDE PUENTE GENIL (CÓRDOBA)",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_0a47897e",
+          "oponente_titulo": "Ciclismo Ciclo Cross Copa Del Mundo Prueba Elite Masculina",
+          "oponente_hora": "09:00"
+        },
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_d3fe50d3",
+          "oponente_titulo": "Hockey Hierba Pro League Femenina España vs. Alemania",
+          "oponente_hora": "12:20"
+        },
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_bc8139cb",
+          "oponente_titulo": "De Final Cd Argual vs. Real Madrid",
+          "oponente_hora": "12:55"
+        }
+      ],
+      "ronda": "14ª Jornada",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "xtream_fa5a9234",
@@ -2777,80 +2940,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_93a626e7",
-      "agenda_id": "",
-      "titulo": "Mercyhurst vs St Bonaventure",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Mercyhurst",
-      "equipo_visitante": "St Bonaventure",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T16:00:00Z",
-      "hora_local_producto": "11:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F381.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2125.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "11:00 - NCAA Basketball - Mercyhurst vs. St Bonaventure",
-          "id_xtream": "518382"
-        }
-      ],
-      "texto_original_crudo": "11:00 - NCAA Basketball - Mercyhurst vs. St Bonaventure ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "11:00 - NCAA Basketball - Mercyhurst vs. St Bonaventure ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_89ff92dc",
-      "agenda_id": "",
-      "titulo": "NCAA Basketball vs Seton Hall at Georgetown",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "NCAA Basketball",
-      "equipo_visitante": "Seton Hall at Georgetown",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Baloncesto",
-      "hora_utc": "2026-12-19T16:00:00Z",
-      "hora_local_producto": "11:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F369o1m1585411028.png&w=400&output=webp",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "11:00 - NCAA Basketball - Seton Hall at Georgetown",
-          "id_xtream": "518384"
-        }
-      ],
-      "texto_original_crudo": "11:00 - NCAA Basketball - Seton Hall at Georgetown ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "11:00 - NCAA Basketball - Seton Hall at Georgetown ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
       "id": "xtream_4ed0647f",
       "agenda_id": "",
       "titulo": "11 Iowa vs 6 Tennessee",
@@ -2889,16 +2978,93 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_93a626e7",
+      "agenda_id": "",
+      "titulo": "Mercyhurst vs. St. Bonaventure",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Mercyhurst",
+      "equipo_visitante": "St. Bonaventure",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T16:00:00Z",
+      "hora_local_producto": "11:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F381.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2125.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "11:00 - NCAA Basketball - Mercyhurst vs. St Bonaventure",
+          "id_xtream": "518382"
+        }
+      ],
+      "texto_original_crudo": "11:00 - NCAA Basketball - Mercyhurst vs. St Bonaventure ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "11:00 - NCAA Basketball - Mercyhurst vs. St Bonaventure ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_89ff92dc",
+      "agenda_id": "",
+      "titulo": "Georgetown vs. Seton Hall",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Georgetown",
+      "equipo_visitante": "Seton Hall",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T16:00:00Z",
+      "hora_local_producto": "11:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F186.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F369o1m1585411028.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "11:00 - NCAA Basketball - Seton Hall at Georgetown",
+          "id_xtream": "518384"
+        }
+      ],
+      "texto_original_crudo": "11:00 - NCAA Basketball - Seton Hall at Georgetown ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "11:00 - NCAA Basketball - Seton Hall at Georgetown ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "xtream_99b22bbd",
       "agenda_id": "",
-      "titulo": "Baldwin Wallace vs Cortland",
-      "torneo": "NCAA Fútbol Americano",
+      "titulo": "Baldwin Wallace vs. Cortland",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
       "equipo_local": "Baldwin Wallace",
       "equipo_visitante": "Cortland",
-      "subtitulo": "NCAA Fútbol Americano",
-      "referencia": "NCAA Football",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "Fútbol Americano Universitario",
       "hora_utc": "2026-12-19T16:00:00Z",
       "hora_local_producto": "11:00",
       "duracion_min": 240,
@@ -2923,7 +3089,47 @@
       ],
       "texto_original_crudo": "11:00 - NCAA Football - Baldwin Wallace vs. Cortland ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "11:00 - NCAA Football - Baldwin Wallace vs. Cortland ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_86b44e38",
+      "agenda_id": "",
+      "titulo": "Boston Bruins vs. New Jersey Devils",
+      "torneo": "NHL",
+      "categoria": "Hockey Sobre Hielo",
+      "tipo_evento": "duelo",
+      "equipo_local": "Boston Bruins",
+      "equipo_visitante": "New Jersey Devils",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T16:00:00Z",
+      "hora_local_producto": "11:00",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fb1r86e1720023232.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fz4rsvp1619536740.png&w=400&output=webp",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "11:00 - NHL 01 - Bruins vs. Devils",
+          "id_xtream": "518387"
+        }
+      ],
+      "texto_original_crudo": "11:00 - NHL 01 - Bruins vs. Devils ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "11:00 - NHL 01 - Bruins vs. Devils ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "xtream_fc5f3482",
@@ -2970,47 +3176,6 @@
       "titulo_original_crudo": "11:30 - EPL - Liverpool vs. Spurs ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": "",
       "curado_integro": true
-    },
-    {
-      "id": "xtream_2ea98ba1",
-      "agenda_id": "",
-      "titulo": "Mainz vs Cologne",
-      "torneo": "Bundesliga",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Mainz",
-      "equipo_visitante": "Cologne",
-      "subtitulo": "Bundesliga",
-      "referencia": "Bundesliga",
-      "hora_utc": "2026-12-19T16:30:00Z",
-      "hora_local_producto": "11:30",
-      "duracion_min": 130,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/bundesliga.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1331.png&w=400&output=webp&trim=10",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/bundesliga.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "11:30 | Bundesliga | Mainz vs Cologne | OP1",
-          "id_xtream": "518236"
-        },
-        {
-          "nombre": "11:30 | Bundesliga | Mainz vs Cologne | OP2",
-          "id_xtream": "518237"
-        }
-      ],
-      "texto_original_crudo": "11:30 | Bundesliga | Mainz vs Cologne | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
-      "titulo_original_crudo": "11:30 | Bundesliga | Mainz vs Cologne | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
-      "ronda": ""
     },
     {
       "id": "lineal_espn_2_ar_b6b25433",
@@ -3115,117 +3280,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_f4e0ea48",
-      "agenda_id": "",
-      "titulo": "Ball State vs Miami OH",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Ball State",
-      "equipo_visitante": "Miami OH",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T17:00:00Z",
-      "hora_local_producto": "12:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F6757.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F130.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "12:00 - NCAA Basketball - Ball State vs. Miami OH",
-          "id_xtream": "518395"
-        }
-      ],
-      "texto_original_crudo": "12:00 - NCAA Basketball - Ball State vs. Miami OH ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "12:00 - NCAA Basketball - Ball State vs. Miami OH ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_b5a794c5",
-      "agenda_id": "",
-      "titulo": "Murray St vs Indiana St",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Murray St",
-      "equipo_visitante": "Indiana St",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T17:00:00Z",
-      "hora_local_producto": "12:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F103.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "12:00 - NCAA Basketball - Murray St vs. Indiana St",
-          "id_xtream": "518397"
-        }
-      ],
-      "texto_original_crudo": "12:00 - NCAA Basketball - Murray St vs. Indiana St ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "12:00 - NCAA Basketball - Murray St vs. Indiana St ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_c591d082",
-      "agenda_id": "",
-      "titulo": "Tenn Tech vs The Citadel",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Tenn Tech",
-      "equipo_visitante": "The Citadel",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T17:00:00Z",
-      "hora_local_producto": "12:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F260.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "12:00 - NCAA Basketball - Tenn Tech vs. The Citadel",
-          "id_xtream": "518400"
-        }
-      ],
-      "texto_original_crudo": "12:00 - NCAA Basketball - Tenn Tech vs. The Citadel ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "12:00 - NCAA Basketball - Tenn Tech vs. The Citadel ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
       "id": "xtream_93b06bcf",
       "agenda_id": "",
       "titulo": "Man City vs Hull",
@@ -3268,24 +3322,24 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_d83549d4",
+      "id": "xtream_0fc902b1",
       "agenda_id": "",
-      "titulo": "Boro vs Portsmouth",
-      "torneo": "Championship",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Boro",
-      "equipo_visitante": "Portsmouth",
-      "subtitulo": "Championship",
-      "referencia": "Championship",
+      "titulo": "America's Day at The Races",
+      "torneo": "America's Day at The Races",
+      "categoria": "Hípica",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Jornada en Vivo",
+      "referencia": "Jornada en Vivo • America's Day at The Races",
       "hora_utc": "2026-12-19T17:00:00Z",
       "hora_local_producto": "12:00",
       "duracion_min": 130,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/efl_championship.png",
+      "logo_torneo": "",
       "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1355.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/efl_championship.png",
-      "tier": 1,
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
       "origen": "xtream_evento",
       "origenes": [
         "xtream_evento"
@@ -3296,17 +3350,169 @@
       "puntuacion_confianza": 0.75,
       "fuentes": [
         {
-          "nombre": "12:00 | Championship | Boro vs Portsmouth | OP1",
-          "id_xtream": "518250"
-        },
-        {
-          "nombre": "12:00 | Championship | Boro vs Portsmouth | OP2",
-          "id_xtream": "518251"
+          "nombre": "12:00 - Ecuestre - America's Day at the Races",
+          "id_xtream": "518394"
         }
       ],
-      "texto_original_crudo": "12:00 | Championship | Boro vs Portsmouth | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
-      "titulo_original_crudo": "12:00 | Championship | Boro vs Portsmouth | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
-      "ronda": ""
+      "texto_original_crudo": "12:00 - Ecuestre - America's Day at the Races ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "12:00 - Ecuestre - America's Day at the Races ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Jornada en Vivo",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_f4e0ea48",
+      "agenda_id": "",
+      "titulo": "Ball State vs. Miami OH",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Ball State",
+      "equipo_visitante": "Miami OH",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Baloncesto Universitario",
+      "hora_utc": "2026-12-19T17:00:00Z",
+      "hora_local_producto": "12:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F6757.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F130.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12:00 - NCAA Basketball - Ball State vs. Miami OH",
+          "id_xtream": "518395"
+        }
+      ],
+      "texto_original_crudo": "12:00 - NCAA Basketball - Ball State vs. Miami OH ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "12:00 - NCAA Basketball - Ball State vs. Miami OH ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_b5a794c5",
+      "agenda_id": "",
+      "titulo": "Murray State vs. Indiana State",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Murray State",
+      "equipo_visitante": "Indiana State",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Baloncesto Universitario",
+      "hora_utc": "2026-12-19T17:00:00Z",
+      "hora_local_producto": "12:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2024.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F1948.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12:00 - NCAA Basketball - Murray St vs. Indiana St",
+          "id_xtream": "518397"
+        }
+      ],
+      "texto_original_crudo": "12:00 - NCAA Basketball - Murray St vs. Indiana St ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "12:00 - NCAA Basketball - Murray St vs. Indiana St ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_c591d082",
+      "agenda_id": "",
+      "titulo": "Tennessee Tech vs. The Citadel",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Tennessee Tech",
+      "equipo_visitante": "The Citadel",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T17:00:00Z",
+      "hora_local_producto": "12:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F7187.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F260.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12:00 - NCAA Basketball - Tenn Tech vs. The Citadel",
+          "id_xtream": "518400"
+        }
+      ],
+      "texto_original_crudo": "12:00 - NCAA Basketball - Tenn Tech vs. The Citadel ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "12:00 - NCAA Basketball - Tenn Tech vs. The Citadel ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_1649d3e8",
+      "agenda_id": "",
+      "titulo": "PGA Tour Champions",
+      "torneo": "PGA Tour Champions",
+      "categoria": "Golf",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Día 1",
+      "referencia": "Día 1 • Day vs. PGA Tour",
+      "hora_utc": "2026-12-19T17:00:00Z",
+      "hora_local_producto": "12:00",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/pga_tour.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/pga_tour.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12:00 - PNC Championship: Day 1 - PGA Tour",
+          "id_xtream": "518402"
+        }
+      ],
+      "texto_original_crudo": "12:00 - PNC Championship: Day 1 - PGA Tour ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "12:00 - PNC Championship: Day 1 - PGA Tour ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Día 1",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "xtream_00b94365",
@@ -3353,29 +3559,29 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_teledeporte_d3fe50d3",
+      "id": "lineal_espn_3_ar_d7fc307b",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
-      "titulo": "Hockey Hierba Pro League Femenina España vs Alemania",
-      "torneo": "Hierba Pro League Femenina España",
-      "categoria": "Hockey",
+      "titulo": "Brentford vs. Newcastle United",
+      "torneo": "Premier League",
+      "categoria": "Fútbol",
       "tipo_evento": "duelo",
-      "equipo_local": "Hockey Hierba Pro League Femenina España",
-      "equipo_visitante": "Alemania",
-      "subtitulo": "Hierba Pro League Femenina España",
-      "referencia": "Hierba Pro League Femenina España",
-      "hora_utc": "2026-12-19T17:20:00Z",
-      "hora_local_producto": "12:20",
-      "duracion_min": 130,
-      "logo_torneo": "",
-      "logo_local": "",
-      "logo_visitante": "https://flagcdn.com/256x192/de.png",
-      "banner": "",
+      "equipo_local": "Brentford",
+      "equipo_visitante": "Newcastle United",
+      "subtitulo": "Premier League",
+      "referencia": "Fecha",
+      "hora_utc": "2026-12-19T17:15:00Z",
+      "hora_local_producto": "12:15",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_league.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F23164.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F34.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_league.png",
       "tier": 2,
       "origen": "inyector_lineal",
       "origenes": [
         "inyector_lineal",
-        "rtve_teledeporte_oficial"
+        "mitv_espn_3_ar"
       ],
       "estado": "confirmado",
       "estado_evento": "confirmado",
@@ -3383,38 +3589,46 @@
       "puntuacion_confianza": 0.95,
       "fuentes": [
         {
-          "nombre": "TELEDEPORTE FHD",
-          "id_xtream": "317023",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        },
-        {
-          "nombre": "TELEDEPORTE FHD (B)",
-          "id_xtream": "317022",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
         }
       ],
       "canales_candidatos": [
-        "TELEDEPORTE"
+        "ESPN 3 AR"
       ],
-      "texto_original_crudo": "HOCKEY HIERBA PRO LEAGUE FEMENINA ESPAÑA – ALEMANIA DESDE VALENCIA",
-      "titulo_original_crudo": "HOCKEY HIERBA PRO LEAGUE FEMENINA ESPAÑA – ALEMANIA DESDE VALENCIA",
+      "texto_original_crudo": "Brentford vs. Newcastle Utd.. Fecha 16, Gtech Community Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "titulo_original_crudo": "Brentford vs. Newcastle Utd.. Fecha 16, Gtech Community Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
       "conflictos_lineales": [
         {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_0ccdfe12",
-          "oponente_titulo": "Cajasol Ángel Ximénez P.Genil vs. Bm Caserío Ciudad Real",
-          "oponente_hora": "10:40"
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_395ed0bc",
+          "oponente_titulo": "Valencia CF vs Espanyol",
+          "oponente_hora": "10:15"
         },
         {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_bc8139cb",
-          "oponente_titulo": "De Final Cd Argual vs. Real Madrid",
-          "oponente_hora": "12:55"
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_b6b9f605",
+          "oponente_titulo": "RB Leipzig vs Borussia Dortmund",
+          "oponente_hora": "12:30"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_6a68f255",
+          "oponente_titulo": "Valencia vs Espanyol",
+          "oponente_hora": "10:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_d2cb276e",
+          "oponente_titulo": "Roma vs Juventus",
+          "oponente_hora": "14:30"
         }
       ],
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "lineal_dsports_ar_cebf206b",
@@ -3569,67 +3783,6 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_espn_2_ar_a14c67a5",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Liverpool vs Tottenham",
-      "torneo": "Liverpool vs. Tottenham Hotspur",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Liverpool",
-      "equipo_visitante": "Tottenham",
-      "subtitulo": "Liverpool vs. Tottenham Hotspur",
-      "referencia": "Liverpool vs. Tottenham Hotspur",
-      "hora_utc": "2026-12-19T17:30:00Z",
-      "hora_local_producto": "12:30",
-      "duracion_min": 155,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F40.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F47.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_2_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "Liverpool vs. Tottenham Hotspur. Fecha 16, Anfield. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "titulo_original_crudo": "Liverpool vs. Tottenham Hotspur. Fecha 16, Anfield. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_b6b25433",
-          "oponente_titulo": "AC Milan vs Como 1907",
-          "oponente_hora": "12:00"
-        },
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_5c02e1e1",
-          "oponente_titulo": "Manchester City vs Hull City",
-          "oponente_hora": "09:50"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
       "id": "xtream_502e4594",
       "agenda_id": "",
       "titulo": "Burgos vs Girona",
@@ -3678,43 +3831,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_61fe9f8f",
-      "agenda_id": "",
-      "titulo": "E Michigan vs Louisville",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "E Michigan",
-      "equipo_visitante": "Louisville",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T17:30:00Z",
-      "hora_local_producto": "12:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F115.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F6986.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "12:30 - NCAA Basketball - E Michigan vs. Louisville",
-          "id_xtream": "518403"
-        }
-      ],
-      "texto_original_crudo": "12:30 - NCAA Basketball - E Michigan vs. Louisville ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "12:30 - NCAA Basketball - E Michigan vs. Louisville ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
       "id": "xtream_f36b2231",
       "agenda_id": "",
       "titulo": "Real Sociedad II vs Cordoba",
@@ -3756,6 +3872,45 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_61fe9f8f",
+      "agenda_id": "",
+      "titulo": "Eastern Michigan vs. Louisville",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Eastern Michigan",
+      "equipo_visitante": "Louisville",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T17:30:00Z",
+      "hora_local_producto": "12:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F6874.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F6986.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12:30 - NCAA Basketball - E Michigan vs. Louisville",
+          "id_xtream": "518403"
+        }
+      ],
+      "texto_original_crudo": "12:30 - NCAA Basketball - E Michigan vs. Louisville ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "12:30 - NCAA Basketball - E Michigan vs. Louisville ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -4046,228 +4201,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_7cf95cd0",
-      "agenda_id": "",
-      "titulo": "RSB Berkane vs Simba",
-      "torneo": "CAF Champions League",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "RSB Berkane",
-      "equipo_visitante": "Simba",
-      "subtitulo": "CAF Champions League",
-      "referencia": "CAF Champions League",
-      "hora_utc": "2026-12-19T18:00:00Z",
-      "hora_local_producto": "13:00",
-      "duracion_min": 125,
-      "logo_torneo": "https://media.api-sports.io/football/leagues/12.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F6432.png&w=400&output=webp&trim=10",
-      "banner": "https://media.api-sports.io/football/leagues/12.png",
-      "tier": 1,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "13:00 - CAF Champions League - RSB Berkane vs Simba",
-          "id_xtream": "518406"
-        }
-      ],
-      "texto_original_crudo": "13:00 - CAF Champions League - RSB Berkane vs Simba ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "13:00 - CAF Champions League - RSB Berkane vs Simba ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_ef4bdbcb",
-      "agenda_id": "",
-      "titulo": "Coppin St vs Saint Joseph's",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Coppin St",
-      "equipo_visitante": "Saint Joseph's",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T18:00:00Z",
-      "hora_local_producto": "13:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F232.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "13:00 - NCAA Basketball - Coppin St vs. Saint Joseph's",
-          "id_xtream": "518407"
-        }
-      ],
-      "texto_original_crudo": "13:00 - NCAA Basketball - Coppin St vs. Saint Joseph's ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "13:00 - NCAA Basketball - Coppin St vs. Saint Joseph's ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_ed48694f",
-      "agenda_id": "",
-      "titulo": "Kennesaw St vs South Florida",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Kennesaw St",
-      "equipo_visitante": "South Florida",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T18:00:00Z",
-      "hora_local_producto": "13:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F7153.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "13:00 - NCAA Basketball - Kennesaw St vs. South Florida",
-          "id_xtream": "518408"
-        }
-      ],
-      "texto_original_crudo": "13:00 - NCAA Basketball - Kennesaw St vs. South Florida ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "13:00 - NCAA Basketball - Kennesaw St vs. South Florida ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_368f9264",
-      "agenda_id": "",
-      "titulo": "Tarleton St vs Fgcu",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Tarleton St",
-      "equipo_visitante": "Fgcu",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T18:00:00Z",
-      "hora_local_producto": "13:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2362.png&w=400&output=webp&trim=10",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "13:00 - NCAA Basketball - Tarleton St vs. FGCU",
-          "id_xtream": "518410"
-        }
-      ],
-      "texto_original_crudo": "13:00 - NCAA Basketball - Tarleton St vs. FGCU ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "13:00 - NCAA Basketball - Tarleton St vs. FGCU ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_56d83450",
-      "agenda_id": "",
-      "titulo": "Wright St vs Temple",
-      "torneo": "NCAA Baloncesto",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Wright St",
-      "equipo_visitante": "Temple",
-      "subtitulo": "NCAA Baloncesto",
-      "referencia": "NCAA Basketball",
-      "hora_utc": "2026-12-19T18:00:00Z",
-      "hora_local_producto": "13:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2140.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "13:00 - NCAA Basketball - Wright St vs. Temple",
-          "id_xtream": "518411"
-        }
-      ],
-      "texto_original_crudo": "13:00 - NCAA Basketball - Wright St vs. Temple ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "13:00 - NCAA Basketball - Wright St vs. Temple ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_c4df4cba",
-      "agenda_id": "",
-      "titulo": "Copper vs Snowboard World Cup",
-      "torneo": "Otros Deportes",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Copper",
-      "equipo_visitante": "Snowboard World Cup",
-      "subtitulo": "Otros Deportes",
-      "referencia": "Otros Deportes",
-      "hora_utc": "2026-12-19T18:00:00Z",
-      "hora_local_producto": "13:00",
-      "duracion_min": 130,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F950.png&w=400&output=webp&trim=10",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F950.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "13:00 - SB Halfpipe: Copper - Snowboard World Cup",
-          "id_xtream": "518412"
-        }
-      ],
-      "texto_original_crudo": "13:00 - SB Halfpipe: Copper - Snowboard World Cup ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "13:00 - SB Halfpipe: Copper - Snowboard World Cup ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
       "id": "xtream_afec98fe",
       "agenda_id": "",
       "titulo": "Alverca vs GIL Vicente",
@@ -4309,6 +4242,285 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_e50cbdf1",
+      "agenda_id": "",
+      "titulo": "Anthony Cacace vs. Nick Ball",
+      "torneo": "Anthony Cacace vs. Nick Ball",
+      "categoria": "Combate",
+      "tipo_evento": "duelo",
+      "equipo_local": "Anthony Cacace",
+      "equipo_visitante": "Nick Ball",
+      "subtitulo": "Anthony Cacace vs. Nick Ball • UFC",
+      "referencia": "Combate Estelar",
+      "hora_utc": "2026-12-19T18:00:00Z",
+      "hora_local_producto": "13:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "13:00 - BOX - Anthony Cacace vs. Nick Ball",
+          "id_xtream": "518404"
+        },
+        {
+          "nombre": "12/19 PELEAS 2:00pm Nick Ball vs Anthony Cacace",
+          "id_xtream": "372017"
+        },
+        {
+          "nombre": "12/19 PELEAS 5:00pm Liam Paro vs Devin Haney",
+          "id_xtream": "137283"
+        },
+        {
+          "nombre": "12/19 PELEAS 8:00pm Liam Paro vs Devin Haney",
+          "id_xtream": "208176"
+        }
+      ],
+      "texto_original_crudo": "13:00 - BOX - Anthony Cacace vs. Nick Ball ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "13:00 - BOX - Anthony Cacace vs. Nick Ball ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "UFC",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_7cf95cd0",
+      "agenda_id": "",
+      "titulo": "RSB Berkane vs. Simba",
+      "torneo": "CAF Champions League",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "RSB Berkane",
+      "equipo_visitante": "Simba",
+      "subtitulo": "CAF Champions League",
+      "referencia": "Fase de Grupos",
+      "hora_utc": "2026-12-19T18:00:00Z",
+      "hora_local_producto": "13:00",
+      "duracion_min": 125,
+      "logo_torneo": "https://media.api-sports.io/football/leagues/12.png",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F6432.png&w=400&output=webp&trim=10",
+      "banner": "https://media.api-sports.io/football/leagues/12.png",
+      "tier": 1,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "13:00 - CAF Champions League - RSB Berkane vs Simba",
+          "id_xtream": "518406"
+        }
+      ],
+      "texto_original_crudo": "13:00 - CAF Champions League - RSB Berkane vs Simba ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "13:00 - CAF Champions League - RSB Berkane vs Simba ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_ef4bdbcb",
+      "agenda_id": "",
+      "titulo": "Coppin St vs. Saint Joseph's",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Coppin St",
+      "equipo_visitante": "Saint Joseph's",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T18:00:00Z",
+      "hora_local_producto": "13:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F232.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "13:00 - NCAA Basketball - Coppin St vs. Saint Joseph's",
+          "id_xtream": "518407"
+        }
+      ],
+      "texto_original_crudo": "13:00 - NCAA Basketball - Coppin St vs. Saint Joseph's ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "13:00 - NCAA Basketball - Coppin St vs. Saint Joseph's ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_ed48694f",
+      "agenda_id": "",
+      "titulo": "Kennesaw St vs. South Florida",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Kennesaw St",
+      "equipo_visitante": "South Florida",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T18:00:00Z",
+      "hora_local_producto": "13:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F7153.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "13:00 - NCAA Basketball - Kennesaw St vs. South Florida",
+          "id_xtream": "518408"
+        }
+      ],
+      "texto_original_crudo": "13:00 - NCAA Basketball - Kennesaw St vs. South Florida ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "13:00 - NCAA Basketball - Kennesaw St vs. South Florida ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_368f9264",
+      "agenda_id": "",
+      "titulo": "Tarleton St vs. Fgcu",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Tarleton St",
+      "equipo_visitante": "Fgcu",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T18:00:00Z",
+      "hora_local_producto": "13:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2362.png&w=400&output=webp&trim=10",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "13:00 - NCAA Basketball - Tarleton St vs. FGCU",
+          "id_xtream": "518410"
+        }
+      ],
+      "texto_original_crudo": "13:00 - NCAA Basketball - Tarleton St vs. FGCU ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "13:00 - NCAA Basketball - Tarleton St vs. FGCU ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_56d83450",
+      "agenda_id": "",
+      "titulo": "Wright St vs. Temple",
+      "torneo": "NCAA Basketball",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Wright St",
+      "equipo_visitante": "Temple",
+      "subtitulo": "NCAA Basketball",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T18:00:00Z",
+      "hora_local_producto": "13:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2140.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "13:00 - NCAA Basketball - Wright St vs. Temple",
+          "id_xtream": "518411"
+        }
+      ],
+      "texto_original_crudo": "13:00 - NCAA Basketball - Wright St vs. Temple ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "13:00 - NCAA Basketball - Wright St vs. Temple ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_c4df4cba",
+      "agenda_id": "",
+      "titulo": "FIS Snowboard World Cup",
+      "torneo": "FIS Snowboard World Cup",
+      "categoria": "Snowboard",
+      "tipo_evento": "circuito",
+      "equipo_local": "SB Halfpipe: Copper",
+      "equipo_visitante": "Snowboard World Cup",
+      "subtitulo": "Halfpipe",
+      "referencia": "Halfpipe • Otros Deportes",
+      "hora_utc": "2026-12-19T18:00:00Z",
+      "hora_local_producto": "13:00",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "13:00 - SB Halfpipe: Copper - Snowboard World Cup",
+          "id_xtream": "518412"
+        }
+      ],
+      "texto_original_crudo": "13:00 - SB Halfpipe: Copper - Snowboard World Cup ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "13:00 - SB Halfpipe: Copper - Snowboard World Cup ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Halfpipe",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -4394,19 +4606,19 @@
     {
       "id": "xtream_00214826",
       "agenda_id": "",
-      "titulo": "Saint Pierre Millizac vs PSG",
-      "torneo": "Otros Deportes",
+      "titulo": "Saint-Pierre Milizac vs. PSG",
+      "torneo": "Coupe de France",
       "categoria": "Fútbol",
       "tipo_evento": "duelo",
-      "equipo_local": "Saint Pierre Millizac",
+      "equipo_local": "Saint-Pierre Milizac",
       "equipo_visitante": "PSG",
-      "subtitulo": "Otros Deportes",
-      "referencia": "Copa Francia",
+      "subtitulo": "Coupe de France",
+      "referencia": "32avos de Final",
       "hora_utc": "2026-12-19T19:00:00Z",
       "hora_local_producto": "14:00",
       "duracion_min": 130,
       "logo_torneo": "",
-      "logo_local": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F9309.png&w=400&output=webp&trim=10",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F7921.png&w=400&output=webp&trim=10",
       "banner": "",
       "tier": 2,
@@ -4426,25 +4638,27 @@
       ],
       "texto_original_crudo": "14:00 - Copa Francia - Saint Pierre Millizac vs PSG ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "14:00 - Copa Francia - Saint Pierre Millizac vs PSG ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "xtream_3931d296",
       "agenda_id": "",
-      "titulo": "Wheaton vs Wisc-Whitewater",
-      "torneo": "NCAA Fútbol Americano",
+      "titulo": "UW-Whitewater vs. Wheaton",
+      "torneo": "NCAA Division III Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Wheaton",
-      "equipo_visitante": "Wisc-Whitewater",
-      "subtitulo": "NCAA Fútbol Americano",
-      "referencia": "NCAA Football",
+      "equipo_local": "UW-Whitewater",
+      "equipo_visitante": "Wheaton",
+      "subtitulo": "NCAA Division III Football",
+      "referencia": "Semifinal",
       "hora_utc": "2026-12-19T19:00:00Z",
       "hora_local_producto": "14:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F8043.png&w=400&output=webp&trim=10",
-      "logo_visitante": "",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F8043.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
       "origen": "xtream_evento",
@@ -4463,24 +4677,64 @@
       ],
       "texto_original_crudo": "14:00 - NCAA Football - Wheaton vs. Wisc-Whitewater ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "14:00 - NCAA Football - Wheaton vs. Wisc-Whitewater ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_36ea9372",
+      "agenda_id": "",
+      "titulo": "Fightstar Championship",
+      "torneo": "Fightstar Championship",
+      "categoria": "Combate",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Evento en Directo",
+      "referencia": "Evento en Directo • PELEAS:00pm Fightstar Championship",
+      "hora_utc": "2026-12-19T19:00:00Z",
+      "hora_local_producto": "14:00",
+      "duracion_min": 360,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "12/19 PELEAS 2:00pm Fightstar Championship",
+          "id_xtream": "372015"
+        }
+      ],
+      "texto_original_crudo": "12/19 PELEAS 2:00pm Fightstar Championship 🥊 | UFC PREMIUM",
+      "titulo_original_crudo": "12/19 PELEAS 2:00pm Fightstar Championship 🥊 | UFC PREMIUM",
+      "ronda": "Evento en Directo",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "xtream_aad7573d",
       "agenda_id": "",
-      "titulo": "NCAA Football vs Boise State at Texas",
-      "torneo": "NCAA Fútbol Americano",
+      "titulo": "Texas Longhorns vs. Boise State Broncos",
+      "torneo": "College Football Playoff",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "NCAA Football",
-      "equipo_visitante": "Boise State at Texas",
-      "subtitulo": "NCAA Fútbol Americano",
-      "referencia": "NCAA Fútbol Americano",
+      "equipo_local": "Texas Longhorns",
+      "equipo_visitante": "Boise State Broncos",
+      "subtitulo": "College Football Playoff",
+      "referencia": "Primera Ronda",
       "hora_utc": "2026-12-19T19:30:00Z",
       "hora_local_producto": "14:30",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F7194.png&w=400&output=webp&trim=10",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F27251.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
@@ -4500,7 +4754,55 @@
       ],
       "texto_original_crudo": "14:30 - NCAA Football - Boise State at Texas ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "14:30 - NCAA Football - Boise State at Texas ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_ee696360",
+      "agenda_id": "",
+      "titulo": "Edmonton Oilers vs. Utah Mammoth",
+      "torneo": "NHL",
+      "categoria": "Hockey Sobre Hielo",
+      "tipo_evento": "duelo",
+      "equipo_local": "Edmonton Oilers",
+      "equipo_visitante": "Utah Mammoth",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T19:30:00Z",
+      "hora_local_producto": "14:30",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fw5m2ab1746690303.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fuxxsyw1421618428.png&w=400&output=webp",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "14:30 - NHL 03 - Mammoth vs. Oilers",
+          "id_xtream": "518420"
+        },
+        {
+          "nombre": "17:30 | NHL | Oilers vs Mammoth | OP1",
+          "id_xtream": "518312"
+        },
+        {
+          "nombre": "17:30 | NHL | Oilers vs Mammoth | OP2",
+          "id_xtream": "518313"
+        }
+      ],
+      "texto_original_crudo": "14:30 - NHL 03 - Mammoth vs. Oilers ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "14:30 - NHL 03 - Mammoth vs. Oilers ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
     },
     {
       "id": "lineal_espn_3_ar_0c2e602a",
@@ -4654,6 +4956,10 @@
           "id_xtream": "518305"
         },
         {
+          "nombre": "14:00 - LES - Barcelona vs. R. Sociedad op2",
+          "id_xtream": "518486"
+        },
+        {
           "nombre": "ESPN 2",
           "id_xtream": "273606",
           "canal_lineal": "ESPN 2 AR",
@@ -4780,80 +5086,6 @@
       "curado_integro": true
     },
     {
-      "id": "xtream_7a578967",
-      "agenda_id": "",
-      "titulo": "2 Harding vs 1 Ferris St",
-      "torneo": "NCAA Fútbol Americano",
-      "categoria": "Fútbol Americano",
-      "tipo_evento": "duelo",
-      "equipo_local": "2 Harding",
-      "equipo_visitante": "1 Ferris St",
-      "subtitulo": "NCAA Fútbol Americano",
-      "referencia": "NCAA Football",
-      "hora_utc": "2026-12-19T20:00:00Z",
-      "hora_local_producto": "15:00",
-      "duracion_min": 240,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "15:00 - NCAA Football - #2 Harding vs. #1 Ferris St",
-          "id_xtream": "518422"
-        }
-      ],
-      "texto_original_crudo": "15:00 - NCAA Football - #2 Harding vs. #1 Ferris St ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "15:00 - NCAA Football - #2 Harding vs. #1 Ferris St ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
-      "id": "xtream_fdfdec49",
-      "agenda_id": "",
-      "titulo": "South Dakota vs S Dakota St",
-      "torneo": "NCAA Fútbol Americano",
-      "categoria": "Fútbol Americano",
-      "tipo_evento": "duelo",
-      "equipo_local": "South Dakota",
-      "equipo_visitante": "S Dakota St",
-      "subtitulo": "NCAA Fútbol Americano",
-      "referencia": "NCAA Football",
-      "hora_utc": "2026-12-19T20:00:00Z",
-      "hora_local_producto": "15:00",
-      "duracion_min": 240,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F175.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F8237.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "15:00 - NCAA Football - South Dakota vs. S Dakota St",
-          "id_xtream": "518423"
-        }
-      ],
-      "texto_original_crudo": "15:00 - NCAA Football - South Dakota vs. S Dakota St ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "15:00 - NCAA Football - South Dakota vs. S Dakota St ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
-    },
-    {
       "id": "xtream_0c5bd668",
       "agenda_id": "",
       "titulo": "Utrecht vs Heerenveen",
@@ -4895,6 +5127,121 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_da5d5fd4",
+      "agenda_id": "",
+      "titulo": "Chicago Steel vs. Sioux City Musketeers",
+      "torneo": "Ushl",
+      "categoria": "Hockey Sobre Hielo",
+      "tipo_evento": "duelo",
+      "equipo_local": "Chicago Steel",
+      "equipo_visitante": "Sioux City Musketeers",
+      "subtitulo": "Ushl",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T20:00:00Z",
+      "hora_local_producto": "15:00",
+      "duracion_min": 130,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fh4e2t21552585926.png&w=400&output=webp",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "15:00 - Hockey - USHL Sioux City vs Chicago Steel",
+          "id_xtream": "518421"
+        }
+      ],
+      "texto_original_crudo": "15:00 - Hockey - USHL Sioux City vs Chicago Steel ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "15:00 - Hockey - USHL Sioux City vs Chicago Steel ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_7a578967",
+      "agenda_id": "",
+      "titulo": "Harding vs. Ferris State",
+      "torneo": "NCAA Division II Football",
+      "categoria": "Fútbol Americano",
+      "tipo_evento": "duelo",
+      "equipo_local": "Harding",
+      "equipo_visitante": "Ferris State",
+      "subtitulo": "NCAA Division II Football",
+      "referencia": "Playoffs",
+      "hora_utc": "2026-12-19T20:00:00Z",
+      "hora_local_producto": "15:00",
+      "duracion_min": 240,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F2272.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "15:00 - NCAA Football - #2 Harding vs. #1 Ferris St",
+          "id_xtream": "518422"
+        }
+      ],
+      "texto_original_crudo": "15:00 - NCAA Football - #2 Harding vs. #1 Ferris St ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "15:00 - NCAA Football - #2 Harding vs. #1 Ferris St ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true
+    },
+    {
+      "id": "xtream_fdfdec49",
+      "agenda_id": "",
+      "titulo": "South Dakota vs. South Dakota State",
+      "torneo": "NCAA FCS Football",
+      "categoria": "Fútbol Americano",
+      "tipo_evento": "duelo",
+      "equipo_local": "South Dakota",
+      "equipo_visitante": "South Dakota State",
+      "subtitulo": "NCAA FCS Football",
+      "referencia": "Playoffs",
+      "hora_utc": "2026-12-19T20:00:00Z",
+      "hora_local_producto": "15:00",
+      "duracion_min": 240,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F175.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F139.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "15:00 - NCAA Football - South Dakota vs. S Dakota St",
+          "id_xtream": "518423"
+        }
+      ],
+      "texto_original_crudo": "15:00 - NCAA Football - South Dakota vs. S Dakota St ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "15:00 - NCAA Football - South Dakota vs. S Dakota St ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -4944,21 +5291,21 @@
     {
       "id": "xtream_06f7ca0e",
       "agenda_id": "",
-      "titulo": "Lommel SK vs LA Louvière",
-      "torneo": "Liga Belgica",
+      "titulo": "Lommel SK vs. Raal LA Louvière",
+      "torneo": "Challenger Pro League",
       "categoria": "Fútbol",
       "tipo_evento": "duelo",
       "equipo_local": "Lommel SK",
-      "equipo_visitante": "LA Louvière",
-      "subtitulo": "Liga Belgica",
-      "referencia": "Liga Belgica",
+      "equipo_visitante": "Raal LA Louvière",
+      "subtitulo": "Challenger Pro League",
+      "referencia": "Liga Belga",
       "hora_utc": "2026-12-19T21:45:00Z",
       "hora_local_producto": "16:45",
       "duracion_min": 130,
-      "logo_torneo": "",
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F145.png&w=400&output=webp&trim=10",
       "logo_local": "",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F24650.png&w=400&output=webp&trim=10",
-      "banner": "",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F145.png&w=400&output=webp&trim=10",
       "tier": 2,
       "origen": "xtream_evento",
       "origenes": [
@@ -4980,7 +5327,8 @@
       ],
       "texto_original_crudo": "16:45 | Liga Belgica | Lommel SK vs La Louvière | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
       "titulo_original_crudo": "16:45 | Liga Belgica | Lommel SK vs La Louvière | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true
     },
     {
       "id": "lineal_espn_3_ar_bbe86444",
@@ -5118,6 +5466,12 @@
           "id_xtream": "469071",
           "canal_lineal": "TNT SPORTS",
           "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469060",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
         }
       ],
       "canales_candidatos": [
@@ -5129,6 +5483,45 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_88d3eca1",
+      "agenda_id": "",
+      "titulo": "AEW Worlds End",
+      "torneo": "AEW Worlds End",
+      "categoria": "Combate",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Pre",
+      "referencia": "Pre-Show • AEW Worlds End: Buy In 2026",
+      "hora_utc": "2026-12-19T22:30:00Z",
+      "hora_local_producto": "17:30",
+      "duracion_min": 360,
+      "logo_torneo": "",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "17:30 - AEW Worlds End: Buy In 2026",
+          "id_xtream": "518429"
+        }
+      ],
+      "texto_original_crudo": "17:30 - AEW Worlds End: Buy In 2026 ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "17:30 - AEW Worlds End: Buy In 2026 ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "Pre",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -5229,43 +5622,6 @@
       "contrastado_api": true,
       "ronda": "",
       "curado_integro": true
-    },
-    {
-      "id": "xtream_2ae48b6b",
-      "agenda_id": "",
-      "titulo": "League One Lovb San Fransico vs Lovb Atlanta",
-      "torneo": "Otros Deportes",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "League One Lovb San Fransico",
-      "equipo_visitante": "Lovb Atlanta",
-      "subtitulo": "Otros Deportes",
-      "referencia": "Volleyball",
-      "hora_utc": "2026-12-19T23:00:00Z",
-      "hora_local_producto": "18:00",
-      "duracion_min": 130,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F170.png&w=400&output=webp&trim=10",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F686.png&w=400&output=webp",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F170.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "18:00 - Volleyball - League One LOVB San Fransico vs. LOVB Atlanta",
-          "id_xtream": "518440"
-        }
-      ],
-      "texto_original_crudo": "18:00 - Volleyball - League One LOVB San Fransico vs. LOVB Atlanta ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "18:00 - Volleyball - League One LOVB San Fransico vs. LOVB Atlanta ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
     },
     {
       "id": "xtream_496607ac",
@@ -5400,6 +5756,272 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_574b775a",
+      "agenda_id": "",
+      "titulo": "Ottawa Charge vs. New York Sirens",
+      "torneo": "Pwhl",
+      "categoria": "Hockey",
+      "tipo_evento": "duelo",
+      "equipo_local": "Ottawa Charge",
+      "equipo_visitante": "New York Sirens",
+      "subtitulo": "Pwhl",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F2396.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F2395.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - Hockey - PWHL Ottawa vs New York Sirens",
+          "id_xtream": "518430"
+        }
+      ],
+      "texto_original_crudo": "18:00 - Hockey - PWHL Ottawa vs New York Sirens ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - Hockey - PWHL Ottawa vs New York Sirens ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_bbe8e6d5",
+      "agenda_id": "",
+      "titulo": "Montreal Canadiens vs. Minnesota Wild",
+      "torneo": "NHL",
+      "categoria": "Hockey",
+      "tipo_evento": "duelo",
+      "equipo_local": "Montreal Canadiens",
+      "equipo_visitante": "Minnesota Wild",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fstpryx1421791753.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F687.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - NHL 05 - Canadiens vs. Wild",
+          "id_xtream": "518436"
+        },
+        {
+          "nombre": "21:00 | NHL | Wild vs Canadiens | OP1",
+          "id_xtream": "518326"
+        },
+        {
+          "nombre": "21:00 | NHL | Wild vs Canadiens | OP2",
+          "id_xtream": "518327"
+        }
+      ],
+      "texto_original_crudo": "18:00 - NHL 05 - Canadiens vs. Wild ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - NHL 05 - Canadiens vs. Wild ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_d82793f8",
+      "agenda_id": "",
+      "titulo": "Toronto Maple Leafs vs. Tampa Bay Lightning",
+      "torneo": "NHL",
+      "categoria": "Hockey",
+      "tipo_evento": "duelo",
+      "equipo_local": "Toronto Maple Leafs",
+      "equipo_visitante": "Tampa Bay Lightning",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fswysut1421791822.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fmxig4p1570129307.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - NHL 06 - Lightning vs. Maple Leafs",
+          "id_xtream": "518437"
+        },
+        {
+          "nombre": "21:00 | NHL | Maple Leafs vs Lightning | OP1",
+          "id_xtream": "518320"
+        },
+        {
+          "nombre": "21:00 | NHL | Maple Leafs vs Lightning | OP2",
+          "id_xtream": "518321"
+        }
+      ],
+      "texto_original_crudo": "18:00 - NHL 06 - Lightning vs. Maple Leafs ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - NHL 06 - Lightning vs. Maple Leafs ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_6d1e2fbe",
+      "agenda_id": "",
+      "titulo": "Washington Capitals vs. St. Louis Blues",
+      "torneo": "NHL",
+      "categoria": "Hockey",
+      "tipo_evento": "duelo",
+      "equipo_local": "Washington Capitals",
+      "equipo_visitante": "St. Louis Blues",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Frsqtwx1422053715.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F99ca9a1638974052.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - NHL 07 - Blues vs. Capitals",
+          "id_xtream": "518438"
+        },
+        {
+          "nombre": "21:00 | NHL | Capitals vs Blues | OP1",
+          "id_xtream": "518322"
+        },
+        {
+          "nombre": "21:00 | NHL | Capitals vs Blues | OP2",
+          "id_xtream": "518323"
+        }
+      ],
+      "texto_original_crudo": "18:00 - NHL 07 - Blues vs. Capitals ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - NHL 07 - Blues vs. Capitals ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_d1d38091",
+      "agenda_id": "",
+      "titulo": "Winnipeg Jets vs. Dallas Stars",
+      "torneo": "NHL",
+      "categoria": "Hockey",
+      "tipo_evento": "duelo",
+      "equipo_local": "Winnipeg Jets",
+      "equipo_visitante": "Dallas Stars",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fqrvywq1422042125.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F681.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - NHL 08 - Stars vs. Jets",
+          "id_xtream": "518439"
+        },
+        {
+          "nombre": "21:00 | NHL | Jets vs Stars | OP1",
+          "id_xtream": "518328"
+        },
+        {
+          "nombre": "21:00 | NHL | Jets vs Stars | OP2",
+          "id_xtream": "518329"
+        }
+      ],
+      "texto_original_crudo": "18:00 - NHL 08 - Stars vs. Jets ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - NHL 08 - Stars vs. Jets ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_2ae48b6b",
+      "agenda_id": "",
+      "titulo": "Lovb San Francisco vs. Lovb Atlanta",
+      "torneo": "Lovb (League One Volleyball)",
+      "categoria": "Voleibol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Lovb San Francisco",
+      "equipo_visitante": "Lovb Atlanta",
+      "subtitulo": "Lovb (League One Volleyball)",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-19T23:00:00Z",
+      "hora_local_producto": "18:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F249.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fteams%2F4457.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fteams%2F4027.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F249.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - Volleyball - League One LOVB San Fransico vs. LOVB Atlanta",
+          "id_xtream": "518440"
+        }
+      ],
+      "texto_original_crudo": "18:00 - Volleyball - League One LOVB San Fransico vs. LOVB Atlanta ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - Volleyball - League One LOVB San Fransico vs. LOVB Atlanta ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "xtream_ac31fa8b",
       "agenda_id": "",
       "titulo": "Peñarol vs Minas",
@@ -5440,20 +6062,20 @@
     {
       "id": "xtream_8ae8730b",
       "agenda_id": "",
-      "titulo": "NCAA Football vs No. 10 Texas Tech at No. 7 Miami",
-      "torneo": "NCAA Fútbol Americano",
+      "titulo": "No. 7 Miami vs. No. 10 Texas Tech",
+      "torneo": "NCAA Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "NCAA Football",
-      "equipo_visitante": "No. 10 Texas Tech at No. 7 Miami",
-      "subtitulo": "NCAA Fútbol Americano",
-      "referencia": "NCAA Fútbol Americano",
+      "equipo_local": "No. 7 Miami",
+      "equipo_visitante": "No. 10 Texas Tech",
+      "subtitulo": "NCAA Football",
+      "referencia": "College Football",
       "hora_utc": "2026-12-19T23:30:00Z",
       "hora_local_producto": "18:30",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F9030.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F9030.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F195.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
       "origen": "xtream_evento",
@@ -5472,7 +6094,8 @@
       ],
       "texto_original_crudo": "18:30 - NCAA Football - No. 10 Texas Tech at No. 7 Miami ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "18:30 - NCAA Football - No. 10 Texas Tech at No. 7 Miami ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true
     },
     {
       "id": "lineal_tyc_sports_75160eb9",
@@ -5566,6 +6189,102 @@
       ],
       "texto_original_crudo": "18:00 - Honduras - Olimpia vs Marathon ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "18:00 - Honduras - Olimpia vs Marathon ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_b516b4ab",
+      "agenda_id": "",
+      "titulo": "Atlanta Hawks vs Orlando Magic",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Atlanta Hawks",
+      "equipo_visitante": "Orlando Magic",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-20T00:00:00Z",
+      "hora_local_producto": "19:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F132.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F153.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - NBA 02 - Hawks vs Magic",
+          "id_xtream": "518434"
+        },
+        {
+          "nombre": "21:00 | NBA | Hawks vs Magic | OP1",
+          "id_xtream": "518318"
+        },
+        {
+          "nombre": "21:00 | NBA | Hawks vs Magic | OP2",
+          "id_xtream": "518319"
+        }
+      ],
+      "texto_original_crudo": "18:00 - NBA 02 - Hawks vs Magic ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - NBA 02 - Hawks vs Magic ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_45f18df5",
+      "agenda_id": "",
+      "titulo": "Columbus Blue Jackets vs los Angeles Kings",
+      "torneo": "NHL",
+      "categoria": "Hockey",
+      "tipo_evento": "duelo",
+      "equipo_local": "Columbus Blue Jackets",
+      "equipo_visitante": "Los Angeles Kings",
+      "subtitulo": "NHL",
+      "referencia": "NHL",
+      "hora_utc": "2026-12-20T00:00:00Z",
+      "hora_local_producto": "19:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F680.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F685.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "18:00 - NHL 04 - Los Angeles Kings vs. Columbus Blue Jackets",
+          "id_xtream": "518435"
+        },
+        {
+          "nombre": "21:00 | NHL | Blue Jackets vs Kings | OP1",
+          "id_xtream": "518324"
+        },
+        {
+          "nombre": "21:00 | NHL | Blue Jackets vs Kings | OP2",
+          "id_xtream": "518325"
+        }
+      ],
+      "texto_original_crudo": "18:00 - NHL 04 - Los Angeles Kings vs. Columbus Blue Jackets ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "18:00 - NHL 04 - Los Angeles Kings vs. Columbus Blue Jackets ▶️ EVENTOS DEL DIA  ▶️",
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
@@ -5666,71 +6385,23 @@
       "ronda": ""
     },
     {
-      "id": "xtream_b516b4ab",
+      "id": "xtream_59ecff1e",
       "agenda_id": "",
-      "titulo": "Atlanta Hawks vs Orlando Magic",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Atlanta Hawks",
-      "equipo_visitante": "Orlando Magic",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
+      "titulo": "AEW",
+      "torneo": "AEW",
+      "categoria": "Combate",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "PPV",
+      "referencia": "AEW: Worlds End 2026 PPV",
       "hora_utc": "2026-12-20T00:00:00Z",
       "hora_local_producto": "19:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F132.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F153.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "18:00 - NBA 02 - Hawks vs Magic",
-          "id_xtream": "518434"
-        },
-        {
-          "nombre": "21:00 | NBA | Hawks vs Magic | OP1",
-          "id_xtream": "518318"
-        },
-        {
-          "nombre": "21:00 | NBA | Hawks vs Magic | OP2",
-          "id_xtream": "518319"
-        }
-      ],
-      "texto_original_crudo": "18:00 - NBA 02 - Hawks vs Magic ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "18:00 - NBA 02 - Hawks vs Magic ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "xtream_45f18df5",
-      "agenda_id": "",
-      "titulo": "Columbus Blue Jackets vs los Angeles Kings",
-      "torneo": "NHL",
-      "categoria": "Hockey",
-      "tipo_evento": "duelo",
-      "equipo_local": "Columbus Blue Jackets",
-      "equipo_visitante": "Los Angeles Kings",
-      "subtitulo": "NHL",
-      "referencia": "NHL",
-      "hora_utc": "2026-12-20T00:00:00Z",
-      "hora_local_producto": "19:00",
-      "duracion_min": 130,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F680.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fhockey%2Fteams%2F685.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "duracion_min": 360,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ufc.png",
       "tier": 2,
       "origen": "xtream_evento",
       "origenes": [
@@ -5742,36 +6413,38 @@
       "puntuacion_confianza": 0.75,
       "fuentes": [
         {
-          "nombre": "18:00 - NHL 04 - Los Angeles Kings vs. Columbus Blue Jackets",
-          "id_xtream": "518435"
+          "nombre": "19:00 - AEW: Worlds End 2026 PPV",
+          "id_xtream": "518443"
         },
         {
-          "nombre": "21:00 | NHL | Blue Jackets vs Kings | OP1",
-          "id_xtream": "518324"
+          "nombre": "12/19 PELEAS 6:30pm AEW Worlds End (Prelims)",
+          "id_xtream": "208175"
         },
         {
-          "nombre": "21:00 | NHL | Blue Jackets vs Kings | OP2",
-          "id_xtream": "518325"
+          "nombre": "12/19 PELEAS 8:00pm AEW Worlds End (Main Cards)",
+          "id_xtream": "466748"
+        },
+        {
+          "nombre": "12/19 9:00pm Lucha Libre AAA Guerra de Titanes",
+          "id_xtream": "469068"
         }
       ],
-      "texto_original_crudo": "18:00 - NHL 04 - Los Angeles Kings vs. Columbus Blue Jackets ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "18:00 - NHL 04 - Los Angeles Kings vs. Columbus Blue Jackets ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
+      "texto_original_crudo": "19:00 - AEW: Worlds End 2026 PPV ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "19:00 - AEW: Worlds End 2026 PPV ▶️ EVENTOS DEL DIA  ▶️",
+      "ronda": "PPV",
+      "auditado_agy": true
     },
     {
       "id": "xtream_f77155a2",
       "agenda_id": "",
-      "titulo": "Mayos de Navojoa vs Cañeros de los Mochis",
-      "torneo": "Béisbol",
+      "titulo": "Mayos de Navojoa vs. Cañeros de los Mochis",
+      "torneo": "Liga Mexicana del Pacífico",
       "categoria": "Béisbol",
       "tipo_evento": "duelo",
       "equipo_local": "Mayos de Navojoa",
       "equipo_visitante": "Cañeros de los Mochis",
-      "subtitulo": "Béisbol",
-      "referencia": "LMP",
+      "subtitulo": "Liga Mexicana del Pacífico",
+      "referencia": "Temporada Regular",
       "hora_utc": "2026-12-20T00:00:00Z",
       "hora_local_producto": "19:00",
       "duracion_min": 240,
@@ -5804,24 +6477,25 @@
       ],
       "texto_original_crudo": "19:00 - LMP 04 - Mayos de Navojoa vs Cañeros de Los Mochis ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "19:00 - LMP 04 - Mayos de Navojoa vs Cañeros de Los Mochis ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true
     },
     {
       "id": "xtream_ee1a6c7c",
       "agenda_id": "",
-      "titulo": "SF Austin vs Montana St",
-      "torneo": "NCAA Fútbol Americano",
+      "titulo": "Stephen F. Austin vs. Montana State",
+      "torneo": "NCAA Football",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "SF Austin",
-      "equipo_visitante": "Montana St",
-      "subtitulo": "NCAA Fútbol Americano",
-      "referencia": "NCAA Football",
+      "equipo_local": "Stephen F. Austin",
+      "equipo_visitante": "Montana State",
+      "subtitulo": "NCAA Football",
+      "referencia": "Playoffs FCS",
       "hora_utc": "2026-12-20T00:00:00Z",
       "hora_local_producto": "19:00",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F16489.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F231.png&w=400&output=webp&trim=10",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F288.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/ncaa.png",
       "tier": 2,
@@ -5841,7 +6515,57 @@
       ],
       "texto_original_crudo": "19:00 - NCAA Football - SF Austin vs. Montana St ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "19:00 - NCAA Football - SF Austin vs. Montana St ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": ""
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_a08401ae",
+      "agenda_id": "",
+      "titulo": "Dallas Mavericks vs Chicago Bulls",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Dallas Mavericks",
+      "equipo_visitante": "Chicago Bulls",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-20T01:00:00Z",
+      "hora_local_producto": "20:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F138.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F136.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "19:00 - NBA 03 - Mavericks vs Bulls",
+          "id_xtream": "518446"
+        },
+        {
+          "nombre": "22:00 | NBA | Mavericks vs Bulls | OP1",
+          "id_xtream": "518330"
+        },
+        {
+          "nombre": "22:00 | NBA | Mavericks vs Bulls | OP2",
+          "id_xtream": "518331"
+        }
+      ],
+      "texto_original_crudo": "19:00 - NBA 03 - Mavericks vs Bulls ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "19:00 - NBA 03 - Mavericks vs Bulls ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
     },
     {
       "id": "xtream_4122fdee",
@@ -5897,54 +6621,6 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": ""
-    },
-    {
-      "id": "xtream_a08401ae",
-      "agenda_id": "",
-      "titulo": "Dallas Mavericks vs Chicago Bulls",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Dallas Mavericks",
-      "equipo_visitante": "Chicago Bulls",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
-      "hora_utc": "2026-12-20T01:00:00Z",
-      "hora_local_producto": "20:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F138.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F136.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "19:00 - NBA 03 - Mavericks vs Bulls",
-          "id_xtream": "518446"
-        },
-        {
-          "nombre": "22:00 | NBA | Mavericks vs Bulls | OP1",
-          "id_xtream": "518330"
-        },
-        {
-          "nombre": "22:00 | NBA | Mavericks vs Bulls | OP2",
-          "id_xtream": "518331"
-        }
-      ],
-      "texto_original_crudo": "19:00 - NBA 03 - Mavericks vs Bulls ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "19:00 - NBA 03 - Mavericks vs Bulls ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
     },
     {
       "id": "lineal_espn_3_ar_43500247",
@@ -6022,17 +6698,105 @@
       "curado_integro": true
     },
     {
+      "id": "xtream_3166f6e9",
+      "agenda_id": "",
+      "titulo": "Wellington Phoenix W vs Brisbane Roar FC W",
+      "torneo": "Otros Deportes",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Wellington Phoenix W",
+      "equipo_visitante": "Brisbane Roar FC W",
+      "subtitulo": "Otros Deportes",
+      "referencia": "Australia Fem",
+      "hora_utc": "2026-12-20T02:00:00Z",
+      "hora_local_producto": "21:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F190.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F17905.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1973.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F190.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "20:00 - Australia Fem - Wellington vs. Brisbane",
+          "id_xtream": "518450"
+        }
+      ],
+      "texto_original_crudo": "20:00 - Australia Fem - Wellington vs. Brisbane ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "20:00 - Australia Fem - Wellington vs. Brisbane ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "xtream_c8496f47",
+      "agenda_id": "",
+      "titulo": "Denver Nuggets vs los Angeles Lakers",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Denver Nuggets",
+      "equipo_visitante": "Los Angeles Lakers",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-20T02:00:00Z",
+      "hora_local_producto": "21:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F139.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F145.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "xtream_evento",
+      "origenes": [
+        "xtream_evento"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "media",
+      "puntuacion_confianza": 0.75,
+      "fuentes": [
+        {
+          "nombre": "20:00 - NBA 04 - Nuggets vs Lakers",
+          "id_xtream": "518452"
+        },
+        {
+          "nombre": "23:00 | NBA | Nuggets vs Lakers | OP1",
+          "id_xtream": "518334"
+        },
+        {
+          "nombre": "23:00 | NBA | Nuggets vs Lakers | OP2",
+          "id_xtream": "518335"
+        }
+      ],
+      "texto_original_crudo": "20:00 - NBA 04 - Nuggets vs Lakers ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "20:00 - NBA 04 - Nuggets vs Lakers ▶️ EVENTOS DEL DIA  ▶️",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
       "id": "lineal_espn_ar_d480ea15",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
-      "titulo": "Adrian Curiel vs Pedro Guevara ESPN Knockout",
-      "torneo": "Adrian Curiel vs. Pedro Guevara",
+      "titulo": "Adrián Curiel vs. Pedro Guevara",
+      "torneo": "ESPN Knockout",
       "categoria": "Combate",
       "tipo_evento": "duelo",
-      "equipo_local": "Adrian Curiel",
-      "equipo_visitante": "Pedro Guevara ESPN Knockout",
-      "subtitulo": "Adrian Curiel vs. Pedro Guevara",
-      "referencia": "Adrian Curiel vs. Pedro Guevara",
+      "equipo_local": "Adrián Curiel",
+      "equipo_visitante": "Pedro Guevara",
+      "subtitulo": "ESPN Knockout",
+      "referencia": "Boxeo en Vivo",
       "hora_utc": "2026-12-20T02:00:00Z",
       "hora_local_producto": "21:00",
       "duracion_min": 360,
@@ -6077,47 +6841,8 @@
           "oponente_hora": "19:00"
         }
       ],
-      "ronda": ""
-    },
-    {
-      "id": "xtream_3166f6e9",
-      "agenda_id": "",
-      "titulo": "Wellington Phoenix W vs Brisbane Roar FC W",
-      "torneo": "Otros Deportes",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Wellington Phoenix W",
-      "equipo_visitante": "Brisbane Roar FC W",
-      "subtitulo": "Otros Deportes",
-      "referencia": "Australia Fem",
-      "hora_utc": "2026-12-20T02:00:00Z",
-      "hora_local_producto": "21:00",
-      "duracion_min": 130,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F190.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F17905.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1973.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F190.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "xtream_evento",
-      "origenes": [
-        "xtream_evento"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "media",
-      "puntuacion_confianza": 0.75,
-      "fuentes": [
-        {
-          "nombre": "20:00 - Australia Fem - Wellington vs. Brisbane",
-          "id_xtream": "518450"
-        }
-      ],
-      "texto_original_crudo": "20:00 - Australia Fem - Wellington vs. Brisbane ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "20:00 - Australia Fem - Wellington vs. Brisbane ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
       "ronda": "",
-      "curado_integro": true
+      "auditado_agy": true
     },
     {
       "id": "xtream_710f29ee",
@@ -6167,24 +6892,24 @@
       "ronda": ""
     },
     {
-      "id": "xtream_c8496f47",
+      "id": "xtream_17ba6783",
       "agenda_id": "",
-      "titulo": "Denver Nuggets vs los Angeles Lakers",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
+      "titulo": "San Jose Sharks vs. Vancouver Canucks",
+      "torneo": "NHL",
+      "categoria": "Hockey",
       "tipo_evento": "duelo",
-      "equipo_local": "Denver Nuggets",
-      "equipo_visitante": "Los Angeles Lakers",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
+      "equipo_local": "San Jose Sharks",
+      "equipo_visitante": "Vancouver Canucks",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
       "hora_utc": "2026-12-20T02:00:00Z",
       "hora_local_producto": "21:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F139.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F145.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
+      "duracion_min": 130,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fyui7871546193006.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fxqxxpw1421875519.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nhl.png",
+      "tier": 2,
       "origen": "xtream_evento",
       "origenes": [
         "xtream_evento"
@@ -6195,23 +6920,14 @@
       "puntuacion_confianza": 0.75,
       "fuentes": [
         {
-          "nombre": "20:00 - NBA 04 - Nuggets vs Lakers",
-          "id_xtream": "518452"
-        },
-        {
-          "nombre": "23:00 | NBA | Nuggets vs Lakers | OP1",
-          "id_xtream": "518334"
-        },
-        {
-          "nombre": "23:00 | NBA | Nuggets vs Lakers | OP2",
-          "id_xtream": "518335"
+          "nombre": "21:00 - NHL 09 - Sharks vs. Canucks",
+          "id_xtream": "518453"
         }
       ],
-      "texto_original_crudo": "20:00 - NBA 04 - Nuggets vs Lakers ▶️ EVENTOS DEL DIA  ▶️",
-      "titulo_original_crudo": "20:00 - NBA 04 - Nuggets vs Lakers ▶️ EVENTOS DEL DIA  ▶️",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
+      "texto_original_crudo": "21:00 - NHL 09 - Sharks vs. Canucks ▶️ EVENTOS DEL DIA  ▶️",
+      "titulo_original_crudo": "21:00 - NHL 09 - Sharks vs. Canucks ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": "",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -6264,17 +6980,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-19",
-    "total_agenda_maestra": 71,
-    "total_canales_xtream": 5644,
+    "total_agenda_maestra": 72,
+    "total_canales_xtream": 5561,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 1992,
-    "eventos_lineales_inyectados": 55,
-    "eventos_xtream_aprobados": 175,
-    "eventos_contrastados_api": 86,
-    "eventos_sellados_boveda_inmutable": 97,
-    "eventos_descartados_stale": 36,
-    "total_eventos_publicados": 133,
-    "hora_actualizacion_utc": "2026-12-19T15:14:34Z"
+    "eventos_lineales_inyectados": 58,
+    "eventos_xtream_aprobados": 143,
+    "eventos_contrastados_api": 79,
+    "eventos_sellados_boveda_inmutable": 126,
+    "eventos_descartados_stale": 37,
+    "total_eventos_publicados": 149,
+    "hora_actualizacion_utc": "2026-12-19T22:26:43Z"
   }
 }
