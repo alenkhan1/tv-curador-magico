@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-18T22:23:27Z",
+  "generado_utc": "2026-12-19T03:23:27Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-18",
   "base_media": "http://miotv.cc:8080",
@@ -629,6 +629,59 @@
       "titulo_original_crudo": "10:00 | Liga Saudi | Al Khaleej vs Al Diriyah | OP1 ▶️ EVENTOS DEL DIA OP2 ▶️",
       "fecha_confirmada": true,
       "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_3_ar_38d36ff8",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Napoli vs Milan",
+      "torneo": "Napoli vs. Milan",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Napoli",
+      "equipo_visitante": "Milan",
+      "subtitulo": "Napoli vs. Milan",
+      "referencia": "Napoli vs. Milan",
+      "hora_utc": "2026-12-18T13:30:00Z",
+      "hora_local_producto": "08:30",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F7917.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F24737.png&w=400&output=webp&trim=10",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Napoli vs. Milan. Fecha 15, Maradona Stadium. Vive las emociones de los partidos de la 125º edición de la Serie A, la máxima competición futbolística de Italia, la cual es organizada por la Lega Nazionale Professionisti",
+      "titulo_original_crudo": "Napoli vs. Milan. Fecha 15, Maradona Stadium. Vive las emociones de los partidos de la 125º edición de la Serie A, la máxima competición futbolística de Italia, la cual es organizada por la Lega Nazionale Professionisti",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_b9a08ce7",
+          "oponente_titulo": "Olympique Lyon vs Olympique de Marseille",
+          "oponente_hora": "10:30"
+        }
+      ],
       "ronda": "",
       "curado_integro": true
     },
@@ -4264,6 +4317,53 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_eurosport_1_82a1ca88",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 1"
+      ],
+      "agenda_id": "",
+      "titulo": "Abierto de Escocia de Snooker",
+      "torneo": "T2026 |",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "Abierto de Escocia de Snooker - T2026 | Cuartos de Final (03:00 a 05:00 Eurosport) • T2026 | Cuartos de final",
+      "hora_utc": "2026-12-19T02:00:00Z",
+      "hora_local_producto": "21:00",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "Abierto de Escocia de snooker - T2026 | Cuartos de final (03:00 a 05:00 EUROSPORT 1)",
+      "titulo_original_crudo": "Abierto de Escocia de snooker - T2026 | Cuartos de final (03:00 a 05:00 EUROSPORT 1)",
+      "ronda": "T2026",
+      "curado_integro": true
+    },
+    {
       "id": "xtream_951f8546",
       "agenda_id": "",
       "titulo": "Mayos de Navojoa vs Cañeros de los Mochis",
@@ -4736,16 +4836,16 @@
   "metricas": {
     "fecha_local_producto": "2026-12-18",
     "total_agenda_maestra": 37,
-    "total_canales_xtream": 5550,
+    "total_canales_xtream": 5538,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 806,
     "eventos_lineales_inyectados": 30,
-    "eventos_xtream_aprobados": 130,
+    "eventos_xtream_aprobados": 125,
     "eventos_contrastados_api": 54,
-    "eventos_sellados_boveda_inmutable": 84,
-    "eventos_descartados_stale": 38,
-    "total_eventos_publicados": 106,
-    "hora_actualizacion_utc": "2026-12-18T22:23:27Z"
+    "eventos_sellados_boveda_inmutable": 86,
+    "eventos_descartados_stale": 56,
+    "total_eventos_publicados": 108,
+    "hora_actualizacion_utc": "2026-12-19T03:23:27Z"
   }
 }
