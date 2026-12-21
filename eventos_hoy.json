@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-20T22:17:50Z",
+  "generado_utc": "2026-12-21T03:16:38Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-20",
   "base_media": "http://miotv.cc:8080",
@@ -185,66 +185,6 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_win_sports_527d56ee",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "União de Leiria vs. FC Porto",
-      "torneo": "Taça de Portugal",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "União de Leiria",
-      "equipo_visitante": "FC Porto",
-      "subtitulo": "Taça de Portugal",
-      "referencia": "Octavos de Final",
-      "hora_utc": "2026-12-20T11:30:00Z",
-      "hora_local_producto": "06:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F96.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F26302.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F212.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F96.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_win_sports"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "Win Sports (1080p)",
-          "id_xtream": "429171",
-          "canal_lineal": "WIN SPORTS",
-          "pais": "CO"
-        }
-      ],
-      "canales_candidatos": [
-        "WIN SPORTS"
-      ],
-      "texto_original_crudo": "Leiria vs. FC Porto. Octavos de final, Estádio Municipal de Leiria. Vive las emociones de los partidos de la 87º edición de la Copa de Portugal, en la que participan equipos de las distintas categorías del fútbol portugués",
-      "titulo_original_crudo": "Leiria vs. FC Porto. Octavos de final, Estádio Municipal de Leiria. Vive las emociones de los partidos de la 87º edición de la Copa de Portugal, en la que participan equipos de las distintas categorías del fútbol portugués",
-      "conflictos_lineales": [
-        {
-          "canal": "WIN SPORTS",
-          "oponente_id": "lineal_win_sports_b95bc069",
-          "oponente_titulo": "Saint-Pierre Milizac vs París Saint-Germain Round of 64",
-          "oponente_hora": "04:30"
-        },
-        {
-          "canal": "WIN SPORTS",
-          "oponente_id": "lineal_win_sports_02ebcd96",
-          "oponente_titulo": "Castanet vs Marsella Round of 64",
-          "oponente_hora": "08:30"
-        }
-      ],
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
       "id": "lineal_espn_2_ar_ec7f5c53",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -298,143 +238,6 @@
           "oponente_id": "lineal_espn_2_ar_06ffaa5d",
           "oponente_titulo": "Brighton and Hove Albion vs Ipswich Town",
           "oponente_hora": "08:50"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_teledeporte_c77ead71",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Copa del Mundo de Ciclocross UCI",
-      "torneo": "Copa del Mundo de Ciclocross UCI",
-      "categoria": "Ciclismo",
-      "tipo_evento": "circuito",
-      "equipo_local": "",
-      "equipo_visitante": "",
-      "subtitulo": "Élite Femenina",
-      "referencia": "Élite Femenina • Ciclismo Ciclo Cross Copa Del Mundo Prueba Elite Femenina",
-      "hora_utc": "2026-12-20T12:55:00Z",
-      "hora_local_producto": "07:55",
-      "duracion_min": 300,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "rtve_teledeporte_oficial"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "TELEDEPORTE FHD",
-          "id_xtream": "317023",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        },
-        {
-          "nombre": "TELEDEPORTE FHD (B)",
-          "id_xtream": "317022",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        }
-      ],
-      "canales_candidatos": [
-        "TELEDEPORTE"
-      ],
-      "texto_original_crudo": "CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE KOSIJDE (BÉLGICA)",
-      "titulo_original_crudo": "CICLISMO CICLO CROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE KOSIJDE (BÉLGICA)",
-      "conflictos_lineales": [
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_20e6ae05",
-          "oponente_titulo": "Atletismo Cross Internacional De Venta De Baños",
-          "oponente_hora": "06:25"
-        },
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_c48ecd11",
-          "oponente_titulo": "Balonmano Campeonato Europeo Femenino Por El 3º Puesto",
-          "oponente_hora": "09:10"
-        },
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_bc5e3e50",
-          "oponente_titulo": "Ciclismo Ciclo Cross Copa Del Mundo Prueba Elite Masculina",
-          "oponente_hora": "10:50"
-        }
-      ],
-      "ronda": "Élite Femenina",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_8d0c8ecc",
-      "canales_mencionados_fuente": [
-        "Disney+ Premium",
-        "ESPN 2"
-      ],
-      "agenda_id": "",
-      "titulo": "Rayo Vallecano vs Malaga",
-      "torneo": "Rayo Vallecano vs Málaga",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Rayo Vallecano",
-      "equipo_visitante": "Malaga",
-      "subtitulo": "Rayo Vallecano vs Málaga",
-      "referencia": "ESPN",
-      "hora_utc": "2026-12-20T13:00:00Z",
-      "hora_local_producto": "08:00",
-      "duracion_min": 130,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F140.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F728.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F535.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F140.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "10:00 Rayo Vallecano Málaga Disney+ Premium ESPN 2",
-      "titulo_original_crudo": "10:00 Rayo Vallecano Málaga Disney+ Premium ESPN 2",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_bf55c454",
-          "oponente_titulo": "Brentford vs Newcastle Utd.",
-          "oponente_hora": "07:20"
-        },
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_e3fb55d9",
-          "oponente_titulo": "Manchester City vs Hull City",
-          "oponente_hora": "09:50"
         }
       ],
       "fecha_confirmada": true,
@@ -681,71 +484,6 @@
           "oponente_id": "lineal_espn_2_ar_4763e43a",
           "oponente_titulo": "Arsenal vs Manchester Utd.",
           "oponente_hora": "11:20"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_2a2a9fa0",
-      "canales_mencionados_fuente": [
-        "Disney+ Premium",
-        "ESPN 2"
-      ],
-      "agenda_id": "",
-      "titulo": "Celta Vigo vs Atletico Madrid",
-      "torneo": "Celta vs At. Madrid",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Celta Vigo",
-      "equipo_visitante": "Atletico Madrid",
-      "subtitulo": "Celta vs At. Madrid",
-      "referencia": "ESPN",
-      "hora_utc": "2026-12-20T15:15:00Z",
-      "hora_local_producto": "10:15",
-      "duracion_min": 130,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F140.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F538.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F530.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F140.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "12:15 Celta At. Madrid Disney+ Premium ESPN 2",
-      "titulo_original_crudo": "12:15 Celta At. Madrid Disney+ Premium ESPN 2",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_e3fb55d9",
-          "oponente_titulo": "Manchester City vs Hull City",
-          "oponente_hora": "09:50"
-        },
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_1ccab8f4",
-          "oponente_titulo": "Liverpool vs Tottenham Hotspur",
-          "oponente_hora": "12:20"
         }
       ],
       "fecha_confirmada": true,
@@ -1442,17 +1180,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-20",
-    "total_agenda_maestra": 65,
+    "total_agenda_maestra": 58,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
     "fixtures_api_sports_hoy": 1308,
-    "eventos_lineales_inyectados": 50,
+    "eventos_lineales_inyectados": 40,
     "eventos_xtream_aprobados": 0,
     "eventos_contrastados_api": 12,
-    "eventos_sellados_boveda_inmutable": 23,
-    "eventos_descartados_stale": 15,
-    "total_eventos_publicados": 23,
-    "hora_actualizacion_utc": "2026-12-20T22:17:50Z"
+    "eventos_sellados_boveda_inmutable": 19,
+    "eventos_descartados_stale": 19,
+    "total_eventos_publicados": 19,
+    "hora_actualizacion_utc": "2026-12-21T03:16:38Z"
   }
 }
