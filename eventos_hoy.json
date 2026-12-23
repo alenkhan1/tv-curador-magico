@@ -1,10 +1,72 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-22T22:28:18Z",
+  "generado_utc": "2026-12-23T03:27:54Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-22",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
+    {
+      "id": "lineal_tnt_sports_e196048a",
+      "canales_mencionados_fuente": [
+        "NBA League Pass",
+        "HBO MAX",
+        "TNT Sports Premium",
+        "TNT"
+      ],
+      "agenda_id": "",
+      "titulo": "Golden State Warriors vs Dallas Mavericks",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Golden State Warriors",
+      "equipo_visitante": "Dallas Mavericks",
+      "subtitulo": "NBA",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-22T03:30:00Z",
+      "hora_local_producto": "22:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F141.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F138.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ARG | TNT SPORTS  FHD",
+          "id_xtream": "272070",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469063",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469071",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "TNT SPORTS"
+      ],
+      "texto_original_crudo": "00:30 NBA Liga Regular Golden State Warriors Dallas Mavericks NBA League Pass HBO MAX TNT Sports Premium TNT",
+      "titulo_original_crudo": "00:30 NBA Liga Regular Golden State Warriors Dallas Mavericks NBA League Pass HBO MAX TNT Sports Premium TNT",
+      "ronda": "",
+      "curado_integro": true
+    },
     {
       "id": "lineal_win_sports_e4e39903",
       "canales_mencionados_fuente": [],
@@ -792,59 +854,6 @@
       ],
       "texto_original_crudo": "07:00 - LES - Sevilla vs. Racing ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "07:00 - LES - Sevilla vs. Racing ▶️ EVENTOS DEL DIA  ▶️",
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_3_ar_1bc940c2",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Lyon vs Toulon",
-      "torneo": "Lyon vs. Toulon",
-      "categoria": "Rugby",
-      "tipo_evento": "duelo",
-      "equipo_local": "Lyon",
-      "equipo_visitante": "Toulon",
-      "subtitulo": "Lyon vs. Toulon",
-      "referencia": "Lyon vs. Toulon",
-      "hora_utc": "2026-12-22T12:00:00Z",
-      "hora_local_producto": "07:00",
-      "duracion_min": 150,
-      "logo_torneo": "",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F101.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F919.png&w=400&output=webp&trim=10",
-      "banner": "",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_3_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 3",
-          "id_xtream": "273609",
-          "canal_lineal": "ESPN 3 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 3 AR"
-      ],
-      "texto_original_crudo": "Lyon vs. Toulon. Fecha 12, Stade de Gerland. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
-      "titulo_original_crudo": "Lyon vs. Toulon. Fecha 12, Stade de Gerland. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_69e9ce55",
-          "oponente_titulo": "Fiorentina vs Bologna",
-          "oponente_hora": "09:00"
-        }
-      ],
       "ronda": "",
       "curado_integro": true
     },
@@ -4747,6 +4756,53 @@
       "ronda": ""
     },
     {
+      "id": "lineal_eurosport_1_94848313",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 1"
+      ],
+      "agenda_id": "",
+      "titulo": "Abierto Británico de Snooker",
+      "torneo": "T2026 | Mark Selby vs Jak Jones",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "T2026 | Mark Selby vs Jak Jones",
+      "hora_utc": "2026-12-23T02:00:00Z",
+      "hora_local_producto": "21:00",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "Abierto británico de snooker - T2026 | Mark Selby vs Jak Jones (03:00 a 05:00 EUROSPORT 1)",
+      "titulo_original_crudo": "Abierto británico de snooker - T2026 | Mark Selby vs Jak Jones (03:00 a 05:00 EUROSPORT 1)",
+      "ronda": "T2026",
+      "curado_integro": true
+    },
+    {
       "id": "lineal_espn_3_ar_357cb938",
       "canales_mencionados_fuente": [
         "ESPN 3",
@@ -4896,12 +4952,12 @@
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 546,
-    "eventos_lineales_inyectados": 35,
+    "eventos_lineales_inyectados": 36,
     "eventos_xtream_aprobados": 112,
     "eventos_contrastados_api": 4,
-    "eventos_sellados_boveda_inmutable": 75,
-    "eventos_descartados_stale": 87,
-    "total_eventos_publicados": 115,
-    "hora_actualizacion_utc": "2026-12-22T22:28:18Z"
+    "eventos_sellados_boveda_inmutable": 76,
+    "eventos_descartados_stale": 114,
+    "total_eventos_publicados": 116,
+    "hora_actualizacion_utc": "2026-12-23T03:27:54Z"
   }
 }
