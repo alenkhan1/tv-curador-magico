@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-23T22:27:56Z",
+  "generado_utc": "2026-12-24T03:27:31Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-23",
   "base_media": "http://miotv.cc:8080",
@@ -2503,12 +2503,6 @@
         {
           "nombre": "09:00 - EPL - Manchester City vs. Hull",
           "id_xtream": "518368"
-        },
-        {
-          "nombre": "ESPN 3",
-          "id_xtream": "273609",
-          "canal_lineal": "ESPN 3 AR",
-          "pais": "AR"
         }
       ],
       "canales_candidatos": [
@@ -3224,71 +3218,6 @@
       "texto_original_crudo": "13:00 - SB Halfpipe: Copper - Snowboard World Cup ▶️ EVENTOS DEL DIA  ▶️",
       "titulo_original_crudo": "13:00 - SB Halfpipe: Copper - Snowboard World Cup ▶️ EVENTOS DEL DIA  ▶️",
       "ronda": ""
-    },
-    {
-      "id": "lineal_teledeporte_805a3d85",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "U-22 Play-In 2ª Parte Casademont Zaragoza vs Obradoiro",
-      "torneo": "Liga",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "U-22 Play-In 2ª Parte Casademont Zaragoza",
-      "equipo_visitante": "Obradoiro",
-      "subtitulo": "Liga",
-      "referencia": "Liga",
-      "hora_utc": "2026-12-23T18:40:00Z",
-      "hora_local_producto": "13:40",
-      "duracion_min": 150,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F1173.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2337.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "rtve_teledeporte_oficial"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "TELEDEPORTE FHD",
-          "id_xtream": "317023",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        },
-        {
-          "nombre": "TELEDEPORTE FHD (B)",
-          "id_xtream": "317022",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        }
-      ],
-      "canales_candidatos": [
-        "TELEDEPORTE"
-      ],
-      "texto_original_crudo": "BALONCESTO LIGA U-22 PLAY-IN 2ª PARTE CASADEMONT ZARAGOZA – OBRADOIRO DESDE ZARAGOZA",
-      "titulo_original_crudo": "BALONCESTO LIGA U-22 PLAY-IN 2ª PARTE CASADEMONT ZARAGOZA – OBRADOIRO DESDE ZARAGOZA",
-      "conflictos_lineales": [
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_768a9b92",
-          "oponente_titulo": "Baloncesto Champions League Bni Penlink Herzliya vs. Asisa Joventut",
-          "oponente_hora": "11:40"
-        },
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_a9e818f2",
-          "oponente_titulo": "Baloncesto Champions League Unicaja vs. Bc Juventus Utena",
-          "oponente_hora": "14:25"
-        }
-      ],
-      "ronda": "",
-      "curado_integro": true
     },
     {
       "id": "xtream_80356814",
@@ -4666,6 +4595,53 @@
       "ronda": ""
     },
     {
+      "id": "lineal_eurosport_1_f98dfc06",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 1"
+      ],
+      "agenda_id": "",
+      "titulo": "Abierto de Irlanda del Norte de Snooker",
+      "torneo": "T2026 | Kyren Wilson vs Jak Jones",
+      "categoria": "Snooker",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "T2026",
+      "referencia": "T2026 | Kyren Wilson vs Jak Jones",
+      "hora_utc": "2026-12-24T02:00:00Z",
+      "hora_local_producto": "21:00",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "sincroguia_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "Abierto de Irlanda del Norte de snooker - T2026 | Kyren Wilson vs Jak Jones (03:00 a 05:00 EUROSPORT 1)",
+      "titulo_original_crudo": "Abierto de Irlanda del Norte de snooker - T2026 | Kyren Wilson vs Jak Jones (03:00 a 05:00 EUROSPORT 1)",
+      "ronda": "T2026",
+      "curado_integro": true
+    },
+    {
       "id": "lineal_win_sports_1193a9f0",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -4760,17 +4736,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-23",
-    "total_agenda_maestra": 35,
+    "total_agenda_maestra": 31,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": true,
     "lista_xtream_actualizada_hoy": true,
     "fixtures_api_sports_hoy": 464,
-    "eventos_lineales_inyectados": 28,
+    "eventos_lineales_inyectados": 27,
     "eventos_xtream_aprobados": 112,
     "eventos_contrastados_api": 2,
     "eventos_sellados_boveda_inmutable": 74,
-    "eventos_descartados_stale": 89,
+    "eventos_descartados_stale": 113,
     "total_eventos_publicados": 112,
-    "hora_actualizacion_utc": "2026-12-23T22:27:56Z"
+    "hora_actualizacion_utc": "2026-12-24T03:27:31Z"
   }
 }
