@@ -1,10 +1,62 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-25T05:18:19Z",
+  "generado_utc": "2026-12-25T22:17:32Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-25",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
+    {
+      "id": "lineal_espn_ar_763d670e",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Golden State Warriors vs. Denver Nuggets",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Golden State Warriors",
+      "equipo_visitante": "Denver Nuggets",
+      "subtitulo": "NBA",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-25T03:30:00Z",
+      "hora_local_producto": "22:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F139.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F141.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273604",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273605",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN AR"
+      ],
+      "texto_original_crudo": "Denver Nuggets vs. Golden State Warriors. Temporada regular, Chase Center. Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo",
+      "titulo_original_crudo": "Denver Nuggets vs. Golden State Warriors. Temporada regular, Chase Center. Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
     {
       "id": "lineal_eurosport_1_9944f112",
       "canales_mencionados_fuente": [
@@ -267,17 +319,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-25",
-    "total_agenda_maestra": 31,
+    "total_agenda_maestra": 30,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
     "fixtures_api_sports_hoy": 183,
-    "eventos_lineales_inyectados": 27,
+    "eventos_lineales_inyectados": 25,
     "eventos_xtream_aprobados": 0,
     "eventos_contrastados_api": 3,
-    "eventos_sellados_boveda_inmutable": 5,
-    "eventos_descartados_stale": 19,
-    "total_eventos_publicados": 5,
-    "hora_actualizacion_utc": "2026-12-25T05:18:19Z"
+    "eventos_sellados_boveda_inmutable": 6,
+    "eventos_descartados_stale": 35,
+    "total_eventos_publicados": 6,
+    "hora_actualizacion_utc": "2026-12-25T22:17:32Z"
   }
 }
