@@ -1,28 +1,315 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-26T03:16:12Z",
+  "generado_utc": "2026-12-26T05:18:36Z",
   "zona_horaria_producto": "America/Bogota",
-  "fecha_local_producto": "2026-12-25",
+  "fecha_local_producto": "2026-12-26",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
     {
-      "id": "lineal_espn_ar_763d670e",
-      "canales_mencionados_fuente": [],
+      "id": "lineal_espn_2_ar_b7677a96",
+      "canales_mencionados_fuente": [
+        "Disney+ Premium",
+        "NBA League Pass",
+        "ESPN 2"
+      ],
       "agenda_id": "",
-      "titulo": "Golden State Warriors vs. Denver Nuggets",
+      "titulo": "Golden State Warriors vs Denver Nuggets",
       "torneo": "NBA",
       "categoria": "Baloncesto",
       "tipo_evento": "duelo",
       "equipo_local": "Golden State Warriors",
       "equipo_visitante": "Denver Nuggets",
       "subtitulo": "NBA",
-      "referencia": "Temporada Regular",
-      "hora_utc": "2026-12-25T03:30:00Z",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-26T03:30:00.000Z",
       "hora_local_producto": "22:30",
       "duracion_min": 150,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F139.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F141.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F0%2F01%2FGolden_State_Warriors_logo.svg&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F7%2F76%2FDenver_Nuggets.svg&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "00:30 NBA Liga Regular Golden State Warriors Denver Nuggets Disney+ Premium NBA League Pass ESPN 2",
+      "titulo_original_crudo": "00:30 NBA Liga Regular Golden State Warriors Denver Nuggets Disney+ Premium NBA League Pass ESPN 2",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_0161156a",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 1"
+      ],
+      "agenda_id": "",
+      "titulo": "UCI Cyclo-cross World Cup",
+      "torneo": "UCI Cyclo-cross World Cup",
+      "categoria": "Ciclismo",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Élite Femenina",
+      "referencia": "Élite Femenina • Ciclismo Ciclocross Copa Del Mundo Prueba Elite Femenina",
+      "hora_utc": "2026-12-26T12:25:00Z",
+      "hora_local_producto": "07:25",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial",
+        "mundodeportivo_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE",
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GAVERE (BÉLGICA)",
+      "titulo_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GAVERE (BÉLGICA)",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_07e89219",
+          "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Masculina",
+          "oponente_hora": "08:55"
+        }
+      ],
+      "ronda": "Élite Femenina",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_2_ar_350216b5",
+      "canales_mencionados_fuente": [
+        "DAZN (Ver en directo)",
+        "Disney+ Premium",
+        "ESPN 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Indianapolis Colts vs Cincinnati Bengals",
+      "torneo": "NFL",
+      "categoria": "Fútbol Americano",
+      "tipo_evento": "duelo",
+      "equipo_local": "Indianapolis Colts",
+      "equipo_visitante": "Cincinnati Bengals",
+      "subtitulo": "NFL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-26T21:30:00Z",
+      "hora_local_producto": "16:30",
+      "duracion_min": 240,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F21.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F10.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "18:30 NFL Liga Regular Indianápolis Colts Cincinnati Bengals DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "titulo_original_crudo": "18:30 NFL Liga Regular Indianápolis Colts Cincinnati Bengals DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 2 AR",
+          "oponente_id": "lineal_espn_2_ar_6d0e05c9",
+          "oponente_titulo": "Minnesota Vikings vs Washington Commanders",
+          "oponente_hora": "20:00"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_win_sports_b08834ba",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Coordinadora Pádel Tour",
+      "torneo": "Coordinadora Pádel Tour",
+      "categoria": "Pádel",
+      "tipo_evento": "circuito",
+      "equipo_local": "Coordinadora Pádel Tour",
+      "equipo_visitante": "Final",
+      "subtitulo": "Final",
+      "referencia": "Final • Coordinadora Pádel Tour",
+      "hora_utc": "2026-12-26T23:30:00Z",
+      "hora_local_producto": "18:30",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_padel.png",
+      "logo_local": "",
+      "logo_visitante": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_padel.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_win_sports"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "Win Sports (1080p)",
+          "id_xtream": "429171",
+          "canal_lineal": "WIN SPORTS",
+          "pais": "CO"
+        }
+      ],
+      "canales_candidatos": [
+        "WIN SPORTS"
+      ],
+      "texto_original_crudo": "Final. Coordinadora Pádel Tour. ¡Prepárate para vivir la emoción del pádel como nunca antes y únete a nosotros en esta aventura para elevar el pádel al siguiente nivel! Una reunión de los grandes de la disciplina en Colombia para elevar el deporte aficionado",
+      "titulo_original_crudo": "Final. Coordinadora Pádel Tour. ¡Prepárate para vivir la emoción del pádel como nunca antes y únete a nosotros en esta aventura para elevar el pádel al siguiente nivel! Una reunión de los grandes de la disciplina en Colombia para elevar el deporte aficionado",
+      "ronda": "Final",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_2_ar_6d0e05c9",
+      "canales_mencionados_fuente": [
+        "DAZN (Ver en directo)",
+        "Disney+ Premium",
+        "ESPN 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Minnesota Vikings vs Washington Commanders",
+      "torneo": "NFL",
+      "categoria": "Fútbol Americano",
+      "tipo_evento": "duelo",
+      "equipo_local": "Minnesota Vikings",
+      "equipo_visitante": "Washington Commanders",
+      "subtitulo": "NFL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-27T01:00:00Z",
+      "hora_local_producto": "20:00",
+      "duracion_min": 360,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F32.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F18.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "22:00 NFL Liga Regular Minnesota Vikings Washington Commanders DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "titulo_original_crudo": "22:00 NFL Liga Regular Minnesota Vikings Washington Commanders DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 2 AR",
+          "oponente_id": "lineal_espn_2_ar_350216b5",
+          "oponente_titulo": "Indianápolis Colts vs Cincinnati Bengals",
+          "oponente_hora": "16:30"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_ar_31ee8c93",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Minnesota Timberwolves vs. Oklahoma City Thunder",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Minnesota Timberwolves",
+      "equipo_visitante": "Oklahoma City Thunder",
+      "subtitulo": "NBA",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-27T01:00:00Z",
+      "hora_local_producto": "20:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F152.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F149.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
       "tier": 2,
       "origen": "inyector_lineal",
@@ -51,285 +338,26 @@
       "canales_candidatos": [
         "ESPN AR"
       ],
-      "texto_original_crudo": "Denver Nuggets vs. Golden State Warriors. Temporada regular, Chase Center. Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo",
-      "titulo_original_crudo": "Denver Nuggets vs. Golden State Warriors. Temporada regular, Chase Center. Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo",
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_eurosport_1_9944f112",
-      "canales_mencionados_fuente": [
-        "EUROSPORT 1"
-      ],
-      "agenda_id": "",
-      "titulo": "Telenet Superprestige",
-      "torneo": "Telenet Superprestige",
-      "categoria": "Ciclismo",
-      "tipo_evento": "circuito",
-      "equipo_local": "",
-      "equipo_visitante": "",
-      "subtitulo": "Ciclocross",
-      "referencia": "Ciclocross • Telenet Superprestige",
-      "hora_utc": "2026-12-25T12:35:00Z",
-      "hora_local_producto": "07:35",
-      "duracion_min": 100,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mundodeportivo_eurosport_1"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "EUROSPORT 1 FHD",
-          "id_xtream": "317038",
-          "canal_lineal": "EUROSPORT 1",
-          "pais": "ES"
-        }
-      ],
-      "canales_candidatos": [
-        "EUROSPORT 1"
-      ],
-      "texto_original_crudo": "Telenet Superprestige (13:35 EUROSPORT 1)",
-      "titulo_original_crudo": "Telenet Superprestige (13:35 EUROSPORT 1)",
-      "conflictos_lineales": [
-        {
-          "canal": "EUROSPORT 1",
-          "oponente_id": "lineal_eurosport_1_ece48e59",
-          "oponente_titulo": "Telenet Superprestige",
-          "oponente_hora": "09:05"
-        }
-      ],
-      "ronda": "Ciclocross",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_f9bd27e5",
-      "canales_mencionados_fuente": [
-        "Disney+ Premium",
-        "NBA League Pass",
-        "ESPN 2"
-      ],
-      "agenda_id": "",
-      "titulo": "New York Knicks vs San Antonio Spurs",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "New York Knicks",
-      "equipo_visitante": "San Antonio Spurs",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
-      "hora_utc": "2026-12-25T17:00:00Z",
-      "hora_local_producto": "12:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F151.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F158.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "14:00 NBA Liga Regular New York Knicks San Antonio Spurs Disney+ Premium NBA League Pass ESPN 2",
-      "titulo_original_crudo": "14:00 NBA Liga Regular New York Knicks San Antonio Spurs Disney+ Premium NBA League Pass ESPN 2",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_32eb2c68",
-      "canales_mencionados_fuente": [
-        "Disney+ Premium",
-        "NBA League Pass",
-        "ESPN 2"
-      ],
-      "agenda_id": "",
-      "titulo": "Boston Celtics vs Miami Heat",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Boston Celtics",
-      "equipo_visitante": "Miami Heat",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
-      "hora_utc": "2026-12-25T19:30:00Z",
-      "hora_local_producto": "14:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F133.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F147.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "16:30 NBA Liga Regular Boston Celtics Miami Heat Disney+ Premium NBA League Pass ESPN 2",
-      "titulo_original_crudo": "16:30 NBA Liga Regular Boston Celtics Miami Heat Disney+ Premium NBA League Pass ESPN 2",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_0854f25e",
-      "canales_mencionados_fuente": [
-        "Disney+ Premium",
-        "NBA League Pass",
-        "ESPN 2"
-      ],
-      "agenda_id": "",
-      "titulo": "Los Angeles Lakers vs Philadelphia 76ers",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Los Angeles Lakers",
-      "equipo_visitante": "Philadelphia 76ers",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
-      "hora_utc": "2026-12-25T22:00:00Z",
-      "hora_local_producto": "17:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F145.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F154.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "19:00 NBA Liga Regular Los Angeles Lakers Philadelphia 76ers Disney+ Premium NBA League Pass ESPN 2",
-      "titulo_original_crudo": "19:00 NBA Liga Regular Los Angeles Lakers Philadelphia 76ers Disney+ Premium NBA League Pass ESPN 2",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_3323cedf",
-      "canales_mencionados_fuente": [
-        "Disney+ Premium",
-        "NBA League Pass",
-        "ESPN 2"
-      ],
-      "agenda_id": "",
-      "titulo": "Minnesota Timberwolves vs. Oklahoma City Thunder",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Minnesota Timberwolves",
-      "equipo_visitante": "Oklahoma City Thunder",
-      "subtitulo": "NBA",
-      "referencia": "Liga Regular",
-      "hora_utc": "2026-12-26T01:00:00Z",
-      "hora_local_producto": "20:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F149.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F2059.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "22:00 NBA Liga Regular Minnesota Timberwolves Oklahoma C. Thunder Disney+ Premium NBA League Pass ESPN 2",
-      "titulo_original_crudo": "22:00 NBA Liga Regular Minnesota Timberwolves Oklahoma C. Thunder Disney+ Premium NBA League Pass ESPN 2",
+      "texto_original_crudo": "Oklahoma City Thunder vs. Minnesota Timberwolves. Temporada regular, Target Center. Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo",
+      "titulo_original_crudo": "Oklahoma City Thunder vs. Minnesota Timberwolves. Temporada regular, Target Center. Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo",
       "ronda": "",
       "auditado_agy": true,
       "curado_integro": true
     }
   ],
   "metricas": {
-    "fecha_local_producto": "2026-12-25",
-    "total_agenda_maestra": 29,
+    "fecha_local_producto": "2026-12-26",
+    "total_agenda_maestra": 43,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
-    "fixtures_api_sports_hoy": 183,
-    "eventos_lineales_inyectados": 12,
+    "fixtures_api_sports_hoy": 673,
+    "eventos_lineales_inyectados": 30,
     "eventos_xtream_aprobados": 0,
     "eventos_contrastados_api": 3,
     "eventos_sellados_boveda_inmutable": 6,
-    "eventos_descartados_stale": 41,
+    "eventos_descartados_stale": 20,
     "total_eventos_publicados": 6,
-    "hora_actualizacion_utc": "2026-12-26T03:16:12Z"
+    "hora_actualizacion_utc": "2026-12-26T05:18:36Z"
   }
 }
