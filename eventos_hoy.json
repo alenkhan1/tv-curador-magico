@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-26T22:18:35Z",
+  "generado_utc": "2026-12-27T03:16:37Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-26",
   "base_media": "http://miotv.cc:8080",
@@ -313,66 +313,6 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_espn_2_ar_350216b5",
-      "canales_mencionados_fuente": [
-        "DAZN (Ver en directo)",
-        "Disney+ Premium",
-        "ESPN 2"
-      ],
-      "agenda_id": "",
-      "titulo": "Indianapolis Colts vs Cincinnati Bengals",
-      "torneo": "NFL",
-      "categoria": "Fútbol Americano",
-      "tipo_evento": "duelo",
-      "equipo_local": "Indianapolis Colts",
-      "equipo_visitante": "Cincinnati Bengals",
-      "subtitulo": "NFL",
-      "referencia": "Temporada Regular",
-      "hora_utc": "2026-12-26T21:30:00Z",
-      "hora_local_producto": "16:30",
-      "duracion_min": 240,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F21.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F10.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "18:30 NFL Liga Regular Indianápolis Colts Cincinnati Bengals DAZN (Ver en directo) Disney+ Premium ESPN 2",
-      "titulo_original_crudo": "18:30 NFL Liga Regular Indianápolis Colts Cincinnati Bengals DAZN (Ver en directo) Disney+ Premium ESPN 2",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_6d0e05c9",
-          "oponente_titulo": "Minnesota Vikings vs Washington Commanders",
-          "oponente_hora": "20:00"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
       "id": "lineal_win_sports_b08834ba",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -533,17 +473,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-26",
-    "total_agenda_maestra": 49,
+    "total_agenda_maestra": 44,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
     "fixtures_api_sports_hoy": 673,
-    "eventos_lineales_inyectados": 36,
+    "eventos_lineales_inyectados": 12,
     "eventos_xtream_aprobados": 0,
     "eventos_contrastados_api": 6,
-    "eventos_sellados_boveda_inmutable": 9,
-    "eventos_descartados_stale": 44,
-    "total_eventos_publicados": 9,
-    "hora_actualizacion_utc": "2026-12-26T22:18:35Z"
+    "eventos_sellados_boveda_inmutable": 8,
+    "eventos_descartados_stale": 47,
+    "total_eventos_publicados": 8,
+    "hora_actualizacion_utc": "2026-12-27T03:16:37Z"
   }
 }
