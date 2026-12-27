@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-27T05:20:21Z",
+  "generado_utc": "2026-12-27T22:18:05Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-27",
   "base_media": "http://miotv.cc:8080",
@@ -115,6 +115,134 @@
           "oponente_id": "lineal_eurosport_1_6f451331",
           "oponente_titulo": "UCI Cyclo-cross World Cup",
           "oponente_hora": "09:00"
+        }
+      ],
+      "ronda": "Carrera",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_ar_c251558f",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Section Paloise vs Clermont",
+      "torneo": "Section Paloise vs. Clermont",
+      "categoria": "Rugby",
+      "tipo_evento": "duelo",
+      "equipo_local": "Section Paloise",
+      "equipo_visitante": "Clermont",
+      "subtitulo": "Section Paloise vs. Clermont",
+      "referencia": "Jornada",
+      "hora_utc": "2026-12-27T13:00:00Z",
+      "hora_local_producto": "08:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fleagues%2F16.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F105.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F99.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fleagues%2F16.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273604",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273605",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN AR"
+      ],
+      "texto_original_crudo": "Section Paloise vs. Clermont. Fecha 13, Stade du Hameau. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
+      "titulo_original_crudo": "Section Paloise vs. Clermont. Fecha 13, Stade du Hameau. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN AR",
+          "oponente_id": "lineal_espn_ar_6c97bb30",
+          "oponente_titulo": "Hull City vs Liverpool",
+          "oponente_hora": "05:55"
+        },
+        {
+          "canal": "ESPN AR",
+          "oponente_id": "lineal_espn_ar_6d20e2db",
+          "oponente_titulo": "Vannes vs La Rochelle",
+          "oponente_hora": "09:55"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_a97c0d33",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Copa del Mundo de Ciclocross UCI",
+      "torneo": "Copa del Mundo de Ciclocross UCI",
+      "categoria": "Ciclismo",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Carrera",
+      "referencia": "Carrera • Ciclismo Ciclocross Copa Del Mundo Prueba Elite Masculina",
+      "hora_utc": "2026-12-27T13:55:00Z",
+      "hora_local_producto": "08:55",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE"
+      ],
+      "texto_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE NAMUR (BÉLGICA)",
+      "titulo_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE NAMUR (BÉLGICA)",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_33ce7dd5",
+          "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Femenina",
+          "oponente_hora": "07:25"
         }
       ],
       "ronda": "Carrera",
@@ -246,6 +374,66 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_espn_2_ar_0ea64d86",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Manchester United vs. Nottingham Forest",
+      "torneo": "Premier League",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Manchester United",
+      "equipo_visitante": "Nottingham Forest",
+      "subtitulo": "Premier League",
+      "referencia": "Jornada",
+      "hora_utc": "2026-12-27T16:20:00Z",
+      "hora_local_producto": "11:20",
+      "duracion_min": 155,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_league.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fxzqdr11517660252.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F19746.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_league.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_2_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "Manchester Utd. vs. Nottingham Forest. Fecha 17, Old Trafford. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "titulo_original_crudo": "Manchester Utd. vs. Nottingham Forest. Fecha 17, Old Trafford. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 2 AR",
+          "oponente_id": "lineal_espn_2_ar_15bfea82",
+          "oponente_titulo": "Coventry City vs Chelsea",
+          "oponente_hora": "08:50"
+        },
+        {
+          "canal": "ESPN 2 AR",
+          "oponente_id": "lineal_espn_2_ar_a57d0753",
+          "oponente_titulo": "Crystal Palace vs Arsenal",
+          "oponente_hora": "13:50"
+        }
+      ],
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_teledeporte_755ac72f",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -304,21 +492,252 @@
       "ronda": "",
       "auditado_agy": true,
       "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_22bb1081",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Barça vs. Inter JP Financial",
+      "torneo": "Primera División de Fútbol Sala",
+      "categoria": "Fútbol Sala",
+      "tipo_evento": "duelo",
+      "equipo_local": "Barça",
+      "equipo_visitante": "Inter JP Financial",
+      "subtitulo": "Primera División de Fútbol Sala • 14ª Jornada",
+      "referencia": "Jornada",
+      "hora_utc": "2026-12-27T17:00:00Z",
+      "hora_local_producto": "12:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F370.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F4888.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F505.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F370.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE"
+      ],
+      "texto_original_crudo": "FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 14ª JORNADA BARÇA – INTER JP FINANCIAL DESDE SANTA COLOMA DE GRAMANET (BARCELONA)",
+      "titulo_original_crudo": "FÚTBOL SALA PRIMERA DIVISIÓN DE FÚTBOL SALA MASCULINO 14ª JORNADA BARÇA – INTER JP FINANCIAL DESDE SANTA COLOMA DE GRAMANET (BARCELONA)",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_755ac72f",
+          "oponente_titulo": "Futures 1ª Ronda Juventus Fc vs. Villareal Cf",
+          "oponente_hora": "11:25"
+        },
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_58b83ce2",
+          "oponente_titulo": "Fútbol Torneo Internacional Laliga Futures 1ª Ronda",
+          "oponente_hora": "13:55"
+        }
+      ],
+      "ronda": "14ª Jornada",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_2_ar_a57d0753",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Crystal Palace vs Arsenal",
+      "torneo": "Crystal Palace vs. Arsenal",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Crystal Palace",
+      "equipo_visitante": "Arsenal",
+      "subtitulo": "Crystal Palace vs. Arsenal",
+      "referencia": "Jornada",
+      "hora_utc": "2026-12-27T19:00:00Z",
+      "hora_local_producto": "14:00",
+      "duracion_min": 160,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F52.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F42.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_2_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "Crystal Palace vs. Arsenal. Fecha 17, Selhurst Park. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "titulo_original_crudo": "Crystal Palace vs. Arsenal. Fecha 17, Selhurst Park. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 2 AR",
+          "oponente_id": "lineal_espn_2_ar_0ea64d86",
+          "oponente_titulo": "Manchester Utd. vs Nottingham Forest",
+          "oponente_hora": "11:20"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_tyc_sports_9999ea0d",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Olímpico vs. Quimsa",
+      "torneo": "Liga Nacional de Básquet",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Olímpico",
+      "equipo_visitante": "Quimsa",
+      "subtitulo": "Liga Nacional de Básquet",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-28T01:00:00Z",
+      "hora_local_producto": "20:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F292.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F295.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_tyc_sports"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TYC SPORTS HD",
+          "id_xtream": "187371",
+          "canal_lineal": "TYC SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "TyC Sports Latin America (1080p)",
+          "id_xtream": "429165",
+          "canal_lineal": "TYC SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "TyC Sports USA",
+          "id_xtream": "429166",
+          "canal_lineal": "TYC SPORTS",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "TYC SPORTS"
+      ],
+      "texto_original_crudo": "Olímpico vs. Quimsa. Temporada regular, Estadio Vicente Rosales. Vive los partidos de la 43º edición de la Liga Nacional de Básquet, la máxima división nacional de básquet por clubes de Argentina. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos presentes",
+      "titulo_original_crudo": "Olímpico vs. Quimsa. Temporada regular, Estadio Vicente Rosales. Vive los partidos de la 43º edición de la Liga Nacional de Básquet, la máxima división nacional de básquet por clubes de Argentina. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos presentes",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_2_ar_e6ecf2a8",
+      "canales_mencionados_fuente": [
+        "DAZN (Ver en directo)",
+        "Disney+ Premium",
+        "ESPN 2"
+      ],
+      "agenda_id": "",
+      "titulo": "Dallas Cowboys vs Jacksonville Jaguars",
+      "torneo": "NFL",
+      "categoria": "Fútbol Americano",
+      "tipo_evento": "duelo",
+      "equipo_local": "Dallas Cowboys",
+      "equipo_visitante": "Jacksonville Jaguars",
+      "subtitulo": "NFL",
+      "referencia": "NFL",
+      "hora_utc": "2026-12-28T01:20:00Z",
+      "hora_local_producto": "20:20",
+      "duracion_min": 240,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F29.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F2.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 2",
+          "id_xtream": "273606",
+          "canal_lineal": "ESPN 2 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 2 AR"
+      ],
+      "texto_original_crudo": "22:20 NFL Liga Regular Dallas Cowboys Jacksonville Jaguars DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "titulo_original_crudo": "22:20 NFL Liga Regular Dallas Cowboys Jacksonville Jaguars DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
     }
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-27",
-    "total_agenda_maestra": 57,
+    "total_agenda_maestra": 48,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
     "fixtures_api_sports_hoy": 565,
-    "eventos_lineales_inyectados": 37,
+    "eventos_lineales_inyectados": 33,
     "eventos_xtream_aprobados": 0,
-    "eventos_contrastados_api": 2,
-    "eventos_sellados_boveda_inmutable": 5,
-    "eventos_descartados_stale": 27,
-    "total_eventos_publicados": 5,
-    "hora_actualizacion_utc": "2026-12-27T05:20:21Z"
+    "eventos_contrastados_api": 5,
+    "eventos_sellados_boveda_inmutable": 12,
+    "eventos_descartados_stale": 42,
+    "total_eventos_publicados": 12,
+    "hora_actualizacion_utc": "2026-12-27T22:18:05Z"
   }
 }
