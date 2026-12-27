@@ -1,76 +1,23 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-27T03:16:37Z",
+  "generado_utc": "2026-12-27T05:20:21Z",
   "zona_horaria_producto": "America/Bogota",
-  "fecha_local_producto": "2026-12-26",
+  "fecha_local_producto": "2026-12-27",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
     {
-      "id": "lineal_espn_2_ar_b7677a96",
-      "canales_mencionados_fuente": [
-        "Disney+ Premium",
-        "NBA League Pass",
-        "ESPN 2"
-      ],
+      "id": "lineal_teledeporte_33ce7dd5",
+      "canales_mencionados_fuente": [],
       "agenda_id": "",
-      "titulo": "Golden State Warriors vs Denver Nuggets",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Golden State Warriors",
-      "equipo_visitante": "Denver Nuggets",
-      "subtitulo": "NBA",
-      "referencia": "NBA",
-      "hora_utc": "2026-12-26T03:30:00.000Z",
-      "hora_local_producto": "22:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F0%2F01%2FGolden_State_Warriors_logo.svg&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F7%2F76%2FDenver_Nuggets.svg&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 1,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "00:30 NBA Liga Regular Golden State Warriors Denver Nuggets Disney+ Premium NBA League Pass ESPN 2",
-      "titulo_original_crudo": "00:30 NBA Liga Regular Golden State Warriors Denver Nuggets Disney+ Premium NBA League Pass ESPN 2",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_teledeporte_0161156a",
-      "canales_mencionados_fuente": [
-        "EUROSPORT 1"
-      ],
-      "agenda_id": "",
-      "titulo": "UCI Cyclo-cross World Cup",
-      "torneo": "UCI Cyclo-cross World Cup",
+      "titulo": "Copa del Mundo de Ciclocross",
+      "torneo": "Copa del Mundo de Ciclocross",
       "categoria": "Ciclismo",
       "tipo_evento": "circuito",
       "equipo_local": "",
       "equipo_visitante": "",
       "subtitulo": "Élite Femenina",
       "referencia": "Élite Femenina • Ciclismo Ciclocross Copa Del Mundo Prueba Elite Femenina",
-      "hora_utc": "2026-12-26T12:25:00Z",
+      "hora_utc": "2026-12-27T12:25:00Z",
       "hora_local_producto": "07:25",
       "duracion_min": 300,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
@@ -81,8 +28,7 @@
       "origen": "inyector_lineal",
       "origenes": [
         "inyector_lineal",
-        "rtve_teledeporte_oficial",
-        "mundodeportivo_eurosport_1"
+        "rtve_teledeporte_oficial"
       ],
       "estado": "confirmado",
       "estado_evento": "confirmado",
@@ -100,24 +46,17 @@
           "id_xtream": "317022",
           "canal_lineal": "TELEDEPORTE",
           "pais": "ES"
-        },
-        {
-          "nombre": "EUROSPORT 1 FHD",
-          "id_xtream": "317038",
-          "canal_lineal": "EUROSPORT 1",
-          "pais": "ES"
         }
       ],
       "canales_candidatos": [
-        "TELEDEPORTE",
-        "EUROSPORT 1"
+        "TELEDEPORTE"
       ],
-      "texto_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GAVERE (BÉLGICA)",
-      "titulo_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE GAVERE (BÉLGICA)",
+      "texto_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE NAMUR (BÉLGICA)",
+      "titulo_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE NAMUR (BÉLGICA)",
       "conflictos_lineales": [
         {
           "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_07e89219",
+          "oponente_id": "lineal_teledeporte_a97c0d33",
           "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Masculina",
           "oponente_hora": "08:55"
         }
@@ -127,260 +66,142 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_espn_2_ar_e4193ffc",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Everton vs Sunderland",
-      "torneo": "Everton vs. Sunderland",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Everton",
-      "equipo_visitante": "Sunderland",
-      "subtitulo": "Everton vs. Sunderland",
-      "referencia": "Fecha",
-      "hora_utc": "2026-12-26T15:00:00Z",
-      "hora_local_producto": "10:00",
-      "duracion_min": 155,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F45.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F746.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_2_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "Everton vs. Sunderland. Fecha 17, Hill Dickinson Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "titulo_original_crudo": "Everton vs. Sunderland. Fecha 17, Hill Dickinson Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_6ca6f6a0",
-          "oponente_titulo": "Aston Villa vs Leeds Utd.",
-          "oponente_hora": "07:20"
-        },
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_a44f3197",
-          "oponente_titulo": "Hull City vs Liverpool",
-          "oponente_hora": "12:20"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_a44f3197",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Hull City vs Liverpool",
-      "torneo": "Hull City vs. Liverpool",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Hull City",
-      "equipo_visitante": "Liverpool",
-      "subtitulo": "Hull City vs. Liverpool",
-      "referencia": "Fecha",
-      "hora_utc": "2026-12-26T17:30:00Z",
-      "hora_local_producto": "12:30",
-      "duracion_min": 155,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F64.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F40.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_2_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "Hull City vs. Liverpool. Fecha 17, MKM Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "titulo_original_crudo": "Hull City vs. Liverpool. Fecha 17, MKM Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_e4193ffc",
-          "oponente_titulo": "Everton vs Sunderland",
-          "oponente_hora": "09:50"
-        },
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_e60c6d3a",
-          "oponente_titulo": "Newcastle Utd. vs Manchester City",
-          "oponente_hora": "14:50"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_e60c6d3a",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Newcastle vs Manchester City",
-      "torneo": "Newcastle Utd. vs. Manchester City",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Newcastle",
-      "equipo_visitante": "Manchester City",
-      "subtitulo": "Newcastle Utd. vs. Manchester City",
-      "referencia": "Fecha",
-      "hora_utc": "2026-12-26T20:00:00Z",
-      "hora_local_producto": "15:00",
-      "duracion_min": 160,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F34.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F50.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_2_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "Newcastle Utd. vs. Manchester City. Fecha 17, St James' Park. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "titulo_original_crudo": "Newcastle Utd. vs. Manchester City. Fecha 17, St James' Park. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_350216b5",
-          "oponente_titulo": "Indianápolis Colts vs Cincinnati Bengals",
-          "oponente_hora": "16:30"
-        },
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_a44f3197",
-          "oponente_titulo": "Hull City vs Liverpool",
-          "oponente_hora": "12:20"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_win_sports_b08834ba",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Coordinadora Pádel Tour",
-      "torneo": "Coordinadora Pádel Tour",
-      "categoria": "Pádel",
-      "tipo_evento": "circuito",
-      "equipo_local": "Coordinadora Pádel Tour",
-      "equipo_visitante": "Final",
-      "subtitulo": "Final",
-      "referencia": "Final • Coordinadora Pádel Tour",
-      "hora_utc": "2026-12-26T23:30:00Z",
-      "hora_local_producto": "18:30",
-      "duracion_min": 300,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_padel.png",
-      "logo_local": "",
-      "logo_visitante": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/wst.png",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_padel.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_win_sports"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "Win Sports (1080p)",
-          "id_xtream": "429171",
-          "canal_lineal": "WIN SPORTS",
-          "pais": "CO"
-        }
-      ],
-      "canales_candidatos": [
-        "WIN SPORTS"
-      ],
-      "texto_original_crudo": "Final. Coordinadora Pádel Tour. ¡Prepárate para vivir la emoción del pádel como nunca antes y únete a nosotros en esta aventura para elevar el pádel al siguiente nivel! Una reunión de los grandes de la disciplina en Colombia para elevar el deporte aficionado",
-      "titulo_original_crudo": "Final. Coordinadora Pádel Tour. ¡Prepárate para vivir la emoción del pádel como nunca antes y únete a nosotros en esta aventura para elevar el pádel al siguiente nivel! Una reunión de los grandes de la disciplina en Colombia para elevar el deporte aficionado",
-      "ronda": "Final",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_6d0e05c9",
+      "id": "lineal_eurosport_1_a57864fc",
       "canales_mencionados_fuente": [
-        "DAZN (Ver en directo)",
-        "Disney+ Premium",
-        "ESPN 2"
+        "EUROSPORT 1"
       ],
       "agenda_id": "",
-      "titulo": "Minnesota Vikings vs Washington Commanders",
-      "torneo": "NFL",
-      "categoria": "Fútbol Americano",
+      "titulo": "UCI Cyclo-cross World Cup",
+      "torneo": "UCI Cyclo-cross World Cup",
+      "categoria": "Ciclismo",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Carrera",
+      "referencia": "Carrera • UCI Cyclo-cross World Cup",
+      "hora_utc": "2026-12-27T12:30:00Z",
+      "hora_local_producto": "07:30",
+      "duracion_min": 110,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mundodeportivo_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "UCI Cyclo-cross World Cup (13:30 EUROSPORT 1)",
+      "titulo_original_crudo": "UCI Cyclo-cross World Cup (13:30 EUROSPORT 1)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 1",
+          "oponente_id": "lineal_eurosport_1_6f451331",
+          "oponente_titulo": "UCI Cyclo-cross World Cup",
+          "oponente_hora": "09:00"
+        }
+      ],
+      "ronda": "Carrera",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_dsports_ar_3086fbf9",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Santa Clara vs Estrela",
+      "torneo": "Primeira Liga",
+      "categoria": "Fútbol",
       "tipo_evento": "duelo",
-      "equipo_local": "Minnesota Vikings",
-      "equipo_visitante": "Washington Commanders",
-      "subtitulo": "NFL",
-      "referencia": "Temporada Regular",
-      "hora_utc": "2026-12-27T01:00:00Z",
-      "hora_local_producto": "20:00",
-      "duracion_min": 360,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F32.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F18.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
+      "equipo_local": "Santa Clara",
+      "equipo_visitante": "Estrela",
+      "subtitulo": "Primeira Liga",
+      "referencia": "Liga de Portugal (Primeira Liga)",
+      "hora_utc": "2026-12-27T15:30:00Z",
+      "hora_local_producto": "10:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/primeira_liga.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F227.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F15130.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/primeira_liga.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "agy_lineales"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS",
+          "id_xtream": "187374",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSPORTS FIGHT",
+          "id_xtream": "187381",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DirecTV Sports (1080p)",
+          "id_xtream": "429016",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS AR"
+      ],
+      "texto_original_crudo": "Santa Clara vs. Estrela da Amadora - Primeira Liga 12:30 ART",
+      "titulo_original_crudo": "Santa Clara vs. Estrela da Amadora - Primeira Liga 12:30 ART",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_3_ar_e5a96ea6",
+      "canales_mencionados_fuente": [
+        "ESPN 3",
+        "Disney+ Premium"
+      ],
+      "agenda_id": "",
+      "titulo": "Al-Nassr vs Al-Wasl FC",
+      "torneo": "Al Nassr vs al Wasl",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Al-Nassr",
+      "equipo_visitante": "Al-Wasl FC",
+      "subtitulo": "Al Nassr vs al Wasl",
+      "referencia": "En Vivo",
+      "hora_utc": "2026-12-27T16:00:00Z",
+      "hora_local_producto": "11:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F17.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F2939.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F2872.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F17.png&w=400&output=webp&trim=10",
       "tier": 2,
       "origen": "inyector_lineal",
       "origenes": [
@@ -393,23 +214,29 @@
       "puntuacion_confianza": 0.95,
       "fuentes": [
         {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
           "pais": "AR"
         }
       ],
       "canales_candidatos": [
-        "ESPN 2 AR"
+        "ESPN 3 AR"
       ],
-      "texto_original_crudo": "22:00 NFL Liga Regular Minnesota Vikings Washington Commanders DAZN (Ver en directo) Disney+ Premium ESPN 2",
-      "titulo_original_crudo": "22:00 NFL Liga Regular Minnesota Vikings Washington Commanders DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "texto_original_crudo": "13:00 Al Nassr Al Wasl ESPN 3 Disney+ Premium",
+      "titulo_original_crudo": "13:00 Al Nassr Al Wasl ESPN 3 Disney+ Premium",
       "conflictos_lineales": [
         {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_350216b5",
-          "oponente_titulo": "Indianápolis Colts vs Cincinnati Bengals",
-          "oponente_hora": "16:30"
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_aefea2e6",
+          "oponente_titulo": "Italia vs Fiji Rugby Nations Championship",
+          "oponente_hora": "10:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_8a623987",
+          "oponente_titulo": "Francia vs Sudáfrica Campeonato Mundial de Rugby Juvenil 2026",
+          "oponente_hora": "12:00"
         }
       ],
       "fecha_confirmada": true,
@@ -419,29 +246,29 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_espn_ar_31ee8c93",
+      "id": "lineal_teledeporte_755ac72f",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
-      "titulo": "Minnesota Timberwolves vs. Oklahoma City Thunder",
-      "torneo": "NBA",
-      "categoria": "Baloncesto",
+      "titulo": "Juventus FC vs. Villarreal CF",
+      "torneo": "Torneo Internacional LaLiga Futures",
+      "categoria": "Fútbol",
       "tipo_evento": "duelo",
-      "equipo_local": "Minnesota Timberwolves",
-      "equipo_visitante": "Oklahoma City Thunder",
-      "subtitulo": "NBA",
-      "referencia": "Temporada Regular",
-      "hora_utc": "2026-12-27T01:00:00Z",
-      "hora_local_producto": "20:00",
+      "equipo_local": "Juventus FC",
+      "equipo_visitante": "Villarreal CF",
+      "subtitulo": "Torneo Internacional LaLiga Futures",
+      "referencia": "1ª Ronda",
+      "hora_utc": "2026-12-27T16:25:00Z",
+      "hora_local_producto": "11:25",
       "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F152.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F149.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
-      "tier": 2,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/laliga.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fuxf0gr1742983727.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fvrypqy1473503073.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/laliga.png",
+      "tier": 1,
       "origen": "inyector_lineal",
       "origenes": [
         "inyector_lineal",
-        "mitv_espn_ar"
+        "rtve_teledeporte_oficial"
       ],
       "estado": "confirmado",
       "estado_evento": "confirmado",
@@ -449,41 +276,49 @@
       "puntuacion_confianza": 0.95,
       "fuentes": [
         {
-          "nombre": "ESPN",
-          "id_xtream": "273604",
-          "canal_lineal": "ESPN AR",
-          "pais": "AR"
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
         },
         {
-          "nombre": "ESPN",
-          "id_xtream": "273605",
-          "canal_lineal": "ESPN AR",
-          "pais": "AR"
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
         }
       ],
       "canales_candidatos": [
-        "ESPN AR"
+        "TELEDEPORTE"
       ],
-      "texto_original_crudo": "Oklahoma City Thunder vs. Minnesota Timberwolves. Temporada regular, Target Center. Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo",
-      "titulo_original_crudo": "Oklahoma City Thunder vs. Minnesota Timberwolves. Temporada regular, Target Center. Vive los partidos de la 81º temporada de la NBA, la competición norteamericana de baloncesto que reúne a los basquetbolistas más talentosos del mundo",
+      "texto_original_crudo": "FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA JUVENTUS FC – VILLAREAL CF DESDE LAS PALMAS DE GRAN CANARIA",
+      "titulo_original_crudo": "FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA JUVENTUS FC – VILLAREAL CF DESDE LAS PALMAS DE GRAN CANARIA",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_22bb1081",
+          "oponente_titulo": "Barça vs. Inter Jp Financial",
+          "oponente_hora": "12:00"
+        }
+      ],
       "ronda": "",
       "auditado_agy": true,
       "curado_integro": true
     }
   ],
   "metricas": {
-    "fecha_local_producto": "2026-12-26",
-    "total_agenda_maestra": 44,
+    "fecha_local_producto": "2026-12-27",
+    "total_agenda_maestra": 57,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
-    "fixtures_api_sports_hoy": 673,
-    "eventos_lineales_inyectados": 12,
+    "fixtures_api_sports_hoy": 565,
+    "eventos_lineales_inyectados": 37,
     "eventos_xtream_aprobados": 0,
-    "eventos_contrastados_api": 6,
-    "eventos_sellados_boveda_inmutable": 8,
-    "eventos_descartados_stale": 47,
-    "total_eventos_publicados": 8,
-    "hora_actualizacion_utc": "2026-12-27T03:16:37Z"
+    "eventos_contrastados_api": 2,
+    "eventos_sellados_boveda_inmutable": 5,
+    "eventos_descartados_stale": 27,
+    "total_eventos_publicados": 5,
+    "hora_actualizacion_utc": "2026-12-27T05:20:21Z"
   }
 }
