@@ -1,87 +1,27 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-28T03:16:42Z",
+  "generado_utc": "2026-12-28T05:18:24Z",
   "zona_horaria_producto": "America/Bogota",
-  "fecha_local_producto": "2026-12-27",
+  "fecha_local_producto": "2026-12-28",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
     {
-      "id": "lineal_teledeporte_33ce7dd5",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Copa del Mundo de Ciclocross",
-      "torneo": "Copa del Mundo de Ciclocross",
-      "categoria": "Ciclismo",
-      "tipo_evento": "circuito",
-      "equipo_local": "",
-      "equipo_visitante": "",
-      "subtitulo": "Élite Femenina",
-      "referencia": "Élite Femenina • Ciclismo Ciclocross Copa Del Mundo Prueba Elite Femenina",
-      "hora_utc": "2026-12-27T12:25:00Z",
-      "hora_local_producto": "07:25",
-      "duracion_min": 300,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-      "logo_local": "",
-      "logo_visitante": "",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "rtve_teledeporte_oficial"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "TELEDEPORTE FHD",
-          "id_xtream": "317023",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        },
-        {
-          "nombre": "TELEDEPORTE FHD (B)",
-          "id_xtream": "317022",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        }
-      ],
-      "canales_candidatos": [
-        "TELEDEPORTE"
-      ],
-      "texto_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE NAMUR (BÉLGICA)",
-      "titulo_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE FEMENINA DESDE NAMUR (BÉLGICA)",
-      "conflictos_lineales": [
-        {
-          "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_a97c0d33",
-          "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Masculina",
-          "oponente_hora": "08:55"
-        }
-      ],
-      "ronda": "Élite Femenina",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_eurosport_1_a57864fc",
+      "id": "lineal_eurosport_1_c9bb8251",
       "canales_mencionados_fuente": [
         "EUROSPORT 1"
       ],
       "agenda_id": "",
-      "titulo": "UCI Cyclo-cross World Cup",
-      "torneo": "UCI Cyclo-cross World Cup",
-      "categoria": "Ciclismo",
+      "titulo": "Torneo de los Cuatro Trampolines",
+      "torneo": "Torneo de los Cuatro Trampolines",
+      "categoria": "Saltos De Esquí",
       "tipo_evento": "circuito",
       "equipo_local": "",
       "equipo_visitante": "",
-      "subtitulo": "Carrera",
-      "referencia": "Carrera • UCI Cyclo-cross World Cup",
-      "hora_utc": "2026-12-27T12:30:00Z",
-      "hora_local_producto": "07:30",
-      "duracion_min": 110,
+      "subtitulo": "Clasificación",
+      "referencia": "Clasificación • Vier Schanzen Tournee",
+      "hora_utc": "2026-12-28T14:00:00Z",
+      "hora_local_producto": "09:00",
+      "duracion_min": 300,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
       "logo_local": "",
       "logo_visitante": "",
@@ -107,39 +47,39 @@
       "canales_candidatos": [
         "EUROSPORT 1"
       ],
-      "texto_original_crudo": "UCI Cyclo-cross World Cup (13:30 EUROSPORT 1)",
-      "titulo_original_crudo": "UCI Cyclo-cross World Cup (13:30 EUROSPORT 1)",
+      "texto_original_crudo": "Vier Schanzen Tournee (15:00 EUROSPORT 1)",
+      "titulo_original_crudo": "Vier Schanzen Tournee (15:00 EUROSPORT 1)",
       "conflictos_lineales": [
         {
           "canal": "EUROSPORT 1",
-          "oponente_id": "lineal_eurosport_1_6f451331",
-          "oponente_titulo": "UCI Cyclo-cross World Cup",
-          "oponente_hora": "09:00"
+          "oponente_id": "lineal_eurosport_1_eec61e37",
+          "oponente_titulo": "Vier Schanzen Tournee",
+          "oponente_hora": "11:30"
         }
       ],
-      "ronda": "Carrera",
+      "ronda": "Clasificación",
       "auditado_agy": true,
       "curado_integro": true
     },
     {
-      "id": "lineal_espn_ar_c251558f",
+      "id": "lineal_espn_ar_6acfe240",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
-      "titulo": "Section Paloise vs Clermont",
-      "torneo": "Section Paloise vs. Clermont",
+      "titulo": "Vannes vs. LA Rochelle",
+      "torneo": "Top",
       "categoria": "Rugby",
       "tipo_evento": "duelo",
-      "equipo_local": "Section Paloise",
-      "equipo_visitante": "Clermont",
-      "subtitulo": "Section Paloise vs. Clermont",
-      "referencia": "Jornada",
-      "hora_utc": "2026-12-27T13:00:00Z",
-      "hora_local_producto": "08:00",
+      "equipo_local": "Vannes",
+      "equipo_visitante": "LA Rochelle",
+      "subtitulo": "Top",
+      "referencia": "Fecha · Stade de LA Rabine",
+      "hora_utc": "2026-12-28T14:55:00Z",
+      "hora_local_producto": "09:55",
       "duracion_min": 150,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fleagues%2F16.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F105.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F99.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fleagues%2F16.png&w=400&output=webp&trim=10",
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F123.png&w=400&output=webp&trim=10",
+      "logo_visitante": "",
+      "banner": "",
       "tier": 2,
       "origen": "inyector_lineal",
       "origenes": [
@@ -167,154 +107,21 @@
       "canales_candidatos": [
         "ESPN AR"
       ],
-      "texto_original_crudo": "Section Paloise vs. Clermont. Fecha 13, Stade du Hameau. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
-      "titulo_original_crudo": "Section Paloise vs. Clermont. Fecha 13, Stade du Hameau. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
+      "texto_original_crudo": "Vannes vs. La Rochelle. Fecha 13, Stade de la Rabine. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
+      "titulo_original_crudo": "Vannes vs. La Rochelle. Fecha 13, Stade de la Rabine. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
       "conflictos_lineales": [
         {
           "canal": "ESPN AR",
-          "oponente_id": "lineal_espn_ar_6c97bb30",
-          "oponente_titulo": "Hull City vs Liverpool",
-          "oponente_hora": "05:55"
-        },
-        {
-          "canal": "ESPN AR",
-          "oponente_id": "lineal_espn_ar_6d20e2db",
-          "oponente_titulo": "Vannes vs La Rochelle",
-          "oponente_hora": "09:55"
+          "oponente_id": "lineal_espn_ar_3859cc12",
+          "oponente_titulo": "Section Paloise vs Clermont",
+          "oponente_hora": "07:55"
         }
       ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
       "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
+      "auditado_agy": true
     },
     {
-      "id": "lineal_dsports_ar_3086fbf9",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Santa Clara vs Estrela",
-      "torneo": "Primeira Liga",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Santa Clara",
-      "equipo_visitante": "Estrela",
-      "subtitulo": "Primeira Liga",
-      "referencia": "Liga de Portugal (Primeira Liga)",
-      "hora_utc": "2026-12-27T15:30:00Z",
-      "hora_local_producto": "10:30",
-      "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/primeira_liga.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F227.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F15130.png&w=400&output=webp&trim=10",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/primeira_liga.png",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "agy_lineales"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "DSPORTS",
-          "id_xtream": "187374",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
-        },
-        {
-          "nombre": "DSPORTS FIGHT",
-          "id_xtream": "187381",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
-        },
-        {
-          "nombre": "DirecTV Sports (1080p)",
-          "id_xtream": "429016",
-          "canal_lineal": "DSPORTS AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "DSPORTS AR"
-      ],
-      "texto_original_crudo": "Santa Clara vs. Estrela da Amadora - Primeira Liga 12:30 ART",
-      "titulo_original_crudo": "Santa Clara vs. Estrela da Amadora - Primeira Liga 12:30 ART",
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_3_ar_e5a96ea6",
-      "canales_mencionados_fuente": [
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
-      "agenda_id": "",
-      "titulo": "Al-Nassr vs Al-Wasl FC",
-      "torneo": "Al Nassr vs al Wasl",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Al-Nassr",
-      "equipo_visitante": "Al-Wasl FC",
-      "subtitulo": "Al Nassr vs al Wasl",
-      "referencia": "En Vivo",
-      "hora_utc": "2026-12-27T16:00:00Z",
-      "hora_local_producto": "11:00",
-      "duracion_min": 130,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F17.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F2939.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F2872.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F17.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "futbolenvivo_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 3",
-          "id_xtream": "273609",
-          "canal_lineal": "ESPN 3 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 3 AR"
-      ],
-      "texto_original_crudo": "13:00 Al Nassr Al Wasl ESPN 3 Disney+ Premium",
-      "titulo_original_crudo": "13:00 Al Nassr Al Wasl ESPN 3 Disney+ Premium",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_aefea2e6",
-          "oponente_titulo": "Italia vs Fiji Rugby Nations Championship",
-          "oponente_hora": "10:00"
-        },
-        {
-          "canal": "ESPN 3 AR",
-          "oponente_id": "lineal_espn_3_ar_8a623987",
-          "oponente_titulo": "Francia vs Sudáfrica Campeonato Mundial de Rugby Juvenil 2026",
-          "oponente_hora": "12:00"
-        }
-      ],
-      "fecha_confirmada": true,
-      "contrastado_api": true,
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_0ea64d86",
+      "id": "lineal_espn_2_ar_851b933a",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
       "titulo": "Manchester United vs. Nottingham Forest",
@@ -324,8 +131,8 @@
       "equipo_local": "Manchester United",
       "equipo_visitante": "Nottingham Forest",
       "subtitulo": "Premier League",
-      "referencia": "Jornada",
-      "hora_utc": "2026-12-27T16:20:00Z",
+      "referencia": "Fecha · Old Trafford",
+      "hora_utc": "2026-12-28T16:20:00Z",
       "hora_local_producto": "11:20",
       "duracion_min": 155,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_league.png",
@@ -358,13 +165,13 @@
       "conflictos_lineales": [
         {
           "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_15bfea82",
+          "oponente_id": "lineal_espn_2_ar_24f0167d",
           "oponente_titulo": "Coventry City vs Chelsea",
           "oponente_hora": "08:50"
         },
         {
           "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_a57d0753",
+          "oponente_id": "lineal_espn_2_ar_0cb717e3",
           "oponente_titulo": "Crystal Palace vs Arsenal",
           "oponente_hora": "13:50"
         }
@@ -374,25 +181,155 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_teledeporte_755ac72f",
-      "canales_mencionados_fuente": [],
+      "id": "lineal_eurosport_1_eec61e37",
+      "canales_mencionados_fuente": [
+        "EUROSPORT 1"
+      ],
       "agenda_id": "",
-      "titulo": "Juventus FC vs. Villarreal CF",
-      "torneo": "Torneo Internacional LaLiga Futures",
+      "titulo": "Torneo de los Cuatro Trampolines",
+      "torneo": "Torneo de los Cuatro Trampolines",
+      "categoria": "Saltos De Esquí",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Clasificación",
+      "referencia": "Clasificación • Vier Schanzen Tournee",
+      "hora_utc": "2026-12-28T16:30:00Z",
+      "hora_local_producto": "11:30",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mundodeportivo_eurosport_1"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "EUROSPORT 1 FHD",
+          "id_xtream": "317038",
+          "canal_lineal": "EUROSPORT 1",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "EUROSPORT 1"
+      ],
+      "texto_original_crudo": "Vier Schanzen Tournee (17:30 EUROSPORT 1)",
+      "titulo_original_crudo": "Vier Schanzen Tournee (17:30 EUROSPORT 1)",
+      "conflictos_lineales": [
+        {
+          "canal": "EUROSPORT 1",
+          "oponente_id": "lineal_eurosport_1_c9bb8251",
+          "oponente_titulo": "Vier Schanzen Tournee",
+          "oponente_hora": "09:00"
+        }
+      ],
+      "ronda": "Clasificación",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_dsports_ar_2eadb832",
+      "canales_mencionados_fuente": [
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DSports (610/1610)"
+      ],
+      "agenda_id": "",
+      "titulo": "Maritimo vs SC Braga",
+      "torneo": "Primeira Liga de Portugal",
       "categoria": "Fútbol",
       "tipo_evento": "duelo",
-      "equipo_local": "Juventus FC",
-      "equipo_visitante": "Villarreal CF",
-      "subtitulo": "Torneo Internacional LaLiga Futures",
-      "referencia": "1ª Ronda",
-      "hora_utc": "2026-12-27T16:25:00Z",
-      "hora_local_producto": "11:25",
+      "equipo_local": "Maritimo",
+      "equipo_visitante": "SC Braga",
+      "subtitulo": "Primeira Liga de Portugal",
+      "referencia": "DSports",
+      "hora_utc": "2026-12-28T18:00:00Z",
+      "hora_local_producto": "13:00",
       "duracion_min": 150,
-      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/laliga.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fuxf0gr1742983727.png&w=400&output=webp",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fvrypqy1473503073.png&w=400&output=webp",
-      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/laliga.png",
-      "tier": 1,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F94.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F214.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F217.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F94.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "agy_lineales",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS",
+          "id_xtream": "187374",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSPORTS FIGHT",
+          "id_xtream": "187381",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DirecTV Sports (1080p)",
+          "id_xtream": "429016",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS AR"
+      ],
+      "texto_original_crudo": "Marítimo vs. SC Braga - 15:00 hs (ART) en vivo por DSports",
+      "titulo_original_crudo": "Marítimo vs. SC Braga - 15:00 hs (ART) en vivo por DSports",
+      "conflictos_lineales": [
+        {
+          "canal": "DSPORTS AR",
+          "oponente_id": "lineal_dsports_ar_d658dbd2",
+          "oponente_titulo": "Marítimo vs SC Braga",
+          "oponente_hora": "13:00"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_d525f77c",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Guaguas vs Manacor",
+      "torneo": "Supercopa",
+      "categoria": "Voleibol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Guaguas",
+      "equipo_visitante": "Manacor",
+      "subtitulo": "Supercopa",
+      "referencia": "Guadalajara",
+      "hora_utc": "2026-12-28T18:00:00Z",
+      "hora_local_producto": "13:00",
+      "duracion_min": 130,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F157.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fteams%2F1187.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fteams%2F1189.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F157.png&w=400&output=webp&trim=10",
+      "tier": 2,
       "origen": "inyector_lineal",
       "origenes": [
         "inyector_lineal",
@@ -419,68 +356,14 @@
       "canales_candidatos": [
         "TELEDEPORTE"
       ],
-      "texto_original_crudo": "FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA JUVENTUS FC – VILLAREAL CF DESDE LAS PALMAS DE GRAN CANARIA",
-      "titulo_original_crudo": "FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª RONDA JUVENTUS FC – VILLAREAL CF DESDE LAS PALMAS DE GRAN CANARIA",
+      "texto_original_crudo": "VOLEIBOL SUPERCOPA MASCULINA CV GUAGUAS – CONECTABALEAR CV MANACOR DESDE GUADALAJARA",
+      "titulo_original_crudo": "VOLEIBOL SUPERCOPA MASCULINA CV GUAGUAS – CONECTABALEAR CV MANACOR DESDE GUADALAJARA",
       "conflictos_lineales": [
         {
           "canal": "TELEDEPORTE",
-          "oponente_id": "lineal_teledeporte_22bb1081",
-          "oponente_titulo": "Barça vs. Inter Jp Financial",
-          "oponente_hora": "12:00"
-        }
-      ],
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_espn_2_ar_a57d0753",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Crystal Palace vs Arsenal",
-      "torneo": "Crystal Palace vs. Arsenal",
-      "categoria": "Fútbol",
-      "tipo_evento": "duelo",
-      "equipo_local": "Crystal Palace",
-      "equipo_visitante": "Arsenal",
-      "subtitulo": "Crystal Palace vs. Arsenal",
-      "referencia": "Jornada",
-      "hora_utc": "2026-12-27T19:00:00Z",
-      "hora_local_producto": "14:00",
-      "duracion_min": 160,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F52.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F42.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_2_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN 2",
-          "id_xtream": "273606",
-          "canal_lineal": "ESPN 2 AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN 2 AR"
-      ],
-      "texto_original_crudo": "Crystal Palace vs. Arsenal. Fecha 17, Selhurst Park. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "titulo_original_crudo": "Crystal Palace vs. Arsenal. Fecha 17, Selhurst Park. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN 2 AR",
-          "oponente_id": "lineal_espn_2_ar_0ea64d86",
-          "oponente_titulo": "Manchester Utd. vs Nottingham Forest",
-          "oponente_hora": "11:20"
+          "oponente_id": "lineal_teledeporte_98042f5b",
+          "oponente_titulo": "Fútbol Torneo Internacional Laliga Futures Primer Encuentro De ¼ Final",
+          "oponente_hora": "12:30"
         }
       ],
       "fecha_confirmada": true,
@@ -490,7 +373,81 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_dsports_2_556918d8",
+      "id": "lineal_dsports_ar_7d4cc7e4",
+      "canales_mencionados_fuente": [
+        "DGO",
+        "Amazon Prime Video (Ver en vivo)",
+        "Paramount+",
+        "DSports (610/1610)"
+      ],
+      "agenda_id": "",
+      "titulo": "FC Porto vs Nacional",
+      "torneo": "Primeira Liga de Portugal",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "FC Porto",
+      "equipo_visitante": "Nacional",
+      "subtitulo": "Primeira Liga de Portugal",
+      "referencia": "DSports",
+      "hora_utc": "2026-12-28T20:45:00Z",
+      "hora_local_producto": "15:45",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F94.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F212.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F225.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F94.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "agy_lineales",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS",
+          "id_xtream": "187374",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSPORTS FIGHT",
+          "id_xtream": "187381",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DirecTV Sports (1080p)",
+          "id_xtream": "429016",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS AR"
+      ],
+      "texto_original_crudo": "FC Porto vs. Nacional - 17:45 hs (ART) en vivo por DSports",
+      "titulo_original_crudo": "FC Porto vs. Nacional - 17:45 hs (ART) en vivo por DSports",
+      "conflictos_lineales": [
+        {
+          "canal": "DSPORTS AR",
+          "oponente_id": "lineal_dsports_ar_68341506",
+          "oponente_titulo": "FC Porto vs CD Nacional",
+          "oponente_hora": "15:45"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_dsports_2_a9ea34f4",
       "canales_mencionados_fuente": [
         "DSports 2 (612/1612)",
         "DGO",
@@ -498,25 +455,26 @@
         "Paramount+"
       ],
       "agenda_id": "",
-      "titulo": "Ferro vs. San Lorenzo",
-      "torneo": "Liga Nacional de Básquet",
-      "categoria": "Baloncesto",
+      "titulo": "Ferro Carril Oeste vs San Lorenzo",
+      "torneo": "Liga Nacional de Básquet (LNB)",
+      "categoria": "Básquetbol",
       "tipo_evento": "duelo",
-      "equipo_local": "Ferro",
+      "equipo_local": "Ferro Carril Oeste",
       "equipo_visitante": "San Lorenzo",
-      "subtitulo": "Liga Nacional de Básquet",
-      "referencia": "Liga Regular",
-      "hora_utc": "2026-12-27T23:05:00Z",
+      "subtitulo": "Liga Nacional de Básquet (LNB)",
+      "referencia": "DSports",
+      "hora_utc": "2026-12-28T23:05:00Z",
       "hora_local_producto": "18:05",
-      "duracion_min": 150,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fleagues%2F2.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F285.png&w=400&output=webp&trim=10",
+      "duracion_min": 130,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fteams%2F4390.png&w=400&output=webp&trim=10",
       "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F37wke41775741605.png&w=400&output=webp",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fleagues%2F2.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
       "tier": 2,
       "origen": "inyector_lineal",
       "origenes": [
         "inyector_lineal",
+        "agy_lineales",
         "futbolenvivo_ar"
       ],
       "estado": "confirmado",
@@ -546,87 +504,38 @@
       "canales_candidatos": [
         "DSPORTS 2"
       ],
-      "texto_original_crudo": "20:05 LNB Ferro Básquet San Lorenzo Basquet DSports 2 (612/1612) DGO Amazon Prime Video (Ver en vivo) Paramount+",
-      "titulo_original_crudo": "20:05 LNB Ferro Básquet San Lorenzo Basquet DSports 2 (612/1612) DGO Amazon Prime Video (Ver en vivo) Paramount+",
-      "ronda": "",
-      "auditado_agy": true,
-      "curado_integro": true
-    },
-    {
-      "id": "lineal_tyc_sports_9999ea0d",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Olímpico vs. Quimsa",
-      "torneo": "Liga Nacional de Básquet",
-      "categoria": "Baloncesto",
-      "tipo_evento": "duelo",
-      "equipo_local": "Olímpico",
-      "equipo_visitante": "Quimsa",
-      "subtitulo": "Liga Nacional de Básquet",
-      "referencia": "Temporada Regular",
-      "hora_utc": "2026-12-28T01:00:00Z",
-      "hora_local_producto": "20:00",
-      "duracion_min": 150,
-      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F292.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F295.png&w=400&output=webp&trim=10",
-      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_tyc_sports"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
+      "texto_original_crudo": "Ferro vs. San Lorenzo - 20:05 hs (ART) en vivo por DSports 2",
+      "titulo_original_crudo": "Ferro vs. San Lorenzo - 20:05 hs (ART) en vivo por DSports 2",
+      "conflictos_lineales": [
         {
-          "nombre": "TYC SPORTS HD",
-          "id_xtream": "187371",
-          "canal_lineal": "TYC SPORTS",
-          "pais": "AR"
-        },
-        {
-          "nombre": "TyC Sports Latin America (1080p)",
-          "id_xtream": "429165",
-          "canal_lineal": "TYC SPORTS",
-          "pais": "AR"
-        },
-        {
-          "nombre": "TyC Sports USA",
-          "id_xtream": "429166",
-          "canal_lineal": "TYC SPORTS",
-          "pais": "AR"
+          "canal": "DSPORTS 2",
+          "oponente_id": "lineal_dsports_2_96c6d39e",
+          "oponente_titulo": "Ferro Básquet vs San Lorenzo Basquet",
+          "oponente_hora": "18:05"
         }
       ],
-      "canales_candidatos": [
-        "TYC SPORTS"
-      ],
-      "texto_original_crudo": "Olímpico vs. Quimsa. Temporada regular, Estadio Vicente Rosales. Vive los partidos de la 43º edición de la Liga Nacional de Básquet, la máxima división nacional de básquet por clubes de Argentina. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos presentes",
-      "titulo_original_crudo": "Olímpico vs. Quimsa. Temporada regular, Estadio Vicente Rosales. Vive los partidos de la 43º edición de la Liga Nacional de Básquet, la máxima división nacional de básquet por clubes de Argentina. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos presentes",
       "ronda": "",
+      "contrastado_api": true,
       "auditado_agy": true,
       "curado_integro": true
     },
     {
-      "id": "lineal_tnt_sports_85dbe143",
+      "id": "lineal_tnt_sports_bc35cefc",
       "canales_mencionados_fuente": [
         "NBA League Pass",
         "HBO MAX",
         "TNT Sports Premium"
       ],
       "agenda_id": "",
-      "titulo": "Boston Celtics vs. Cleveland Cavaliers",
+      "titulo": "Boston Celtics vs Cleveland Cavaliers",
       "torneo": "NBA",
       "categoria": "Baloncesto",
       "tipo_evento": "duelo",
       "equipo_local": "Boston Celtics",
       "equipo_visitante": "Cleveland Cavaliers",
       "subtitulo": "NBA",
-      "referencia": "Liga Regular",
-      "hora_utc": "2026-12-28T01:00:00Z",
+      "referencia": "NBA",
+      "hora_utc": "2026-12-29T01:00:00Z",
       "hora_local_producto": "20:00",
       "duracion_min": 150,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
@@ -668,32 +577,33 @@
       ],
       "texto_original_crudo": "22:00 NBA Liga Regular Boston Celtics Cleveland Cavaliers NBA League Pass HBO MAX TNT Sports Premium",
       "titulo_original_crudo": "22:00 NBA Liga Regular Boston Celtics Cleveland Cavaliers NBA League Pass HBO MAX TNT Sports Premium",
+      "fecha_confirmada": true,
+      "contrastado_api": true,
       "ronda": "",
-      "auditado_agy": true,
       "curado_integro": true
     },
     {
-      "id": "lineal_espn_2_ar_e6ecf2a8",
+      "id": "lineal_espn_2_ar_95787a29",
       "canales_mencionados_fuente": [
         "DAZN (Ver en directo)",
         "Disney+ Premium",
         "ESPN 2"
       ],
       "agenda_id": "",
-      "titulo": "Dallas Cowboys vs Jacksonville Jaguars",
+      "titulo": "Detroit Lions vs New York Giants",
       "torneo": "NFL",
       "categoria": "Fútbol Americano",
       "tipo_evento": "duelo",
-      "equipo_local": "Dallas Cowboys",
-      "equipo_visitante": "Jacksonville Jaguars",
+      "equipo_local": "Detroit Lions",
+      "equipo_visitante": "New York Giants",
       "subtitulo": "NFL",
       "referencia": "NFL",
-      "hora_utc": "2026-12-28T01:20:00Z",
-      "hora_local_producto": "20:20",
+      "hora_utc": "2026-12-29T01:15:00Z",
+      "hora_local_producto": "20:15",
       "duracion_min": 240,
       "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F29.png&w=400&output=webp&trim=10",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F2.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F7.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Famerican-football%2Fteams%2F4.png&w=400&output=webp&trim=10",
       "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nfl.png",
       "tier": 2,
       "origen": "inyector_lineal",
@@ -716,8 +626,8 @@
       "canales_candidatos": [
         "ESPN 2 AR"
       ],
-      "texto_original_crudo": "22:20 NFL Liga Regular Dallas Cowboys Jacksonville Jaguars DAZN (Ver en directo) Disney+ Premium ESPN 2",
-      "titulo_original_crudo": "22:20 NFL Liga Regular Dallas Cowboys Jacksonville Jaguars DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "texto_original_crudo": "22:15 NFL Liga Regular Detroit Lions New York Giants DAZN (Ver en directo) Disney+ Premium ESPN 2",
+      "titulo_original_crudo": "22:15 NFL Liga Regular Detroit Lions New York Giants DAZN (Ver en directo) Disney+ Premium ESPN 2",
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
@@ -725,18 +635,18 @@
     }
   ],
   "metricas": {
-    "fecha_local_producto": "2026-12-27",
-    "total_agenda_maestra": 47,
+    "fecha_local_producto": "2026-12-28",
+    "total_agenda_maestra": 49,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
-    "fixtures_api_sports_hoy": 565,
-    "eventos_lineales_inyectados": 23,
+    "fixtures_api_sports_hoy": 454,
+    "eventos_lineales_inyectados": 37,
     "eventos_xtream_aprobados": 0,
-    "eventos_contrastados_api": 5,
-    "eventos_sellados_boveda_inmutable": 12,
-    "eventos_descartados_stale": 47,
-    "total_eventos_publicados": 12,
-    "hora_actualizacion_utc": "2026-12-28T03:16:42Z"
+    "eventos_contrastados_api": 8,
+    "eventos_sellados_boveda_inmutable": 9,
+    "eventos_descartados_stale": 17,
+    "total_eventos_publicados": 10,
+    "hora_actualizacion_utc": "2026-12-28T05:18:24Z"
   }
 }
