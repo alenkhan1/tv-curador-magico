@@ -1,10 +1,93 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-28T05:18:24Z",
+  "generado_utc": "2026-12-28T22:18:21Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-28",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
+    {
+      "id": "lineal_espn_3_ar_688187ca",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Sánchez / Ustero vs. Josemaría / González",
+      "torneo": "Premier Padel",
+      "categoria": "Pádel",
+      "tipo_evento": "duelo",
+      "equipo_local": "Sánchez / Ustero",
+      "equipo_visitante": "Josemaría / González",
+      "subtitulo": "Premier Padel",
+      "referencia": "Final Femenina",
+      "hora_utc": "2026-12-28T13:00:00Z",
+      "hora_local_producto": "08:00",
+      "duracion_min": 240,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_padel.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_padel.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Sánchez / Ustero vs. Josemaria / Gonzalez. Final femenina. Vive toda la emoción de los partidos del torneo Premier Padel en su edición del 2026. Disfruta de los enfrentamientos y conoce a los talentos que participan para llevarse el título",
+      "titulo_original_crudo": "Sánchez / Ustero vs. Josemaria / Gonzalez. Final femenina. Vive toda la emoción de los partidos del torneo Premier Padel en su edición del 2026. Disfruta de los enfrentamientos y conoce a los talentos que participan para llevarse el título",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_b3e7d294",
+          "oponente_titulo": "Moto GP - Sprint Race - Gran Premio de San Marino, Misano World Circuit Marco Simoncelli",
+          "oponente_hora": "05:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_eb062a1c",
+          "oponente_titulo": "Moto GP - Sprint Race - Gran Premio de Japón, Mobility Resort Motegi",
+          "oponente_hora": "06:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_530fc5ef",
+          "oponente_titulo": "Moto GP - Sprint Race - Gran Premio de Australia, Circuito de Phillip Island",
+          "oponente_hora": "07:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_8b1f199a",
+          "oponente_titulo": "Tapia / Coello vs Lebrón / Augsburger",
+          "oponente_hora": "09:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_1239e716",
+          "oponente_titulo": "Triay / Brea vs Sánchez / Ustero",
+          "oponente_hora": "10:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_111c7f0e",
+          "oponente_titulo": "Tapia / Coello vs Tello / Arce",
+          "oponente_hora": "11:00"
+        }
+      ],
+      "ronda": "",
+      "auditado_agy": true
+    },
     {
       "id": "lineal_eurosport_1_c9bb8251",
       "canales_mencionados_fuente": [
@@ -62,65 +145,6 @@
       "curado_integro": true
     },
     {
-      "id": "lineal_espn_ar_6acfe240",
-      "canales_mencionados_fuente": [],
-      "agenda_id": "",
-      "titulo": "Vannes vs. LA Rochelle",
-      "torneo": "Top",
-      "categoria": "Rugby",
-      "tipo_evento": "duelo",
-      "equipo_local": "Vannes",
-      "equipo_visitante": "LA Rochelle",
-      "subtitulo": "Top",
-      "referencia": "Fecha · Stade de LA Rabine",
-      "hora_utc": "2026-12-28T14:55:00Z",
-      "hora_local_producto": "09:55",
-      "duracion_min": 150,
-      "logo_torneo": "",
-      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Frugby%2Fteams%2F123.png&w=400&output=webp&trim=10",
-      "logo_visitante": "",
-      "banner": "",
-      "tier": 2,
-      "origen": "inyector_lineal",
-      "origenes": [
-        "inyector_lineal",
-        "mitv_espn_ar"
-      ],
-      "estado": "confirmado",
-      "estado_evento": "confirmado",
-      "confianza": "alta",
-      "puntuacion_confianza": 0.95,
-      "fuentes": [
-        {
-          "nombre": "ESPN",
-          "id_xtream": "273604",
-          "canal_lineal": "ESPN AR",
-          "pais": "AR"
-        },
-        {
-          "nombre": "ESPN",
-          "id_xtream": "273605",
-          "canal_lineal": "ESPN AR",
-          "pais": "AR"
-        }
-      ],
-      "canales_candidatos": [
-        "ESPN AR"
-      ],
-      "texto_original_crudo": "Vannes vs. La Rochelle. Fecha 13, Stade de la Rabine. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
-      "titulo_original_crudo": "Vannes vs. La Rochelle. Fecha 13, Stade de la Rabine. Vive las emociones de los partidos de la 128º edición del Top 14, el campeonato francés de Rugby Union, donde se enfrentan los catorce mejores equipos de Francia",
-      "conflictos_lineales": [
-        {
-          "canal": "ESPN AR",
-          "oponente_id": "lineal_espn_ar_3859cc12",
-          "oponente_titulo": "Section Paloise vs Clermont",
-          "oponente_hora": "07:55"
-        }
-      ],
-      "ronda": "",
-      "auditado_agy": true
-    },
-    {
       "id": "lineal_espn_2_ar_851b933a",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -143,7 +167,8 @@
       "origen": "inyector_lineal",
       "origenes": [
         "inyector_lineal",
-        "mitv_espn_2_ar"
+        "mitv_espn_2_ar",
+        "mitv_espn_ar"
       ],
       "estado": "confirmado",
       "estado_evento": "confirmado",
@@ -158,7 +183,8 @@
         }
       ],
       "canales_candidatos": [
-        "ESPN 2 AR"
+        "ESPN 2 AR",
+        "ESPN AR"
       ],
       "texto_original_crudo": "Manchester Utd. vs. Nottingham Forest. Fecha 17, Old Trafford. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
       "titulo_original_crudo": "Manchester Utd. vs. Nottingham Forest. Fecha 17, Old Trafford. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
@@ -636,17 +662,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-28",
-    "total_agenda_maestra": 49,
+    "total_agenda_maestra": 46,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
     "fixtures_api_sports_hoy": 454,
-    "eventos_lineales_inyectados": 37,
+    "eventos_lineales_inyectados": 42,
     "eventos_xtream_aprobados": 0,
-    "eventos_contrastados_api": 8,
+    "eventos_contrastados_api": 6,
     "eventos_sellados_boveda_inmutable": 9,
-    "eventos_descartados_stale": 17,
+    "eventos_descartados_stale": 36,
     "total_eventos_publicados": 10,
-    "hora_actualizacion_utc": "2026-12-28T05:18:24Z"
+    "hora_actualizacion_utc": "2026-12-28T22:18:21Z"
   }
 }
