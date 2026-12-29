@@ -1,10 +1,56 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-29T05:19:16Z",
+  "generado_utc": "2026-12-29T22:19:35Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-29",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
+    {
+      "id": "lineal_espn_3_ar_9a1a9209",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Anaheim Ducks vs. Toronto Maple Leafs",
+      "torneo": "NHL",
+      "categoria": "Hockey Sobre Hielo",
+      "tipo_evento": "duelo",
+      "equipo_local": "Anaheim Ducks",
+      "equipo_visitante": "Toronto Maple Leafs",
+      "subtitulo": "NHL",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-29T03:00:00Z",
+      "hora_local_producto": "22:00",
+      "duracion_min": 180,
+      "logo_torneo": "",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fmxig4p1570129307.png&w=400&output=webp",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F1d465t1719573796.png&w=400&output=webp",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Toronto Maple Leafs vs. Anaheim Ducks. Temporada regular, Honda Center. Vive los partidos de la 110º temporada de la liga profesional norteamericana de hockey sobre hielo, formada por clubes de Estados Unidos y Canadá",
+      "titulo_original_crudo": "Toronto Maple Leafs vs. Anaheim Ducks. Temporada regular, Honda Center. Vive los partidos de la 110º temporada de la liga profesional norteamericana de hockey sobre hielo, formada por clubes de Estados Unidos y Canadá",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
     {
       "id": "lineal_tnt_sports_f3b0d071",
       "canales_mencionados_fuente": [
@@ -66,6 +112,72 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_f1c444a4",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Juventus FC vs. Real Madrid CF",
+      "torneo": "Torneo Internacional LaLiga Futures",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Juventus FC",
+      "equipo_visitante": "Real Madrid CF",
+      "subtitulo": "Torneo Internacional LaLiga Futures • Semifinal",
+      "referencia": "1ª Semifinal",
+      "hora_utc": "2026-12-29T10:55:00Z",
+      "hora_local_producto": "05:55",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/laliga.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1715.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2Fvwvwrw1473502969.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/laliga.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE"
+      ],
+      "texto_original_crudo": "FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL JUVENTUS FC – REAL MADRID CF DESDE GRAN CANARIA",
+      "titulo_original_crudo": "FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 1ª SEMIFINAL JUVENTUS FC – REAL MADRID CF DESDE GRAN CANARIA",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_b77619c0",
+          "oponente_titulo": "Paris Saint-Germain Fc vs. Real Betis Balompié",
+          "oponente_hora": "06:40"
+        },
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_30c31213",
+          "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Femenina",
+          "oponente_hora": "07:25"
+        }
+      ],
+      "ronda": "Semifinal",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -207,6 +319,126 @@
         }
       ],
       "ronda": "Prueba Élite Femenina",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_3_ar_742891bd",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Países Bajos vs. Argentina",
+      "torneo": "Internacional",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Países Bajos",
+      "equipo_visitante": "Argentina",
+      "subtitulo": "Internacional",
+      "referencia": "Tercer Puesto",
+      "hora_utc": "2026-12-29T13:00:00Z",
+      "hora_local_producto": "08:00",
+      "duracion_min": 150,
+      "logo_torneo": "",
+      "logo_local": "https://flagcdn.com/256x192/nl.png",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1782.png&w=400&output=webp&trim=10",
+      "banner": "",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Países Bajos vs. Argentina. Tercer puesto. Vive los partidos de la 16º Copa Mundial de Hockey Masculino, que se celebrará conjuntamente en Países Bajos y Bélgica entre el 15 y el 30 de agosto de 2026",
+      "titulo_original_crudo": "Países Bajos vs. Argentina. Tercer puesto. Vive los partidos de la 16º Copa Mundial de Hockey Masculino, que se celebrará conjuntamente en Países Bajos y Bélgica entre el 15 y el 30 de agosto de 2026",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_145d81f1",
+          "oponente_titulo": "Argentina vs Australia",
+          "oponente_hora": "10:00"
+        }
+      ],
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_423eefac",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Copa del Mundo de Ciclocross UCI",
+      "torneo": "Copa del Mundo de Ciclocross UCI",
+      "categoria": "Ciclismo",
+      "tipo_evento": "circuito",
+      "equipo_local": "",
+      "equipo_visitante": "",
+      "subtitulo": "Prueba Élite Masculina",
+      "referencia": "Prueba Élite Masculina • Ciclismo Ciclocross Copa Del Mundo Prueba Elite Masculina",
+      "hora_utc": "2026-12-29T13:55:00Z",
+      "hora_local_producto": "08:55",
+      "duracion_min": 300,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/uci.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE"
+      ],
+      "texto_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE BESANÇÓN (FRANCIA)",
+      "titulo_original_crudo": "CICLISMO CICLOCROSS COPA DEL MUNDO PRUEBA ELITE MASCULINA DESDE BESANÇÓN (FRANCIA)",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_b77619c0",
+          "oponente_titulo": "Paris Saint-Germain Fc vs. Real Betis Balompié",
+          "oponente_hora": "06:40"
+        },
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_30c31213",
+          "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Femenina",
+          "oponente_hora": "07:25"
+        }
+      ],
+      "ronda": "Prueba Élite Masculina",
       "auditado_agy": true,
       "curado_integro": true
     },
@@ -403,6 +635,136 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_dsports_plus_ec166cc7",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Euroliga - Transmisión en Vivo",
+      "torneo": "Euroliga",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Fenerbahçe",
+      "equipo_visitante": "Panathinaikos",
+      "subtitulo": "Euroliga",
+      "referencia": "En Directo por DSports+",
+      "hora_utc": "2026-12-29T17:45:00Z",
+      "hora_local_producto": "12:45",
+      "duracion_min": 145,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/euroleague.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fteams%2F1335.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fteams%2F600.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/euroleague.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "agy_lineales"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS + HD",
+          "id_xtream": "187379",
+          "canal_lineal": "DSPORTS +",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSports + | AR ❆",
+          "id_xtream": "316081",
+          "canal_lineal": "DSPORTS +",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSports + ❆",
+          "id_xtream": "316091",
+          "canal_lineal": "DSPORTS +",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS +"
+      ],
+      "texto_original_crudo": "Transmision en vivo oficial por DSports+ (Canal 613 / 1613)",
+      "titulo_original_crudo": "Transmision en vivo oficial por DSports+ (Canal 613 / 1613)",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_3_ar_429540fe",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Premier Padel",
+      "torneo": "Premier Padel",
+      "categoria": "Pádel",
+      "tipo_evento": "circuito",
+      "equipo_local": "Josemaria / Gonzalez",
+      "equipo_visitante": "Sánchez / Ustero",
+      "subtitulo": "Semifinal Femenina",
+      "referencia": "Semifinal Femenina • Josemaria / Gonzalez vs. Sánchez / Ustero",
+      "hora_utc": "2026-12-29T19:00:00Z",
+      "hora_local_producto": "14:00",
+      "duracion_min": 240,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_padel.png",
+      "logo_local": "",
+      "logo_visitante": "",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/premier_padel.png",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_3_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN 3",
+          "id_xtream": "273609",
+          "canal_lineal": "ESPN 3 AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN 3 AR"
+      ],
+      "texto_original_crudo": "Josemaria / Gonzalez vs. Sánchez / Ustero. Semifinal femenina. Vive toda la emoción de los partidos del torneo Premier Padel en su edición del 2026. Disfruta de los enfrentamientos y conoce a los talentos que participan para llevarse el título",
+      "titulo_original_crudo": "Josemaria / Gonzalez vs. Sánchez / Ustero. Semifinal femenina. Vive toda la emoción de los partidos del torneo Premier Padel en su edición del 2026. Disfruta de los enfrentamientos y conoce a los talentos que participan para llevarse el título",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_bbd6afc7",
+          "oponente_titulo": "Países Bajos vs Argentina",
+          "oponente_hora": "12:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_92ff46b8",
+          "oponente_titulo": "Tapia / Coello vs Chingotto / Galán",
+          "oponente_hora": "15:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_7cdef7d0",
+          "oponente_titulo": "Fernández / Calvo vs Triay / Brea",
+          "oponente_hora": "16:00"
+        },
+        {
+          "canal": "ESPN 3 AR",
+          "oponente_id": "lineal_espn_3_ar_48202f04",
+          "oponente_titulo": "Tapia / Coello vs Chingotto / Galán",
+          "oponente_hora": "17:00"
+        }
+      ],
+      "ronda": "Semifinal Femenina",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_espn_2_ar_ff15a2a8",
       "canales_mencionados_fuente": [
         "Disney+ Premium",
@@ -450,6 +812,136 @@
       "fecha_confirmada": true,
       "contrastado_api": true,
       "ronda": "",
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_espn_ar_b0f35e36",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Everton vs Manchester City",
+      "torneo": "Everton vs. Manchester City",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Everton",
+      "equipo_visitante": "Manchester City",
+      "subtitulo": "Everton vs. Manchester City",
+      "referencia": "Fecha",
+      "hora_utc": "2026-12-29T20:15:00Z",
+      "hora_local_producto": "15:15",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F45.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F50.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F39.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_espn_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273604",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "ESPN",
+          "id_xtream": "273605",
+          "canal_lineal": "ESPN AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "ESPN AR"
+      ],
+      "texto_original_crudo": "Everton vs. Manchester City. Fecha 18, Hill Dickinson Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "titulo_original_crudo": "Everton vs. Manchester City. Fecha 18, Hill Dickinson Stadium. Vive los partidos de la 35º edición de la Premier League, la máxima competición de fútbol en Inglaterra con un total de veinte equipos participan en la competición, con diecisiete equipos de la temporada anterior y tres ascendidos",
+      "conflictos_lineales": [
+        {
+          "canal": "ESPN AR",
+          "oponente_id": "lineal_espn_ar_39a783a8",
+          "oponente_titulo": "Tottenham Hotspur vs Brighton and Hove Albion",
+          "oponente_hora": "20:00"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_dsports_ar_d8cda027",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Benfica vs Sporting CP",
+      "torneo": "Primeira Liga de Portugal",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Benfica",
+      "equipo_visitante": "Sporting CP",
+      "subtitulo": "Primeira Liga de Portugal",
+      "referencia": "En Directo por DSports",
+      "hora_utc": "2026-12-29T20:45:00Z",
+      "hora_local_producto": "15:45",
+      "duracion_min": 180,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F94.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F211.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F228.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fleagues%2F94.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "agy_lineales"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "DSPORTS",
+          "id_xtream": "187374",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DSPORTS FIGHT",
+          "id_xtream": "187381",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        },
+        {
+          "nombre": "DirecTV Sports (1080p)",
+          "id_xtream": "429016",
+          "canal_lineal": "DSPORTS AR",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "DSPORTS AR"
+      ],
+      "texto_original_crudo": "Transmision en vivo oficial por DSports (Canal 610 / 1610)",
+      "titulo_original_crudo": "Transmision en vivo oficial por DSports (Canal 610 / 1610)",
+      "conflictos_lineales": [
+        {
+          "canal": "DSPORTS AR",
+          "oponente_id": "lineal_dsports_ar_80f485e7",
+          "oponente_titulo": "Benfica vs Sporting CP",
+          "oponente_hora": "15:45"
+        }
+      ],
+      "fecha_confirmada": true,
+      "contrastado_api": true,
+      "ronda": "",
+      "auditado_agy": true,
       "curado_integro": true
     },
     {
@@ -514,21 +1006,79 @@
       "contrastado_api": true,
       "ronda": "",
       "curado_integro": true
+    },
+    {
+      "id": "lineal_tyc_sports_694f8448",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "San Martín vs. Regatas",
+      "torneo": "Liga Nacional de Básquet",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "San Martín",
+      "equipo_visitante": "Regatas",
+      "subtitulo": "Liga Nacional de Básquet",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-30T01:00:00Z",
+      "hora_local_producto": "20:00",
+      "duracion_min": 150,
+      "logo_torneo": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F298.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F296.png&w=400&output=webp&trim=10",
+      "banner": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fvolley%2Fleagues%2F140.png&w=400&output=webp&trim=10",
+      "tier": 2,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "mitv_tyc_sports"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TYC SPORTS HD",
+          "id_xtream": "187371",
+          "canal_lineal": "TYC SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "TyC Sports Latin America (1080p)",
+          "id_xtream": "429165",
+          "canal_lineal": "TYC SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "TyC Sports USA",
+          "id_xtream": "429166",
+          "canal_lineal": "TYC SPORTS",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "TYC SPORTS"
+      ],
+      "texto_original_crudo": "San Martín vs. Regatas. Temporada regular, Fortín Rojinegro. Vive los partidos de la 43º edición de la Liga Nacional de Básquet, la máxima división nacional de básquet por clubes de Argentina. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos presentes",
+      "titulo_original_crudo": "San Martín vs. Regatas. Temporada regular, Fortín Rojinegro. Vive los partidos de la 43º edición de la Liga Nacional de Básquet, la máxima división nacional de básquet por clubes de Argentina. Disfruta de los enfrentamientos entre los equipos que participan y conoce a los talentos presentes",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
     }
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-29",
-    "total_agenda_maestra": 58,
+    "total_agenda_maestra": 54,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
     "fixtures_api_sports_hoy": 499,
-    "eventos_lineales_inyectados": 44,
+    "eventos_lineales_inyectados": 41,
     "eventos_xtream_aprobados": 0,
     "eventos_contrastados_api": 5,
-    "eventos_sellados_boveda_inmutable": 9,
-    "eventos_descartados_stale": 20,
-    "total_eventos_publicados": 9,
-    "hora_actualizacion_utc": "2026-12-29T05:19:16Z"
+    "eventos_sellados_boveda_inmutable": 18,
+    "eventos_descartados_stale": 34,
+    "total_eventos_publicados": 18,
+    "hora_actualizacion_utc": "2026-12-29T22:19:35Z"
   }
 }
