@@ -1,10 +1,72 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-28T22:18:21Z",
+  "generado_utc": "2026-12-29T03:17:17Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-28",
   "base_media": "http://miotv.cc:8080",
   "eventos": [
+    {
+      "id": "lineal_tnt_sports_0249497f",
+      "canales_mencionados_fuente": [
+        "NBA League Pass",
+        "HBO MAX",
+        "TNT Sports Premium"
+      ],
+      "agenda_id": "",
+      "titulo": "Denver Nuggets vs. Minnesota Timberwolves",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Denver Nuggets",
+      "equipo_visitante": "Minnesota Timberwolves",
+      "subtitulo": "NBA",
+      "referencia": "Temporada Regular",
+      "hora_utc": "2026-12-28T03:30:00Z",
+      "hora_local_producto": "22:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F139.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F149.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ARG | TNT SPORTS  FHD",
+          "id_xtream": "272070",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469063",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469071",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "TNT SPORTS"
+      ],
+      "texto_original_crudo": "00:30 NBA Liga Regular Denver Nuggets Minnesota Timberwolves NBA League Pass HBO MAX TNT Sports Premium",
+      "titulo_original_crudo": "00:30 NBA Liga Regular Denver Nuggets Minnesota Timberwolves NBA League Pass HBO MAX TNT Sports Premium",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
     {
       "id": "lineal_espn_3_ar_688187ca",
       "canales_mencionados_fuente": [],
@@ -667,12 +729,12 @@
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
     "fixtures_api_sports_hoy": 454,
-    "eventos_lineales_inyectados": 42,
+    "eventos_lineales_inyectados": 25,
     "eventos_xtream_aprobados": 0,
     "eventos_contrastados_api": 6,
-    "eventos_sellados_boveda_inmutable": 9,
-    "eventos_descartados_stale": 36,
-    "total_eventos_publicados": 10,
-    "hora_actualizacion_utc": "2026-12-28T22:18:21Z"
+    "eventos_sellados_boveda_inmutable": 10,
+    "eventos_descartados_stale": 44,
+    "total_eventos_publicados": 11,
+    "hora_actualizacion_utc": "2026-12-29T03:17:17Z"
   }
 }
