@@ -1,6 +1,6 @@
 {
   "version": "3.3-curador-tv-boveda-inmutable",
-  "generado_utc": "2026-12-29T22:19:35Z",
+  "generado_utc": "2026-12-30T03:16:50Z",
   "zona_horaria_producto": "America/Bogota",
   "fecha_local_producto": "2026-12-29",
   "base_media": "http://miotv.cc:8080",
@@ -115,6 +115,69 @@
       "curado_integro": true
     },
     {
+      "id": "lineal_tnt_sports_799256ba",
+      "canales_mencionados_fuente": [
+        "NBA League Pass",
+        "HBO MAX",
+        "TNT Sports Premium",
+        "TNT"
+      ],
+      "agenda_id": "",
+      "titulo": "Los Angeles Lakers vs. Houston Rockets",
+      "torneo": "NBA",
+      "categoria": "Baloncesto",
+      "tipo_evento": "duelo",
+      "equipo_local": "Los Angeles Lakers",
+      "equipo_visitante": "Houston Rockets",
+      "subtitulo": "NBA",
+      "referencia": "Liga Regular",
+      "hora_utc": "2026-12-29T03:30:00Z",
+      "hora_local_producto": "22:30",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F145.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Fbasketball%2Fteams%2F142.png&w=400&output=webp&trim=10",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/nba.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "futbolenvivo_ar"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "ARG | TNT SPORTS  FHD",
+          "id_xtream": "272070",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469063",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        },
+        {
+          "nombre": "PPV TNTSPORTS UK",
+          "id_xtream": "469071",
+          "canal_lineal": "TNT SPORTS",
+          "pais": "AR"
+        }
+      ],
+      "canales_candidatos": [
+        "TNT SPORTS"
+      ],
+      "texto_original_crudo": "00:30 NBA Liga Regular Los Angeles Lakers Houston Rockets NBA League Pass HBO MAX TNT Sports Premium TNT",
+      "titulo_original_crudo": "00:30 NBA Liga Regular Los Angeles Lakers Houston Rockets NBA League Pass HBO MAX TNT Sports Premium TNT",
+      "ronda": "",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
       "id": "lineal_teledeporte_f1c444a4",
       "canales_mencionados_fuente": [],
       "agenda_id": "",
@@ -174,6 +237,78 @@
           "oponente_id": "lineal_teledeporte_30c31213",
           "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Femenina",
           "oponente_hora": "07:25"
+        }
+      ],
+      "ronda": "Semifinal",
+      "auditado_agy": true,
+      "curado_integro": true
+    },
+    {
+      "id": "lineal_teledeporte_b77619c0",
+      "canales_mencionados_fuente": [],
+      "agenda_id": "",
+      "titulo": "Paris Saint-Germain FC vs. Real Betis Balompié",
+      "torneo": "Torneo Internacional LaLiga Futures",
+      "categoria": "Fútbol",
+      "tipo_evento": "duelo",
+      "equipo_local": "Paris Saint-Germain FC",
+      "equipo_visitante": "Real Betis Balompié",
+      "subtitulo": "Torneo Internacional LaLiga Futures • Semifinal",
+      "referencia": "2ª Semifinal",
+      "hora_utc": "2026-12-29T11:40:00Z",
+      "hora_local_producto": "06:40",
+      "duracion_min": 150,
+      "logo_torneo": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/laliga.png",
+      "logo_local": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F85.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fr2.thesportsdb.com%2Fimages%2Fmedia%2Fteam%2Fbadge%2F2oqulv1663245386.png&w=400&output=webp",
+      "banner": "https://raw.githubusercontent.com/alenkhan1/tv-curador-magico/main/assets/logos/torneos/laliga.png",
+      "tier": 1,
+      "origen": "inyector_lineal",
+      "origenes": [
+        "inyector_lineal",
+        "rtve_teledeporte_oficial"
+      ],
+      "estado": "confirmado",
+      "estado_evento": "confirmado",
+      "confianza": "alta",
+      "puntuacion_confianza": 0.95,
+      "fuentes": [
+        {
+          "nombre": "TELEDEPORTE FHD",
+          "id_xtream": "317023",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        },
+        {
+          "nombre": "TELEDEPORTE FHD (B)",
+          "id_xtream": "317022",
+          "canal_lineal": "TELEDEPORTE",
+          "pais": "ES"
+        }
+      ],
+      "canales_candidatos": [
+        "TELEDEPORTE"
+      ],
+      "texto_original_crudo": "FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL PARIS SAINT-GERMAIN FC – REAL BETIS BALOMPIÉ DESDE GRAN CANARIA",
+      "titulo_original_crudo": "FÚTBOL TORNEO INTERNACIONAL LALIGA FUTURES 2ª SEMIFINAL PARIS SAINT-GERMAIN FC – REAL BETIS BALOMPIÉ DESDE GRAN CANARIA",
+      "conflictos_lineales": [
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_f1c444a4",
+          "oponente_titulo": "Juventus Fc vs. Real Madrid Cf",
+          "oponente_hora": "05:55"
+        },
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_30c31213",
+          "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Femenina",
+          "oponente_hora": "07:25"
+        },
+        {
+          "canal": "TELEDEPORTE",
+          "oponente_id": "lineal_teledeporte_423eefac",
+          "oponente_titulo": "Ciclismo Ciclocross Copa Del Mundo Prueba Elite Masculina",
+          "oponente_hora": "08:55"
         }
       ],
       "ronda": "Semifinal",
@@ -274,18 +409,6 @@
       "puntuacion_confianza": 0.95,
       "fuentes": [
         {
-          "nombre": "TELEDEPORTE FHD",
-          "id_xtream": "317023",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        },
-        {
-          "nombre": "TELEDEPORTE FHD (B)",
-          "id_xtream": "317022",
-          "canal_lineal": "TELEDEPORTE",
-          "pais": "ES"
-        },
-        {
           "nombre": "EUROSPORT 2 FHD (B)",
           "id_xtream": "317035",
           "canal_lineal": "EUROSPORT 2",
@@ -339,7 +462,7 @@
       "duracion_min": 150,
       "logo_torneo": "",
       "logo_local": "https://flagcdn.com/256x192/nl.png",
-      "logo_visitante": "https://wsrv.nl/?url=https%3A%2F%2Fmedia.api-sports.io%2Ffootball%2Fteams%2F1782.png&w=400&output=webp&trim=10",
+      "logo_visitante": "https://flagcdn.com/256x192/ar.png",
       "banner": "",
       "tier": 2,
       "origen": "inyector_lineal",
@@ -1068,17 +1191,17 @@
   ],
   "metricas": {
     "fecha_local_producto": "2026-12-29",
-    "total_agenda_maestra": 54,
+    "total_agenda_maestra": 48,
     "total_canales_xtream": 5526,
     "xtream_procesada_hoy": false,
     "lista_xtream_actualizada_hoy": false,
     "fixtures_api_sports_hoy": 499,
-    "eventos_lineales_inyectados": 41,
+    "eventos_lineales_inyectados": 24,
     "eventos_xtream_aprobados": 0,
     "eventos_contrastados_api": 5,
-    "eventos_sellados_boveda_inmutable": 18,
-    "eventos_descartados_stale": 34,
-    "total_eventos_publicados": 18,
-    "hora_actualizacion_utc": "2026-12-29T22:19:35Z"
+    "eventos_sellados_boveda_inmutable": 20,
+    "eventos_descartados_stale": 38,
+    "total_eventos_publicados": 20,
+    "hora_actualizacion_utc": "2026-12-30T03:16:50Z"
   }
 }
